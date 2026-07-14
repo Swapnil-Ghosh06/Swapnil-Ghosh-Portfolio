@@ -54,9 +54,9 @@ const IndexPage = () => {
             {fontLoaded
               ? <Draggable handle=".handle">
                 <h1 className={cls}>
-                  <span><span className="desktop-symbol">{"→"}</span>DESIGN<span className="desktop-symbol">{","}</span></span>
+                  <span><span className="desktop-symbol">{"→"}</span>BUILD<span className="desktop-symbol">{","}</span></span>
                   <br />
-                  <span>DEVELOP</span>
+                  <span>SHIP</span>
                   <br />
                   <span><span className="desktop-symbol">{"& "}</span>CREATE<span className="desktop-symbol">{"."}</span></span>
                 </h1>
@@ -82,15 +82,18 @@ const IndexPage = () => {
           </section>
 
           <section className="home-04">
-            <h4>My name is Curiosity Wen, I’m Chinese he/him living in Shanghai, China. Design is the medium through which I express myself.</h4>
+            <h4>Hey, I'm Swapnil Ghosh — he/him, based in Bengaluru, India. I build AI systems and high-performance interfaces, one shipped product at a time.</h4>
             <h4>
-              I’m currently the product designer for&nbsp;
-              <a href="https://www.aliyundrive.com" target="_blank" rel="noopener noreferrer" className="hover-img"><img src="/assets/a.svg" alt="" />aDrive</a>&nbsp;at Alibaba.
-              I’ve and also work on building design system. Before that, I worked on&nbsp;
-              <a href="https://thoughts.teambition.com/site" target="_blank" rel="noopener noreferrer" className="hover-img"><img src="/assets/t.svg" alt="" />Teambition Thoughts</a>,
-              100offer, and AMILY. I love building tools that people depend on for their work.
+              1st-year B.Tech CSE (AI &amp; ML) student at&nbsp;
+              <a href="https://jainuniversity.ac.in" target="_blank" rel="noopener noreferrer">Jain University</a>.
+              &nbsp;I've shipped 8+ production-grade projects — RAG pipelines, autonomous agents, real-time dashboards, and full-stack apps.
+              Most recently built&nbsp;
+              <a href="https://github.com/Swapnil-Ghosh06/REPO-LENS" target="_blank" rel="noopener noreferrer" className="hover-img">RepoLens</a>,
+              &nbsp;an AI chat extension for GitHub repositories, and&nbsp;
+              <a href="https://github.com/Swapnil-Ghosh06/Ghost-employee" target="_blank" rel="noopener noreferrer" className="hover-img">GhostEmployee</a>,
+              an autonomous AI task delegation system. Targeting a Machine Learning Engineering role at a top-tier company by 2030.
             </h4>
-            <a href="https://www.figma.com/community/plugin/986289377230504703/DarkSide" target="_blank" rel="noopener noreferrer" className="block-link hover-img"><img src="/assets/d.svg" alt="" /><h4>Figma plug-in DarkSide →</h4></a>
+            <a href="https://github.com/Swapnil-Ghosh06" target="_blank" rel="noopener noreferrer" className="block-link hover-img"><h4>github.com/Swapnil-Ghosh06 →</h4></a>
             <Grid GridType="mobile-type-t type-321" />
           </section>
         </div>

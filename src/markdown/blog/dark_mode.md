@@ -3,7 +3,7 @@ path: /stories/dark_mode/
 class: stories
 slug: ngc-0006
 color: rgba(128,128,128,0.24)
-cover: /assets/darkmode.png
+cover: /assets/darkmode.jpg
 tags:
   - Design
   - Studies
@@ -11,7 +11,7 @@ tags:
 title: Dark Mode
 date: 2020-07-31T05:25:15.433Z
 ---
-![](https://dl.airtable.com/.attachments/ed28d369c9638b44163ae42848d40c81/c32fcdfd/darkmode_1.png)
+![](https://dl.airtable.com/.attachments/ed28d369c9638b44163ae42848d40c81/c32fcdfd/darkmode_1.jpg)
 
 > **Dark Mode 元年**<br/>
 > Apple 的 iOS 13、iPadOS、macOS，Google 的 Android 10（Dark theme），主流浏览器都引入 Dark Mode 这一特性，成为了过去的 2019 年的一个设计趋势之一。<br/>
@@ -25,7 +25,7 @@ date: 2020-07-31T05:25:15.433Z
 
 ## 省电
 
-![](https://dl.airtable.com/.attachments/06710394038b04815b77e82adbad027a/7d981961/darkmode_2.png)
+![](https://dl.airtable.com/.attachments/06710394038b04815b77e82adbad027a/7d981961/darkmode_2.jpg)
 
 OLED 广色域、高对比度等优势，逐渐在移动设备中普及。OLED 显示原理与我们常见的 LCD 不同，OLED 的每个像素单元内有一组发光二极管，像素的显色通过内部不同色彩的发光二极管的亮度决定。发光二极管与灯泡一样，越亮能耗越高。所以，像素显示色彩越暗越省电。
 
@@ -81,11 +81,11 @@ OLED 屏幕有这么好的显示效果与优势，为什么普及这么慢？其
 
 ## 前景色与背景色的对比度
 
-![](https://dl.airtable.com/.attachments/386cddaa3e660ce192627b469849f74a/7931a222/duibi.png)
+![](https://dl.airtable.com/.attachments/386cddaa3e660ce192627b469849f74a/7931a222/duibi.jpg)
 
 对于文字与 icon 类型的前景色，可以使用 Alpha 通道透明度替代中性灰。在暗色模式下，使用透明度要比中性灰文字与背景的对比度更大，如果暗色模式使用了带有颜色倾向的灰，带有透明度的文字还会融入一些背景的颜色倾向。
 
-![](https://dl.airtable.com/.attachments/71ed131d4bf32937696b9269b5fdadf8/eafc91f2/color.png)
+![](https://dl.airtable.com/.attachments/71ed131d4bf32937696b9269b5fdadf8/eafc91f2/color.jpg)
 
 信息强调色，Google material design 配色的提亮逻辑会丧失色彩与亮色模式下的一致性。所以我倾向 Apple 的做法，
 可以根据对比度匹配与主观感受，针对亮度与饱和度调整，保证感官上色彩一致，次要颜色也使用 Alpha 通道透明度来呈现。
@@ -104,7 +104,7 @@ OLED 屏幕有这么好的显示效果与优势，为什么普及这么慢？其
 
 [Dark Mode Support in WebKit](https://webkit.org/blog/8840/dark-mode-support-in-webkit/)
 
-![](https://dl.airtable.com/.attachments/c153a32aca51182d2b51030fff8dc389/10c781ca/csscolor.png)
+![](https://dl.airtable.com/.attachments/c153a32aca51182d2b51030fff8dc389/10c781ca/csscolor.jpg)
 
 下面的 CSS 是按照使用场景设计的两套配色对照关系。
 

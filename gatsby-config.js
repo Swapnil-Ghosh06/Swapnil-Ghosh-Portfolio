@@ -1,8 +1,8 @@
 module.exports = {
   siteMetadata: {
-    title: `Curiosity`,
-    description: `CuriosityWen‘s 2021 latest personal website.`,
-    author: `Wen`,
+    title: `Swapnil Ghosh`,
+    description: `Swapnil Ghosh — AI/ML Engineering student, Full-Stack Developer & Builder. Ships production-grade AI systems, RAG pipelines, and high-performance interfaces.`,
+    author: `Swapnil Ghosh`,
   },
   plugins: [
     `gatsby-plugin-sharp`,
@@ -87,26 +87,10 @@ module.exports = {
         short_name: `Curiosity`,
         start_url: `/`,
         display: `fullscreen`,
-        icon: `src/images/dr.png`,
+        icon: `src/images/dr.jpg`,
       },
     },
-    {
-      resolve: `gatsby-source-airtable`,
-      options: {
-        apiKey: `keyfkotOQ2FFeGdxW`,
-        concurrency: 5,
-        tables: [
-          {
-            baseId: `appQ7dZb0ldgR7Ugz`,
-            tableName: `Sandwiches`
-          },
-          {
-            baseId: `appQ7dZb0ldgR7Ugz`,
-            tableName: `Resources`
-          }
-        ]
-      }
-    },
+
     {
       resolve: "gatsby-theme-firebase",
       options: {

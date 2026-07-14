@@ -1,11 +1,46 @@
 import React, { useState, useEffect } from "react"
-import { useStaticQuery, graphql } from "gatsby"
-
-// 插件
 import cx from "classnames"
 import Tilt from 'react-parallax-tilt'
-
 import "./banner.css"
+
+const localSandwiches = [
+  {
+    recordId: "proj-1",
+    data: {
+      Description: "REPO-LENS — AI RAG Chat Extension for GitHub",
+      BannerLink: "https://github.com/Swapnil-Ghosh06/REPO-LENS",
+      Color: "#4f46e5",
+      Cover: [{ thumbnails: { large: { url: "/assets/darkmode.png" } } }]
+    }
+  },
+  {
+    recordId: "proj-2",
+    data: {
+      Description: "GhostEmployee — Autonomous AI Slack Agent & Queue",
+      BannerLink: "https://github.com/Swapnil-Ghosh06/Ghost-employee",
+      Color: "#3e2723",
+      Cover: [{ thumbnails: { large: { url: "/assets/figma.png" } } }]
+    }
+  },
+  {
+    recordId: "proj-3",
+    data: {
+      Description: "EcoSphere — Real-Time ESG Dashboard & Gamification Platform",
+      BannerLink: "https://github.com/Swapnil-Ghosh06",
+      Color: "#059669",
+      Cover: [{ thumbnails: { large: { url: "/assets/thoughtscovers.jpg" } } }]
+    }
+  },
+  {
+    recordId: "proj-4",
+    data: {
+      Description: "PersonaNet — 50-Agent Emergent Social Policy Simulator",
+      BannerLink: "https://github.com/Swapnil-Ghosh06/PersonaNet_Final",
+      Color: "#b91c1c",
+      Cover: [{ thumbnails: { large: { url: "/assets/thoughtsvideo.jpg" } } }]
+    }
+  }
+];
 
 const pickExcept = (array, prev) => {
   const candidates = prev
@@ -14,60 +49,22 @@ const pickExcept = (array, prev) => {
   return candidates[Math.floor(Math.random() * candidates.length)]
 }
 
-function useBanners() {
-  const { sandwiches } = useStaticQuery(graphql`
-    query MenuQuery {
-      sandwiches: allAirtable(
-        filter: { table: { eq: "Sandwiches" } }
-        sort: { fields: data___Description, order: ASC }
-      ) {
-        nodes {
-          data {
-            Description
-            BannerLink
-            Color
-            Cover {
-              url
-              thumbnails {
-                large {
-                  url
-                }
-              }
-            }
-          }
-          recordId
-        }
-      }
-    }
-  `)
-
-  return sandwiches.nodes || []
-}
-
-function usePickBanner(sandwiches) {
-  const [result, setResult] = useState(() => pickExcept(sandwiches))
+const Banner = () => {
+  const [isClient, setIsClient] = useState(false)
+  const [currentSandwich, setCurrentSandwich] = useState(() => pickExcept(localSandwiches))
 
   useEffect(() => {
+    setIsClient(true)
     const interval = setInterval(
-      () => setResult((prev) => pickExcept(sandwiches, prev)),
+      () => setCurrentSandwich((prev) => pickExcept(localSandwiches, prev)),
       4000
     )
     return () => clearInterval(interval)
-  }, [sandwiches])
-
-  return result
-}
-
-const Banner = () => {
-  const [isClient, setIsClient] = useState(false)
-  const sandwiches = useBanners()
-  const currentSandwich = usePickBanner(sandwiches)
-
-  useEffect(() => setIsClient(true), [])
+  }, [])
 
   return (
     <div>
-      {sandwiches.map((item) => (
+      {localSandwiches.map((item) => (
         <a
           key={item.recordId}
           className={cx("banner-space", {
@@ -77,19 +74,18 @@ const Banner = () => {
           href={item.data.BannerLink}
           target="_blank"
           rel="noopener noreferrer"
+        >
+          <Tilt
+            className="Tilt"
+            tiltReverse={true}
+            perspective={1800}
+            scale={1.09}
+            transitionSpeed={2000}
+            tiltMaxAngleX={10}
+            tiltMaxAngleY={10}
           >
-            <Tilt
-              className="Tilt"
-              tiltReverse={true}
-              perspective={1800}
-              scale={1.09}
-              transitionSpeed={2000}
-              tiltMaxAngleX={10}
-              tiltMaxAngleY={10}
-            >
             <div className="plastic"></div>
             <img
-              // src={item.data.Cover[0].url}
               src={item.data.Cover[0].thumbnails.large.url}
               alt={item.data.Description}
               className="Tilt-img"

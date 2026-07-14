@@ -14,7 +14,7 @@ date: 2020-07-22T07:10:29.707Z
 
 **Fridge** 是我与一名前端同事共同打造的用于管理与查询 **Clarity Design System** 中 **Design token** 的内部工具。
 
-![](https://dl.airtable.com/.attachments/c60f7e23bf3c1ea655f19e46c683556a/c509568b/5eddb5b5b9769f7317120659.png)
+![](https://dl.airtable.com/.attachments/c60f7e23bf3c1ea655f19e46c683556a/c509568b/5eddb5b5b9769f7317120659.jpg)
 
 ---
 
@@ -26,13 +26,13 @@ date: 2020-07-22T07:10:29.707Z
 
 后来因为加入了图标、插画等其它设计资产，**“Color”** 一词无法代表全部；我们也不想让人误以为这是 **Teambition** 出品的一款正式产品，所以在命名上刻意避免与其产生关联。
 
-![](https://dl.airtable.com/.attachments/e8700c2abc82cf196f3b639429a3fb29/c59cfb6a/5eddb24fb9769f234f120602.png)
+![](https://dl.airtable.com/.attachments/e8700c2abc82cf196f3b639429a3fb29/c59cfb6a/5eddb24fb9769f234f120602.jpg)
 
 ## 为什么需要 Fridge?
 
 | 工程师                                                                                                | 设计师                                                                                                |
 | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| ![](https://dl.airtable.com/.attachments/1d2dcdabca5a9e6cdcbec64ef795bc20/d5ef6452/thoughts-1746.png) | ![](https://dl.airtable.com/.attachments/7b147a23dc9144159f723893514ee2ab/0610222d/thoughts-1749.png) |
+| ![](https://dl.airtable.com/.attachments/1d2dcdabca5a9e6cdcbec64ef795bc20/d5ef6452/thoughts-1746.jpg) | ![](https://dl.airtable.com/.attachments/7b147a23dc9144159f723893514ee2ab/0610222d/thoughts-1749.jpg) |
 
 设计师与工程师在各自的领域有着不同的语言，就好像一个来自火星一个来自金星，Design token 这个概念就像是一个翻译器，可以使得双方合作顺利，Fridge 就是将 Design token 具像化的工具。
 

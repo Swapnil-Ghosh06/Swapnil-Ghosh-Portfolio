@@ -7,9 +7,9 @@
       "key": "page-1"
     },
     {
-      "name": "Stories",
+      "name": "Projects",
       "link": "/stories/",
-      "title": "Stories",
+      "title": "Projects",
       "key": "page-2"
     },
     {
@@ -21,70 +21,70 @@
   ],
   "social": [
     {
-      "icon": "",
-      "name": "Behance",
-      "link": "https://www.behance.net/haoqi123",
-      "title": "Behance",
+      "icon": "",
+      "name": "GitHub",
+      "link": "https://github.com/Swapnil-Ghosh06",
+      "title": "GitHub",
       "key": "social-1"
     },
     {
-      "icon": "",
-      "name": "Instagram",
-      "link": "https://www.instagram.com/wenhaoqi",
-      "title": "Instagram",
+      "icon": "",
+      "name": "LinkedIn",
+      "link": "https://www.linkedin.com/in/ghoshswapnil/",
+      "title": "LinkedIn",
       "key": "social-2"
     },
     {
-      "icon": "",
-      "name": "GitHub",
-      "link": "https://github.com/wenhaoqiasd",
-      "title": "GitHub",
+      "icon": "",
+      "name": "Email",
+      "link": "mailto:swaapnil.ghosh@gmail.com",
+      "title": "Email",
       "key": "social-3"
     }
   ],
   "person": [
     {
-      "name": "86 186-0487-2509",
-      "link": "tel:+86 186 0487 2509",
-      "title": "Phone & Wechat",
+      "name": "swaapnil.ghosh@gmail.com",
+      "link": "mailto:swaapnil.ghosh@gmail.com",
+      "title": "Email",
       "key": "person-1"
     },
     {
-      "name": "curiosity.wen@gmail.com",
-      "link": "mailto:curiosity.wen@gmail.com",
-      "title": "Mail",
+      "name": "github.com/Swapnil-Ghosh06",
+      "link": "https://github.com/Swapnil-Ghosh06",
+      "title": "GitHub",
       "key": "person-2"
     }
   ],
   "homePage": [
     {
-      "name": "8",
-      "description": "Years",
+      "name": "8+",
+      "description": "Projects shipped",
       "grid": "a"
     },
     {
-      "name": "3",
-      "description": "Design system",
+      "name": "5",
+      "description": "Hackathons entered",
       "grid": "b"
     },
     {
-      "name": "20+",
-      "description": "Commercial projects",
+      "name": "2026",
+      "description": "Target: MLE @ FAANG",
       "grid": "c"
     },
     {
-      "name": "UI/UX",
-      "description": "User interface & experience",
+      "name": "AI / ML",
+      "description": "RAG · Agents · LLMs",
       "grid": "d"
     },
     {
-      "name": "Motion",
-      "description": "Motion graphic & Animation",
+      "name": "Frontend",
+      "description": "React · GSAP · Three.js",
       "grid": "e"
     },
     {
-      "name": "Brand",
-      "description": "Brand design and consulting",
+      "name": "Backend",
+      "description": "FastAPI · Node · PostgreSQL",
       "grid": "f"
     }
   ]

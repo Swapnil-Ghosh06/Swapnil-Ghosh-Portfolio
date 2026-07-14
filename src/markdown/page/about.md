@@ -6,29 +6,26 @@ color: var(--BG-S)
 title: About
 ---
 
-![](/assets/me.png)
+![Swapnil Ghosh](/assets/me.jpg)
 
-#### My name is Curiosity Wen, I’m Chinese he/him living in Shanghai, China. Design is the medium through which I express myself.
-#### I’m currently the product designer for aDrive at Alibaba. I’ve and also work on building design system. Before that, I worked on Teambition Thoughts, 100offer, and AMILY. I love building tools that people depend on for their work.
+## Hey, I'm Swapnil Ghosh — he/him, based in Bengaluru, India
 
-<a href="/resume.html" target="_blank" rel="noopener noreferrer" class="block-link">
-  Read resume (Simplified Chinese) →
-</a>
+I'm a 1st-year B.Tech CSE (AI & ML) student at Jain (Deemed-to-be) University. I build AI systems and high-performance interfaces — end-to-end, production-grade, and shipped fast. I've built 8+ projects including RAG pipelines, autonomous agents, real-time dashboards, and animated frontend tools. Targeting a Machine Learning Engineering role at a top-tier company by 2030.
 
-#### In my spare time, I like to develop some software, Making typefaces and painting.
+[github.com/Swapnil-Ghosh06 →](https://github.com/Swapnil-Ghosh06)
+
+[linkedin.com/in/ghoshswapnil →](https://www.linkedin.com/in/ghoshswapnil/)
+
+In my spare time, I compete in hackathons, contribute to open source, and build tools that push what's possible in the browser.
 
 ---
 
-#### This website
+## This website
 
-This site was built by Gatsby. Articles are written using Markdown.
-It's hosted by Github and distributed globally by Netlify.
+This site was built with Gatsby and NetlifyCMS. Content is authored in Markdown.
+Hosted on Netlify with continuous deployment from GitHub.
 
-It‘s also my playground for learning design and front-end technologies.
-
-- P3 color space
-- Scrolling parallax
-- Easily apply tilt hover effect
-- Lottie
-- Variable font
-- Some CSS experimental features
+- Parallax scrolling (React Rellax)
+- Tilt hover effects (React Parallax Tilt)
+- Variable fonts & Lottie animations
+- CSS experimental features

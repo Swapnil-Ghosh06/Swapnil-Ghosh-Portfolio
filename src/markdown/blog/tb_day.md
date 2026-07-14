@@ -11,7 +11,7 @@ title: Teambition Day 2019
 date: 2020-07-18T07:10:29.707Z
 ---
 
-![](https://dl.airtable.com/.attachments/b67a6707ac035eaac11cbd992bfa0e35/702094f5/1.png)
+![](https://dl.airtable.com/.attachments/b67a6707ac035eaac11cbd992bfa0e35/702094f5/1.jpg)
 
 # Teambition Day 2019<br/>发生了什么？
 
@@ -31,19 +31,19 @@ date: 2020-07-18T07:10:29.707Z
 
 新品牌视觉中，象征 **用户、进取** 的 **圆形、箭头** 被作为折页的封面元素；深色渐变被作为封面大面积色块使用，增强了视觉识别度；在新 LOGO 的运用中增加了辉光与渐变，让简洁的 LOGO 在大尺寸印刷品上具有更多丰富可看的细节。
 
-![](https://dl.airtable.com/.attachments/fb83eb5706978db369a07ade60009641/1d2dcb83/2.png)
+![](https://dl.airtable.com/.attachments/fb83eb5706978db369a07ade60009641/1d2dcb83/2.jpg)
 
 「圆形」与「箭头」的图形元素
 
 <br/>
 
-![](https://dl.airtable.com/.attachments/e05c05efebdcc7c32b59a5d88d657ce5/b73b9cfe/3.png)
+![](https://dl.airtable.com/.attachments/e05c05efebdcc7c32b59a5d88d657ce5/b73b9cfe/3.jpg)
 
 三组对应产品的渐变色
 
 <br/>
 
-![](https://dl.airtable.com/.attachments/0d3b3f93c2602b7854a3af67ecf1baea/e9fc48ff/4.png)
+![](https://dl.airtable.com/.attachments/0d3b3f93c2602b7854a3af67ecf1baea/e9fc48ff/4.jpg)
 
 细节更加丰富的 LOGO
 
@@ -57,13 +57,13 @@ date: 2020-07-18T07:10:29.707Z
 
 <br/>
 
-![](https://dl.airtable.com/.attachments/fcd24e2be2bd1e80e2787bad31acfad5/58068afc/6.png)
+![](https://dl.airtable.com/.attachments/fcd24e2be2bd1e80e2787bad31acfad5/58068afc/6.jpg)
 
 **B 面** 系列海报设计 - 蓝图
 
 <br/>
 
-![](https://dl.airtable.com/.attachments/ec5573f0295821ec4f496dbfed107fa1/7c73127e/7.png)
+![](https://dl.airtable.com/.attachments/ec5573f0295821ec4f496dbfed107fa1/7c73127e/7.jpg)
 
 **A 面** 系列折页介绍册
 
@@ -71,15 +71,15 @@ date: 2020-07-18T07:10:29.707Z
 
 ## 折页及海报细节设计展示
 
-![](https://dl.airtable.com/.attachments/3f0a29fe21f7be0605c1a6543d3acc77/5bb209ee/8.png)
+![](https://dl.airtable.com/.attachments/3f0a29fe21f7be0605c1a6543d3acc77/5bb209ee/8.jpg)
 
-![](https://dl.airtable.com/.attachments/4a8f551f25e4951c6dd4a5a4e64716b8/06f16dc6/9.png)
+![](https://dl.airtable.com/.attachments/4a8f551f25e4951c6dd4a5a4e64716b8/06f16dc6/9.jpg)
 
-![](https://dl.airtable.com/.attachments/03526e5b9044058c7d9888ef0d86fe7b/038bb10b/10.png)
+![](https://dl.airtable.com/.attachments/03526e5b9044058c7d9888ef0d86fe7b/038bb10b/10.jpg)
 
-![](https://dl.airtable.com/.attachments/02655ec27669aec821700b1854f938f3/ee06d08a/11.png)
+![](https://dl.airtable.com/.attachments/02655ec27669aec821700b1854f938f3/ee06d08a/11.jpg)
 
-![](https://dl.airtable.com/.attachments/5750275c47cd3cd057934280e68de41e/b8a77726/12.png)
+![](https://dl.airtable.com/.attachments/5750275c47cd3cd057934280e68de41e/b8a77726/12.jpg)
 
 ## 现场应用场景展示
 
