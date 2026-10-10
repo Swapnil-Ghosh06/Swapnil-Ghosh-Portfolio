@@ -20,7 +20,7 @@ In my spare time, I compete in hackathons, contribute to open source, and build 
 
 ---
 
-## This website
+## About This Website
 
 This site was built with Gatsby and NetlifyCMS. Content is authored in Markdown.
 Hosted on Netlify with continuous deployment from GitHub.
