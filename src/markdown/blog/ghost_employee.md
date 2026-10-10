@@ -54,12 +54,12 @@ Most "AI agents" are just LLM wrappers that respond to prompts. GhostEmployee us
 
 ---
 
-### Tech Stack
+### Tech Stack & Tools
 
 - **Backend:** FastAPI, Python, PostgreSQL / In-memory fallback
 - **Bot:** Slack Bot SDK
 - **Frontend:** React, GSAP, Vite
-- **Infra:** Docker, Vercel (dashboard)
+- **Infrastructure:** Docker, Vercel (dashboard)
 
 ---
 
