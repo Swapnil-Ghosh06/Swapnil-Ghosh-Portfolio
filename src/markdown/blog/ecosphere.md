@@ -70,5 +70,5 @@ Ties everything together with live Socket.IO updates across all panels.
 
 ---
 
-**Team:** Swapnil Ghosh (Frontend Lead), Vedesh S Khatri, Aman Jain  
+**Team Members:** Swapnil Ghosh (Frontend Lead), Vedesh S Khatri, Aman Jain  
 **Event:** Odoo Hackathon 2K26 · Virtual Round · Submitted
