@@ -14,7 +14,7 @@ date: 2020-02-04T07:10:29.707Z
 
 > Product introduction video
 
-这是我在 [**Thoughts**](https://thoughts.teambition.com/site) 的第一个视频工作任务，目标是提供新手引导与首页宣传一个简单说明 Thoughrts 是什么的视频。视频制作的每个环节都使用了全新的生产力工具与协作方式。
+这是我在 [**Thoughts**](https://thoughts.teambition.com/site) 的第一个视频工作任务，目标是提供新手引导与首页宣传一个简单说明 Thoughts 是什么的视频。视频制作的每个环节都使用了全新的生产力工具与协作方式。
 
 ---
 
