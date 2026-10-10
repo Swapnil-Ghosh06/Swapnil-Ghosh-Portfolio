@@ -17,7 +17,7 @@ date: 2020-07-31T05:25:15.433Z
 > Apple 的 iOS 13、iPadOS、macOS，Google 的 Android 10（Dark theme），主流浏览器都引入 Dark Mode 这一特性，成为了过去的 2019 年的一个设计趋势之一。<br/>
 > 为了工作项目中 Dark Mode 的实施，我阅读了 Apple HIG 与 Material Design 还有 WebKit 开发文档，总结了一些自己对于 Dark Mode 的理解。
 
-- - -
+---
 
 # 为什么做 Dark Mode？
 
