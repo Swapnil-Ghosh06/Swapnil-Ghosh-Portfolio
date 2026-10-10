@@ -29,7 +29,7 @@ BrokeBoy started as a FOSS Club project submission and became one of my most com
 - Budget analytics with visual breakdowns
 - Animated components (all custom-built):
   - `ExpandingCards` — smooth expand/collapse with layout animations
-  - `LiquidGlassButton` — distortion hover effect
+  - `LiquidGlassButton` — dynamic distortion hover effect
   - `MultistepForm` — smooth wizard transitions
   - `ShuffleNumber` — counter with slot-machine animation
   - `Toast` — success/error notifications with spring physics
