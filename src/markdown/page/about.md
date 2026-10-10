@@ -8,7 +8,7 @@ title: About
 
 ![Swapnil Ghosh](/assets/me.jpg)
 
-## Hey, I'm Swapnil Ghosh — he/him, based in Bengaluru, India
+## Hey, I'm Swapnil Ghosh — Based in Bengaluru, India
 
 I'm a 1st-year B.Tech CSE (AI & ML) student at Jain (Deemed-to-be) University. I build AI systems and high-performance interfaces — end-to-end, production-grade, and shipped fast. I've built 8+ projects including RAG pipelines, autonomous agents, real-time dashboards, and animated frontend tools. Targeting a Machine Learning Engineering role at a top-tier company by 2030.
 
