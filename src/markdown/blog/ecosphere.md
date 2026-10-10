@@ -14,7 +14,7 @@ date: 2026-07-12T00:00:00.000Z
 
 ## 8 hours. 3 developers. A full-stack real-time ESG compliance platform
 
-EcoSphere was built at the **Odoo Hackathon 2K26** (Virtual Round) — an 8-hour online coding sprint. I served as **Frontend Lead**, owning the entire frontend architecture, UI implementation, and real-time client layer.
+EcoSphere was built at the **Odoo Hackathon 2K26** (Virtual Round) — an 8-hour online coding sprint. I served as **Frontend Lead**, owning the complete frontend architecture, UI implementation, and real-time client layer.
 
 ---
 
