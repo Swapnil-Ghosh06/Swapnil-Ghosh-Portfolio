@@ -12,7 +12,7 @@ date: 2020-02-02T07:10:29.707Z
 
 ![](https://dl.airtable.com/.attachments/fa8f07cd6e7d206bd77690575efb6ae0/95c06fd6/1.jpg)
 
-> Thoughts 图片选择器
+> **Thoughts 图片选择器**
 
 这是我在做 [**Thoughts**](https://thoughts.teambition.com/site) 图片选择器项目时，附属设计了一些默认知识库封面图。过去的知识库封面使用的是无版权照片，无论色调与内容呈现无法紧密与知识库对应的场景有所关联，图形上与知识库场景有所关联。设计的元素灵感源于纸张、亚克力的组合。
 
