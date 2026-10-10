@@ -18,7 +18,7 @@ REPO-LENS is a Chrome extension powered by a fully serverless RAG (Retrieval-Aug
 
 ---
 
-### The Problem
+### The Challenge
 
 Reading a new GitHub repository to understand how it works usually means jumping between files, grepping for function names, and slowly building a mental model. For large codebases, this can take hours.
 
