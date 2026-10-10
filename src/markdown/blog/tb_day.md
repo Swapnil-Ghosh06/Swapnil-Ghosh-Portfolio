@@ -6,7 +6,6 @@ color: rgba(0,180,255,0.24)
 cover: /assets/teambitionday2019.jpg
 tags:
   - "Design"
-
 title: Teambition Day 2019
 date: 2020-07-18T07:10:29.707Z
 ---
