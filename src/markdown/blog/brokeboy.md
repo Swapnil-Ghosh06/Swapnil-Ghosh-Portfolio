@@ -16,7 +16,7 @@ date: 2026-04-01T00:00:00.000Z
 
 BrokeBoy started as a FOSS Club project submission and became one of my most complete full-stack builds. It tracks expenses, formats in INR, shows budget analytics, and ships with a set of custom-built animated UI components.
 
-**Live:** [brokeboy.vercel.app](https://brokeboy.vercel.app)
+**Live Application:** [brokeboy.vercel.app](https://brokeboy.vercel.app)
 
 ---
 
