@@ -14,7 +14,7 @@ date: 2026-06-01T00:00:00.000Z
 
 ## Zero-setup AI chat for any GitHub repository — without leaving GitHub
 
-REPO-LENS is a Chrome extension with a fully serverless RAG (Retrieval-Augmented Generation) pipeline. Type a question in the sidebar, and it answers using the actual source code of whatever repository you're viewing — no API keys, no setup, no external tools.
+REPO-LENS is a Chrome extension powered by a fully serverless RAG (Retrieval-Augmented Generation) pipeline. Type a question in the sidebar, and it answers using the actual source code of whatever repository you're viewing — no API keys, no setup, no external tools required.
 
 ---
 
