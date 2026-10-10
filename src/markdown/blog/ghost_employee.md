@@ -12,7 +12,7 @@ title: GhostEmployee — Autonomous AI Task Delegation
 date: 2026-05-01T00:00:00.000Z
 ---
 
-## Not a chatbot. A proactive AI agent that runs your task queue via Slack
+## Not a chatbot — A proactive AI agent that runs your task queue via Slack
 
 GhostEmployee is a next-generation AI agent orchestration platform. It bridges team communication channels (Slack) with automated execution environments — the key distinction from a reactive LLM chat is that it **proactively schedules and delegates**, rather than responding to prompts.
 
