@@ -6,7 +6,7 @@ color: rgba(255,218,124,0.24)
 cover: /assets/fridge.jpg
 tags:
   - "Design"
-title: Fridge - Design token tools
+title: Fridge — Design Token Tools
 date: 2020-07-22T07:10:29.707Z
 ---
 
