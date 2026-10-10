@@ -33,7 +33,7 @@ Live Scope 1/2/3 emissions tracking with auto-calculated breakdowns. Charts upda
 - XP system for employee actions
 - Auto-awarded badges
 - Reward redemption catalog
-- Real-time leaderboard (Socket.IO-powered, no refresh needed)
+- Real-time leaderboard (Socket.IO-powered live updates)
 
 #### 🛡️ Governance Module
 
