@@ -6,7 +6,7 @@ color: rgba(86,160,102,0.24)
 cover: /assets/font.jpg
 tags:
   - "Design"
-title: Teambition Loop fonts
+title: Teambition Loop Fonts
 date: 2020-07-23T07:10:29.707Z
 ---
 
