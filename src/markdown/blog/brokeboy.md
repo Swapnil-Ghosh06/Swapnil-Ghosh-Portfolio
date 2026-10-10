@@ -49,7 +49,7 @@ Integrated a live finance news RSS feed into the dashboard. Hit CORS issues with
 
 ### Tech Stack
 
-| Column 1 | Column 2 |
+| Layer | Technologies |
 | --- | --- |
 | Frontend | React, Vite, Framer Motion, GSAP |
 | Backend | Node.js, Express, MongoDB Atlas |
