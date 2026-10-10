@@ -47,7 +47,7 @@ Most "AI agents" are just LLM wrappers that respond to prompts. GhostEmployee us
 
 ### React Dashboard
 
-- **Live telemetry** — task status, execution logs, agent health
+- **Live telemetry** — real-time task status tracking, execution logs, and agent health metrics
 - **CoWork terminal** — direct command interface to the agent
 - **GSAP animations** — full Coffee palette theme (burgundy, cream, espresso)
 - **Real-time updates** — WebSocket connection to FastAPI backend
