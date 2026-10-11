@@ -146,7 +146,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
-Please check existing issues before submitting pull requests.
+Please check existing issues before submitting pull requests. Feel free to open a ticket in the [Issues tab](https://github.com/swapnilg/Portfolio-Swap/issues).
 
 ## 📬 Contact
 
