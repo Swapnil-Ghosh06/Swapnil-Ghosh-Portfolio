@@ -90,6 +90,8 @@ To generate an optimized production build:
 
 ```bash
 yarn build
+# or
+npm run build
 ```
 
 To preview the production build locally:
