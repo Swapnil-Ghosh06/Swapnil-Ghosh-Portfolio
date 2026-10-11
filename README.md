@@ -106,7 +106,16 @@ npm run serve
 
 Blog posts and case studies are managed using Markdown files located in `src/markdown/`.
 
-Each markdown document includes YAML frontmatter for metadata such as title, date, and description.
+Each markdown document includes YAML frontmatter for metadata:
+
+```yaml
+---
+title: "Sample Blog Post"
+date: "2026-01-01"
+description: "Short description here"
+path: "/blog/sample-post"
+---
+```
 
 ## 🎨 Customization
 
