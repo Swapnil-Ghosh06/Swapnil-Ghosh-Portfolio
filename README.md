@@ -134,6 +134,9 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 
 The repository is configured for automated builds and deployment via Netlify using `netlify.toml`.
 
+- **Build Command**: `yarn build`
+- **Publish Directory**: `public/`
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
