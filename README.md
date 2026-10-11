@@ -72,3 +72,7 @@ yarn serve
 Blog posts and case studies are managed using Markdown files located in `src/markdown/`.
 
 Each markdown document includes YAML frontmatter for metadata such as title, date, and description.
+
+## 🎨 Customization
+
+Update personal information, site metadata, and plugins in `gatsby-config.js`.
