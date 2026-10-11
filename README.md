@@ -53,7 +53,11 @@ portfolio/
 
 ### Installation
 
+Clone the repository and install dependencies:
+
 ```bash
+git clone https://github.com/swapnilg/Portfolio-Swap.git
+cd Portfolio-Swap/portfolio
 yarn install
 ```
 
