@@ -126,6 +126,10 @@ Update personal information, site metadata, and plugins in `gatsby-config.js`:
 - `siteMetadata.author` - Author information and bio
 - `siteMetadata.siteUrl` - Canonical production URL
 
+## 🔐 Environment Variables
+
+Create a `.env.development` or `.env.production` file at the root of `portfolio/` for environment-specific configs.
+
 ## 🚢 Deployment
 
 The repository is configured for automated builds and deployment via Netlify using `netlify.toml`.
