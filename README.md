@@ -117,6 +117,8 @@ path: "/blog/sample-post"
 ---
 ```
 
+Markdown files are parsed via `gatsby-transformer-remark` with automatic slug generation.
+
 ## 🎨 Customization
 
 Update personal information, site metadata, and plugins in `gatsby-config.js`.
