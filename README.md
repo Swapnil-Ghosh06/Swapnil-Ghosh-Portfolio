@@ -137,6 +137,8 @@ The repository is configured for automated builds and deployment via Netlify usi
 - **Build Command**: `yarn build`
 - **Publish Directory**: `public/`
 
+Can also be deployed to Vercel, GitHub Pages, or AWS S3 as static HTML.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
