@@ -12,3 +12,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Responsive dark and light theme support
 - Interactive technical blog articles and case studies
 - Optimized web assets and SEO-friendly structure
+
+## 🛠️ Tech Stack
+
+- **Framework**: Gatsby / React
