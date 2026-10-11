@@ -166,3 +166,5 @@ Created and maintained by Swapnil Ghosh.
 
 ---
 *Crafted with ❤️ by Swapnil Ghosh • Last updated: 2026*
+
+[↑ Back to Top](#portfolio---swapnil-ghosh)
