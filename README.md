@@ -76,6 +76,14 @@ npm run develop
 The application will be available at `http://localhost:8000`.
 Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 
+### Cache Cleaning
+
+To clear Gatsby cache and build artifacts:
+
+```bash
+yarn clean
+```
+
 ### Building for Production
 
 To generate an optimized production build:
