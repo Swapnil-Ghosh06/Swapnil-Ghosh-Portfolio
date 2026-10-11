@@ -18,6 +18,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Responsive dark and light theme support with persistent state
 - Fluid mobile-first responsive layout
 - Interactive technical blog articles and case studies
+- Code syntax highlighting with PrismJS
 - Optimized web assets and SEO-friendly structure
 
 ## 🛠️ Tech Stack
