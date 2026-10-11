@@ -19,3 +19,13 @@ A modern, responsive web application showcasing engineering projects, technical 
 - **Styling**: Emotion / SCSS / Tailwind
 - **Deployment**: Netlify
 - **Package Manager**: Yarn / npm
+
+## 📁 Directory Structure
+
+```
+portfolio/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── markdown/
+```
