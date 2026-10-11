@@ -17,3 +17,4 @@ A modern, responsive web application showcasing engineering projects, technical 
 
 - **Framework**: Gatsby / React
 - **Styling**: Emotion / SCSS / Tailwind
+- **Deployment**: Netlify
