@@ -98,6 +98,8 @@ To preview the production build locally:
 
 ```bash
 yarn serve
+# or
+npm run serve
 ```
 
 ## 📝 Content Management
