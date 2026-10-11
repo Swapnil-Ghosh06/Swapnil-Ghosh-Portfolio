@@ -80,3 +80,7 @@ Update personal information, site metadata, and plugins in `gatsby-config.js`.
 ## 🚢 Deployment
 
 The repository is configured for automated builds and deployment via Netlify using `netlify.toml`.
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
