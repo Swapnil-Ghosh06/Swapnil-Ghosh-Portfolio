@@ -29,3 +29,10 @@ portfolio/
 │   ├── pages/
 │   └── markdown/
 ```
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- Yarn or npm
