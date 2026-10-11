@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![Built with Gatsby](https://img.shields.io/badge/Built%20with-Gatsby-663399.svg)](https://www.gatsbyjs.com/) [![Netlify Status](https://img.shields.io/badge/Netlify-Active-00C7B7.svg)](https://www.netlify.com/)
 
-Personal portfolio website built with Gatsby.
+Personal developer portfolio and technical blog website built with Gatsby.
 
 ## 🚀 Overview
 
