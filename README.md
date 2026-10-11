@@ -121,7 +121,10 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 
 ## 🎨 Customization
 
-Update personal information, site metadata, and plugins in `gatsby-config.js`.
+Update personal information, site metadata, and plugins in `gatsby-config.js`:
+- `siteMetadata.title` - Website main title
+- `siteMetadata.author` - Author information and bio
+- `siteMetadata.siteUrl` - Canonical production URL
 
 ## 🚢 Deployment
 
