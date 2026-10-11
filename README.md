@@ -165,4 +165,4 @@ Created and maintained by Swapnil Ghosh.
 - ✉️ Email: Contact via portfolio form
 
 ---
-*Last updated: 2026*
+*Crafted with ❤️ by Swapnil Ghosh • Last updated: 2026*
