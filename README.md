@@ -153,6 +153,7 @@ Please check existing issues before submitting pull requests. Feel free to open 
 Created and maintained by Swapnil Ghosh.
 
 - 💼 LinkedIn: [Swapnil Ghosh](https://linkedin.com)
+- 🐙 GitHub: [@swapnilg](https://github.com/swapnilg)
 
 ---
 *Last updated: 2026*
