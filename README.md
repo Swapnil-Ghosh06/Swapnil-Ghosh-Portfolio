@@ -92,3 +92,6 @@ Contributions, issues, and feature requests are welcome!
 ## 📬 Contact
 
 Created and maintained by Swapnil Ghosh.
+
+---
+*Last updated: 2026*
