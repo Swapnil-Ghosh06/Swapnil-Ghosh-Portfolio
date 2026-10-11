@@ -36,7 +36,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 ```
 portfolio/
 ├── src/
-│   ├── components/
+│   ├── components/       # Reusable React components
 │   ├── pages/
 │   └── markdown/
 ```
