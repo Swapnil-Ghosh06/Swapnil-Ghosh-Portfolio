@@ -69,6 +69,8 @@ Run the local development server:
 
 ```bash
 yarn develop
+# or
+npm run develop
 ```
 
 The application will be available at `http://localhost:8000`.
