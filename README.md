@@ -76,3 +76,7 @@ Each markdown document includes YAML frontmatter for metadata such as title, dat
 ## 🎨 Customization
 
 Update personal information, site metadata, and plugins in `gatsby-config.js`.
+
+## 🚢 Deployment
+
+The repository is configured for automated builds and deployment via Netlify using `netlify.toml`.
