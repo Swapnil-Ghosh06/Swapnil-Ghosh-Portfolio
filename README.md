@@ -66,3 +66,7 @@ To preview the production build locally:
 ```bash
 yarn serve
 ```
+
+## 📝 Content Management
+
+Blog posts and case studies are managed using Markdown files located in `src/markdown/`.
