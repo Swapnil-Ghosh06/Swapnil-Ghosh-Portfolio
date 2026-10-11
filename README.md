@@ -42,3 +42,11 @@ portfolio/
 ```bash
 yarn install
 ```
+
+### Development Server
+
+Run the local development server:
+
+```bash
+yarn develop
+```
