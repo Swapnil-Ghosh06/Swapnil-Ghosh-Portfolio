@@ -154,6 +154,7 @@ Created and maintained by Swapnil Ghosh.
 
 - 💼 LinkedIn: [Swapnil Ghosh](https://linkedin.com)
 - 🐙 GitHub: [@swapnilg](https://github.com/swapnilg)
+- ✉️ Email: Contact via portfolio form
 
 ---
 *Last updated: 2026*
