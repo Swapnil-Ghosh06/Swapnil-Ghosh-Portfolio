@@ -38,7 +38,7 @@ portfolio/
 ├── src/
 │   ├── components/       # Reusable React components
 │   ├── pages/            # Gatsby file-based routes
-│   └── markdown/
+│   ├── markdown/         # Content for blog and projects
 ```
 
 ## ⚙️ Getting Started
