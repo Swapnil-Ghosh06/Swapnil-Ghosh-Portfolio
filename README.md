@@ -60,3 +60,9 @@ To generate an optimized production build:
 ```bash
 yarn build
 ```
+
+To preview the production build locally:
+
+```bash
+yarn serve
+```
