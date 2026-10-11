@@ -70,3 +70,5 @@ yarn serve
 ## 📝 Content Management
 
 Blog posts and case studies are managed using Markdown files located in `src/markdown/`.
+
+Each markdown document includes YAML frontmatter for metadata such as title, date, and description.
