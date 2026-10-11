@@ -84,3 +84,7 @@ The repository is configured for automated builds and deployment via Netlify usi
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
