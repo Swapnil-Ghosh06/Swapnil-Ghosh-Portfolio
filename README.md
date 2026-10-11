@@ -5,3 +5,7 @@ Personal portfolio website built with Gatsby.
 ## 🚀 Overview
 
 A modern, responsive web application showcasing engineering projects, technical blogs, and professional background.
+
+## ✨ Key Highlights
+
+- Fast static site generation with Gatsby
