@@ -16,6 +16,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 
 - Fast static site generation with Gatsby
 - Responsive dark and light theme support with persistent state
+- Fluid mobile-first responsive layout
 - Interactive technical blog articles and case studies
 - Optimized web assets and SEO-friendly structure
 
