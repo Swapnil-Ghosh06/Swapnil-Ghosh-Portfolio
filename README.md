@@ -74,6 +74,7 @@ npm run develop
 ```
 
 The application will be available at `http://localhost:8000`.
+Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 
 ### Building for Production
 
