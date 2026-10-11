@@ -59,6 +59,8 @@ Clone the repository and install dependencies:
 git clone https://github.com/swapnilg/Portfolio-Swap.git
 cd Portfolio-Swap/portfolio
 yarn install
+# or
+npm install
 ```
 
 ### Development Server
