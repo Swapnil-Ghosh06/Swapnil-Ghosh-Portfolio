@@ -46,6 +46,8 @@ portfolio/
 
 ### Prerequisites
 
+- Git installed on your system
+
 - Node.js (v18 or higher recommended)
 - Yarn or npm
 
