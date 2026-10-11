@@ -1,5 +1,7 @@
 # Portfolio - Swapnil Ghosh
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 Personal portfolio website built with Gatsby.
 
 ## 🚀 Overview
