@@ -16,3 +16,4 @@ A modern, responsive web application showcasing engineering projects, technical 
 ## 🛠️ Tech Stack
 
 - **Framework**: Gatsby / React
+- **Styling**: Emotion / SCSS / Tailwind
