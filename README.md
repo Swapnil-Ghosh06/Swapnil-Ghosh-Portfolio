@@ -4,6 +4,10 @@
 
 Personal developer portfolio and technical blog website built with Gatsby.
 
+## 🌐 Live Demo
+
+Experience the live site deployed at [swapnilghosh.netlify.app](https://swapnilghosh.netlify.app).
+
 ## 🚀 Overview
 
 A modern, responsive web application showcasing engineering projects, technical blogs, and professional background.
