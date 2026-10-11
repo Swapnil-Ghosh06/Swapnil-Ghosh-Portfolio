@@ -25,6 +25,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 ## 🛠️ Tech Stack
 
 - **Framework**: Gatsby v3+ / React 17+
+- **Data Layer**: GraphQL data queries
 - **Styling**: Emotion / SCSS / Tailwind
 - **Deployment**: Netlify
 - **Package Manager**: Yarn / npm
