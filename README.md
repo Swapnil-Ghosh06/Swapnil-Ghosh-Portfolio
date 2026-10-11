@@ -52,3 +52,11 @@ yarn develop
 ```
 
 The application will be available at `http://localhost:8000`.
+
+### Building for Production
+
+To generate an optimized production build:
+
+```bash
+yarn build
+```
