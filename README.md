@@ -139,6 +139,10 @@ The repository is configured for automated builds and deployment via Netlify usi
 
 Can also be deployed to Vercel, GitHub Pages, or AWS S3 as static HTML.
 
+## 🌟 Acknowledgements
+
+Special thanks to the Gatsby community, open-source React contributors, and icons from React Icons.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
