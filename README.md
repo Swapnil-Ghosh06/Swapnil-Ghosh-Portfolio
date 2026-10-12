@@ -428,6 +428,13 @@ npm rebuild --arch=x64 --platform=linux sharp
 rm -rf node_modules yarn.lock && yarn install
 ```
 
+### Node Memory Limit During Large Builds
+
+For large image processing builds, expand Node's memory ceiling:
+```bash
+NODE_OPTIONS="--max-old-space-size=4096" yarn build
+```
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
