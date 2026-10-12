@@ -387,6 +387,13 @@ jobs:
       - run: yarn build
 ```
 
+### ⚡ Automated Lighthouse CI
+
+Add `@lhci/cli` to pull requests to prevent regressions in Core Web Vitals (LCP, FID, CLS):
+```bash
+npx lhci autorun --collect.staticDistDir=public
+```
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
