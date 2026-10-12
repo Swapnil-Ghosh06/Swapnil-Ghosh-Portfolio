@@ -337,6 +337,13 @@ Configuration is defined in `netlify.toml`:
   status = 200
 ```
 
+### ▲ Deploying to Vercel
+
+1. Import your GitHub repository into [Vercel](https://vercel.com).
+2. Select **Gatsby** as the framework preset.
+3. Build command: `yarn build` (Output Directory: `public`).
+4. Click **Deploy**.
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
