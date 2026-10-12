@@ -9,6 +9,7 @@ Personal developer portfolio and technical blog website built with Gatsby.
 - [Live Demo](#-live-demo)
 - [Overview](#-overview)
 - [Key Highlights](#-key-highlights)
+- [Architecture](#-architecture)
 - [Tech Stack](#️-tech-stack)
 - [Directory Structure](#-directory-structure)
 - [Getting Started](#-getting-started)
@@ -16,6 +17,13 @@ Personal developer portfolio and technical blog website built with Gatsby.
 - [Customization](#-customization)
 - [Environment Variables](#-environment-variables)
 - [Deployment](#-deployment)
+- [Continuous Integration](#-continuous-integration)
+- [Browser & Device Support](#-browser--device-support)
+- [Troubleshooting](#-troubleshooting)
+- [Roadmap & Planned Enhancements](#-roadmap--planned-enhancements)
+- [FAQ](#-frequently-asked-questions-faq)
+- [Code of Conduct](#-code-of-conduct)
+- [Security Policy](#-security-policy)
 - [Contributing](#-contributing)
 - [License](#-license)
 - [Contact](#-contact)
@@ -508,6 +516,6 @@ Created and maintained by Swapnil Ghosh.
 - ✉️ Email: Contact via portfolio form
 
 ---
-*Crafted with ❤️ by Swapnil Ghosh • Last updated: 2026*
+*Crafted with ❤️ by Swapnil Ghosh • Documentation v2.5 • Last updated: October 2026*
 
 [↑ Back to Top](#portfolio---swapnil-ghosh)
