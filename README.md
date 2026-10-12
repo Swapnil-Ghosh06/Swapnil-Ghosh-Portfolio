@@ -238,6 +238,17 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `featuredImage` | `String` | No | Relative path to social share hero image |
 | `draft` | `Boolean` | No | Set to `true` to hide post from production builds |
 
+### 💻 Code Syntax & Highlight Blocks
+
+Code snippets in markdown support syntax highlighting for JavaScript, Python, CSS, HTML, Bash, and more:
+
+````markdown
+```javascript
+const greeting = "Hello, world!";
+console.log(greeting);
+```
+````
+
 ## 🎨 Customization
 
 Update personal information, site metadata, and plugins in `gatsby-config.js`:
