@@ -45,7 +45,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Fluid mobile-first responsive layout
 - Interactive technical blog articles and case studies
 - Code syntax highlighting with PrismJS
-- Optimized web assets and SEO-friendly structure
+- Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
 - Automated RSS / Atom feeds for blog articles
 
 ## 🛠️ Tech Stack
