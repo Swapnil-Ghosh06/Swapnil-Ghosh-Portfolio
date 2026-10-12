@@ -323,6 +323,20 @@ The repository is configured for automated builds and deployment via Netlify usi
 
 Can also be deployed to Vercel, GitHub Pages, or AWS S3 as static HTML.
 
+### 🌐 Netlify Configuration
+
+Configuration is defined in `netlify.toml`:
+```toml
+[build]
+  publish = "public"
+  command = "yarn build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+```
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
