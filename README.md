@@ -344,6 +344,15 @@ Configuration is defined in `netlify.toml`:
 3. Build command: `yarn build` (Output Directory: `public`).
 4. Click **Deploy**.
 
+### 🐙 Deploying to GitHub Pages
+
+Install `gh-pages` and run the deploy script:
+```bash
+yarn add -D gh-pages
+# Add "deploy": "gatsby build --prefix-paths && gh-pages -d public" to package.json
+yarn deploy
+```
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
