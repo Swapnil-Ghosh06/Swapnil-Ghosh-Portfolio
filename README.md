@@ -255,6 +255,10 @@ console.log(greeting);
 - Markdown images automatically utilize Gatsby's responsive image sharp processing to generate WebP / AVIF formats.
 - Images render with responsive lazy-loading and blur-up placeholder effects.
 
+### ⏱️ Drafts & Scheduling
+
+Posts marked with `draft: true` will be available in development mode for authoring review, but automatically excluded during `yarn build` production runs.
+
 ## 🎨 Customization
 
 Update personal information, site metadata, and plugins in `gatsby-config.js`:
