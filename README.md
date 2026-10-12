@@ -278,6 +278,13 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--text-secondary` | `#64748b` | `#94a3b8` | Muted subtitles and dates |
 | `--accent-color` | `#3b82f6` | `#60a5fa` | Interactive links and buttons |
 
+### 🔤 Typography & FontSource
+
+Fonts are self-hosted via FontSource packages to prevent third-party network blocking and eliminate layout shift:
+- Headings: Inter / Outfit
+- Body: Inter / System UI sans-serif
+- Monospace: JetBrains Mono / Fira Code
+
 ## 🔐 Environment Variables
 
 Create a `.env.development` or `.env.production` file at the root of `portfolio/` for environment-specific configs.
