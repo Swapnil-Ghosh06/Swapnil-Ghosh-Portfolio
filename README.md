@@ -226,6 +226,18 @@ path: "/blog/sample-post"
 
 Markdown files are parsed via `gatsby-transformer-remark` with automatic slug generation.
 
+### 📋 Frontmatter Schema
+
+| Field | Type | Required | Description |
+| :--- | :---: | :---: | :--- |
+| `title` | `String` | Yes | Headline of the post |
+| `date` | `String` | Yes | Publication date in `YYYY-MM-DD` format |
+| `description` | `String` | Yes | Brief summary used for preview card & SEO meta description |
+| `path` | `String` | Yes | Route slug (e.g. `/blog/my-post`) |
+| `tags` | `Array` | No | List of categorical tags (e.g. `['React', 'Gatsby']`) |
+| `featuredImage` | `String` | No | Relative path to social share hero image |
+| `draft` | `Boolean` | No | Set to `true` to hide post from production builds |
+
 ## 🎨 Customization
 
 Update personal information, site metadata, and plugins in `gatsby-config.js`:
