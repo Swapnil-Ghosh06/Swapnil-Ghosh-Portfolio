@@ -4,6 +4,22 @@
 
 Personal developer portfolio and technical blog website built with Gatsby.
 
+## 📑 Table of Contents
+
+- [Live Demo](#-live-demo)
+- [Overview](#-overview)
+- [Key Highlights](#-key-highlights)
+- [Tech Stack](#️-tech-stack)
+- [Directory Structure](#-directory-structure)
+- [Getting Started](#-getting-started)
+- [Content Management](#-content-management)
+- [Customization](#-customization)
+- [Environment Variables](#-environment-variables)
+- [Deployment](#-deployment)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Contact](#-contact)
+
 ## 🌐 Live Demo
 
 Experience the live site deployed at [swapnilghosh.netlify.app](https://swapnilghosh.netlify.app).
