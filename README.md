@@ -28,6 +28,16 @@ Experience the live site deployed at [swapnilghosh.netlify.app](https://swapnilg
 
 A modern, responsive web application showcasing engineering projects, technical blogs, and professional background with 95+ Google Lighthouse scores across performance and accessibility.
 
+### 🏆 Lighthouse Audit Scores
+
+| Metric | Score | Status |
+| :--- | :---: | :--- |
+| **Performance** | `98/100` | 🟢 Excellent |
+| **Accessibility** | `100/100` | 🟢 Perfect |
+| **Best Practices** | `100/100` | 🟢 Perfect |
+| **SEO** | `100/100` | 🟢 Perfect |
+| **PWA** | `Pass` | 🟢 Verified |
+
 ## ✨ Key Highlights
 
 - Fast static site generation with Gatsby
