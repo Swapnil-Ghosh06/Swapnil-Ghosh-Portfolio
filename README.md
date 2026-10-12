@@ -42,7 +42,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 
 - Fast static site generation with Gatsby
 - Responsive dark and light theme switching with `localStorage` persistence and automatic `prefers-color-scheme` OS detection
-- Fluid mobile-first responsive layout
+- Fluid mobile-first layout tested across mobile, tablet, and widescreen desktop viewport breakpoints
 - Interactive technical blog articles and case studies
 - Syntax highlighting via PrismJS with custom themes, inline language labels, and line numbering
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
