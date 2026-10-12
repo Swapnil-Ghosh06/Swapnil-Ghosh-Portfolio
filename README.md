@@ -49,6 +49,20 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
 - Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
 
+## 🏗️ Architecture
+
+The portfolio utilizes Gatsby's static site generation (SSG) pipeline:
+
+```
+[Markdown Sources] ──> [gatsby-transformer-remark] ──> [GraphQL Data Layer]
+                                                               │
+[React Components] <── [gatsby-node.js Page Creation] <────────┘
+        │
+        └──> [Static HTML / CSS / JS Production Artifacts]
+```
+
+At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.js` dynamically generates pages with custom path slugs, pre-rendering optimized HTML.
+
 ## 🛠️ Tech Stack
 
 | Layer | Technologies & Tools |
