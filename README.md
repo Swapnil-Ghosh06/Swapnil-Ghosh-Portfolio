@@ -41,6 +41,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 ## ✨ Key Highlights
 
 - Fast static site generation with Gatsby
+- WCAG 2.1 Level AA compliant with semantic HTML5 elements, ARIA labels, and full keyboard navigation
 - Responsive dark and light theme switching with `localStorage` persistence and automatic `prefers-color-scheme` OS detection
 - Fluid mobile-first layout tested across mobile, tablet, and widescreen desktop viewport breakpoints
 - Interactive technical blog articles and case studies
