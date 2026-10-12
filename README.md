@@ -236,6 +236,13 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_DISQUS_SHORTNAME` | Optional shortname for comments integration | `swapnil-portfolio` |
 | `GATSBY_GA_TRACKING_ID` | Google Analytics 4 Measurement ID | `G-XXXXXXXXXX` |
 
+### 📊 Web Analytics Configuration
+
+To enable privacy-conscious analytics:
+1. Provide your tracking ID in `gatsby-config.js` or via `GATSBY_GA_TRACKING_ID`.
+2. IP anonymization is enabled by default to respect visitor privacy.
+3. Respects browser `Do Not Track` (DNT) headers.
+
 ## 🚢 Deployment
 
 The repository is configured for automated builds and deployment via Netlify using `netlify.toml`.
