@@ -435,6 +435,16 @@ For large image processing builds, expand Node's memory ceiling:
 NODE_OPTIONS="--max-old-space-size=4096" yarn build
 ```
 
+## 🗺️ Roadmap & Planned Enhancements
+
+- [x] Responsive layout with theme switching (Light / Dark)
+- [x] Markdown blog engine with PrismJS syntax highlight
+- [x] Automated RSS feed and XML sitemap generation
+- [ ] Client-side full-text search with FlexSearch / Algolia
+- [ ] Interactive live code sandbox for web experiment articles
+- [ ] Newsletter subscription form integration
+- [ ] Comment system powered by Giscus (GitHub Discussions)
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
