@@ -419,6 +419,15 @@ gatsby clean
 ```
 Then restart the development server with `yarn develop`.
 
+### Sharp / libvips Native Binding Errors
+
+If you encounter native binary architecture errors with `sharp` after switching Node versions:
+```bash
+npm rebuild --arch=x64 --platform=linux sharp
+# or reinstall node_modules
+rm -rf node_modules yarn.lock && yarn install
+```
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
