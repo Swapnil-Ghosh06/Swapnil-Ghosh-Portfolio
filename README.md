@@ -112,6 +112,14 @@ portfolio/
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
+### 🔄 GraphQL Data Pipeline
+
+Data is queried declaratively via GraphQL:
+
+- **Static Queries (`useStaticQuery`)**: Component-level queries for site metadata, navigation items, and theme settings.
+- **Page Queries**: Page-level queries retrieving markdown content, featured images, and frontmatter.
+- **Slug Generation**: Handled in `gatsby-node.js` via `createFilePath` to produce clean URL paths.
+
 ## ⚙️ Getting Started
 
 ### Prerequisites
