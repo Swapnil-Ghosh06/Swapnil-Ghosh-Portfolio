@@ -445,6 +445,23 @@ NODE_OPTIONS="--max-old-space-size=4096" yarn build
 - [ ] Newsletter subscription form integration
 - [ ] Comment system powered by Giscus (GitHub Discussions)
 
+## ❓ Frequently Asked Questions (FAQ)
+
+<details>
+<summary><b>How do I change the website accent colors?</b></summary>
+Edit the CSS color custom properties defined in <code>src/styles/</code> or the theme provider configuration.
+</details>
+
+<details>
+<summary><b>Can I use this portfolio as a template for my own website?</b></summary>
+Yes! The project is open-source under the MIT License. Feel free to fork and customize it.
+</details>
+
+<details>
+<summary><b>How do I add a new navigation menu item?</b></summary>
+Update the navigation link array in <code>src/components/header.js</code> and create the matching page in <code>src/pages/</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
