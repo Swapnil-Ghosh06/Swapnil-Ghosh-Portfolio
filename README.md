@@ -470,6 +470,10 @@ If you find this portfolio template helpful, please consider giving it a star on
 
 Special thanks to the Gatsby community, open-source React contributors, and icons from React Icons.
 
+## 📜 Code of Conduct
+
+We are committed to providing a friendly, safe, and welcoming environment for all contributors. Please treat everyone with respect and empathy. Harassment of any kind will not be tolerated.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
