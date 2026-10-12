@@ -80,10 +80,18 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 ```
 portfolio/
 ├── src/
-│   ├── components/       # Reusable React components
-│   ├── pages/            # Gatsby file-based routes
-│   ├── markdown/         # Content for blog and projects
-├── static/               # Public static assets & images
+│   ├── components/       # UI elements (Header, Footer, Layout, SEO, ThemeToggle)
+│   ├── pages/            # Route pages (index, about, 404)
+│   ├── templates/        # Dynamic page templates (blog-post, project-view)
+│   ├── markdown/         # Markdown content files
+│   │   ├── blog/         # Articles with frontmatter metadata
+│   │   └── page/         # Static markdown pages
+│   ├── styles/           # Global SCSS, design tokens, and mixins
+│   └── utils/            # Helper functions and formatters
+├── static/               # Static assets (favicons, robots.txt, photos)
+├── gatsby-config.js      # Plugin pipeline and site metadata
+├── gatsby-node.js        # Dynamic slug and page creation logic
+└── netlify.toml          # Deployment configuration and redirects
 ```
 
 ## ⚙️ Getting Started
