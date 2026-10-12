@@ -125,6 +125,10 @@ Data is queried declaratively via GraphQL:
 ### Prerequisites
 
 - Git installed on your system
+- Gatsby CLI (optional but recommended for CLI workflows):
+  ```bash
+  npm install -g gatsby-cli
+  ```
 
 - Node.js (v18 or v20 LTS recommended). Check your version:
   ```bash
