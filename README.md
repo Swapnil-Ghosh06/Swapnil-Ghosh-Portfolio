@@ -1,6 +1,6 @@
 # Portfolio - Swapnil Ghosh
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![Built with Gatsby](https://img.shields.io/badge/Built%20with-Gatsby-663399.svg)](https://www.gatsbyjs.com/) [![Netlify Status](https://img.shields.io/badge/Netlify-Active-00C7B7.svg)](https://www.netlify.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![Built with Gatsby](https://img.shields.io/badge/Built%20with-Gatsby-663399.svg)](https://www.gatsbyjs.com/) [![Netlify Status](https://img.shields.io/badge/Netlify-Active-00C7B7.svg)](https://www.netlify.com/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/swapnilg/Portfolio-Swap/pulls) [![Issues](https://img.shields.io/badge/Issues-open-blue.svg)](https://github.com/swapnilg/Portfolio-Swap/issues)
 
 Personal developer portfolio and technical blog website built with Gatsby.
 
