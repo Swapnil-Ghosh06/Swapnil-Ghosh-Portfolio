@@ -394,6 +394,19 @@ Add `@lhci/cli` to pull requests to prevent regressions in Core Web Vitals (LCP,
 npx lhci autorun --collect.staticDistDir=public
 ```
 
+## 🌐 Browser & Device Support
+
+The portfolio is continuously tested and verified on modern evergreen browsers:
+
+| Browser | Version | Compatibility |
+| :--- | :---: | :---: |
+| **Google Chrome** | 90+ | Full Support |
+| **Mozilla Firefox** | 88+ | Full Support |
+| **Apple Safari** | 14+ | Full Support |
+| **Microsoft Edge** | 90+ | Full Support |
+| **Mobile Safari (iOS)** | 14+ | Full Support |
+| **Chrome for Android** | Latest | Full Support |
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
