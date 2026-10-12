@@ -46,7 +46,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Interactive technical blog articles and case studies
 - Code syntax highlighting with PrismJS
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
-- Automated RSS / Atom feeds for blog articles
+- Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
 
 ## 🛠️ Tech Stack
 
