@@ -285,6 +285,13 @@ Fonts are self-hosted via FontSource packages to prevent third-party network blo
 - Body: Inter / System UI sans-serif
 - Monospace: JetBrains Mono / Fira Code
 
+### 🖼️ Social Share Preview Cards
+
+Social preview graphics (OpenGraph) are located in `static/images/og-preview.png`.
+To replace the default preview card:
+1. Save your custom 1200x630px banner as `static/images/og-preview.png`.
+2. Update the `defaultImage` property in `src/components/seo.js`.
+
 ## 🔐 Environment Variables
 
 Create a `.env.development` or `.env.production` file at the root of `portfolio/` for environment-specific configs.
