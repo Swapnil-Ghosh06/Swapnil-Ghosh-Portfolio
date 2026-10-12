@@ -249,6 +249,12 @@ console.log(greeting);
 ```
 ````
 
+### 🖼️ Media & Image Optimization
+
+- Place post-specific images either co-located in `src/markdown/blog/images/` or in `static/images/`.
+- Markdown images automatically utilize Gatsby's responsive image sharp processing to generate WebP / AVIF formats.
+- Images render with responsive lazy-loading and blur-up placeholder effects.
+
 ## 🎨 Customization
 
 Update personal information, site metadata, and plugins in `gatsby-config.js`:
