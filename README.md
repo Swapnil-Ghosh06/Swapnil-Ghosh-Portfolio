@@ -51,12 +51,15 @@ A modern, responsive web application showcasing engineering projects, technical 
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Gatsby v3+ / React 17+
-- **Data Layer**: GraphQL data queries
-- **Styling**: Emotion / SCSS / CSS Modules
-- **Typography**: Google Fonts via FontSource
-- **Deployment**: Netlify
-- **Package Manager**: Yarn / npm
+| Layer | Technologies & Tools |
+| :--- | :--- |
+| **Framework** | [Gatsby](https://www.gatsbyjs.com/) v3+, [React](https://reactjs.org/) 17+ |
+| **Data Layer** | GraphQL schema, Gatsby Node APIs, StaticQueries |
+| **Styling** | Emotion, Sass / SCSS modules, CSS Custom Properties |
+| **Content Engine** | `gatsby-transformer-remark`, PrismJS, Markdown AST |
+| **Typography** | FontSource self-hosted Google Fonts |
+| **Deployment** | Netlify Continuous Deployment |
+| **Package Management** | Yarn / npm |
 
 ## 📁 Directory Structure
 
