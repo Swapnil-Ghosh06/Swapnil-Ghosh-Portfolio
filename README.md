@@ -126,7 +126,14 @@ Data is queried declaratively via GraphQL:
 
 - Git installed on your system
 
-- Node.js (v18 or higher recommended)
+- Node.js (v18 or v20 LTS recommended). Check your version:
+  ```bash
+  node -v
+  ```
+  If using Node Version Manager (`nvm`):
+  ```bash
+  nvm use 18 || nvm use 20
+  ```
 - Yarn or npm
 
 ### Installation
