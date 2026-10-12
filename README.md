@@ -479,6 +479,15 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 Contributions, issues, and feature requests are welcome!
 Please check existing issues before submitting pull requests. Feel free to open a ticket in the [Issues tab](https://github.com/swapnilg/Portfolio-Swap/issues).
 
+### 💡 Commit Message Guidelines
+
+This repository follows [Conventional Commits](https://www.conventionalcommits.org/):
+- `feat(scope): add new feature`
+- `fix(scope): resolve bug or issue`
+- `docs(readme): documentation updates`
+- `style(theme): formatting or design tweaks`
+- `refactor(code): code refactoring without feature change`
+
 ## 📬 Contact
 
 Created and maintained by Swapnil Ghosh.
