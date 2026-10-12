@@ -292,6 +292,11 @@ To replace the default preview card:
 1. Save your custom 1200x630px banner as `static/images/og-preview.png`.
 2. Update the `defaultImage` property in `src/components/seo.js`.
 
+### 🚫 404 Error Page
+
+The 404 Not Found page is configured at `src/pages/404.js`.
+It includes helpful links returning visitors to the home page or latest blog articles.
+
 ## 🔐 Environment Variables
 
 Create a `.env.development` or `.env.production` file at the root of `portfolio/` for environment-specific configs.
