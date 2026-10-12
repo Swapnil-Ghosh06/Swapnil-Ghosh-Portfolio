@@ -353,6 +353,13 @@ yarn add -D gh-pages
 yarn deploy
 ```
 
+### 🏷️ Custom Domain & DNS Settings
+
+To link a custom apex domain or subdomain:
+- **Apex Domain (`@`)**: Add an `A` record pointing to your hosting provider's load balancer IP.
+- **Subdomain (`www`)**: Add a `CNAME` record pointing to your hosting domain (e.g., `swapnilghosh.netlify.app`).
+- Enable automatic SSL/TLS certificate provisioning through Let's Encrypt.
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
