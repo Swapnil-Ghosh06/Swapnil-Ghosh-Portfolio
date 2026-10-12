@@ -266,6 +266,18 @@ Update personal information, site metadata, and plugins in `gatsby-config.js`:
 - `siteMetadata.author` - Author information and bio
 - `siteMetadata.siteUrl` - Canonical production URL
 
+### 🎨 Theme Tokens & CSS Variables
+
+The website utilizes CSS custom properties to switch between color modes dynamically:
+
+| CSS Variable | Light Theme | Dark Theme | Purpose |
+| :--- | :--- | :--- | :--- |
+| `--bg-primary` | `#ffffff` | `#0f172a` | Main background color |
+| `--bg-secondary` | `#f8fafc` | `#1e293b` | Card & container background |
+| `--text-primary` | `#0f172a` | `#f8fafc` | Primary body typography |
+| `--text-secondary` | `#64748b` | `#94a3b8` | Muted subtitles and dates |
+| `--accent-color` | `#3b82f6` | `#60a5fa` | Interactive links and buttons |
+
 ## 🔐 Environment Variables
 
 Create a `.env.development` or `.env.production` file at the root of `portfolio/` for environment-specific configs.
