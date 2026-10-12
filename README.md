@@ -206,6 +206,13 @@ npm run serve
 
 Blog posts and case studies are managed using Markdown files located in `src/markdown/`.
 
+### ✍️ Authoring a New Blog Post
+
+1. Create a new `.md` file inside `src/markdown/blog/` (e.g. `my-awesome-post.md`).
+2. Include the required YAML frontmatter at the top of the file.
+3. Write your content in standard GitHub Flavored Markdown.
+4. Save and run `yarn develop` to preview your post instantly with hot reloading.
+
 Each markdown document includes YAML frontmatter for metadata:
 
 ```yaml
