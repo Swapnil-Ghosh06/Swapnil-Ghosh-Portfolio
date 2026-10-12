@@ -104,6 +104,14 @@ portfolio/
 | `/blog/:slug` | `src/templates/blog-post.js` | Individual blog post view parsed from markdown |
 | `/404` | `src/pages/404.js` | Custom animated 404 Not Found error page |
 
+### 🧩 Component Catalog
+
+- **`Layout`**: Root page wrapper providing navigation header, responsive footer, and global SEO metadata.
+- **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
+- **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
+- **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
+- **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
+
 ## ⚙️ Getting Started
 
 ### Prerequisites
