@@ -360,6 +360,33 @@ To link a custom apex domain or subdomain:
 - **Subdomain (`www`)**: Add a `CNAME` record pointing to your hosting domain (e.g., `swapnilghosh.netlify.app`).
 - Enable automatic SSL/TLS certificate provisioning through Let's Encrypt.
 
+## 🔄 Continuous Integration
+
+Automated continuous integration workflow can be set up via GitHub Actions (`.github/workflows/ci.yml`):
+
+```yaml
+name: CI Build & Lint
+
+on:
+  push:
+    branches: [ master, main ]
+  pull_request:
+    branches: [ master, main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+          cache: 'yarn'
+      - run: yarn install --frozen-lockfile
+      - run: yarn build
+```
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
