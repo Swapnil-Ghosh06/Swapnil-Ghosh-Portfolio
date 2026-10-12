@@ -474,6 +474,13 @@ Special thanks to the Gatsby community, open-source React contributors, and icon
 
 We are committed to providing a friendly, safe, and welcoming environment for all contributors. Please treat everyone with respect and empathy. Harassment of any kind will not be tolerated.
 
+## 🔒 Security Policy
+
+If you discover a security vulnerability in this project:
+1. Please do **not** open a public issue.
+2. Email the details directly to Swapnil Ghosh via the contact channels below.
+3. Vulnerabilities will be addressed and patched promptly.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
