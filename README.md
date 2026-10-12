@@ -407,6 +407,18 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Mobile Safari (iOS)** | 14+ | Full Support |
 | **Chrome for Android** | Latest | Full Support |
 
+## 🔧 Troubleshooting
+
+### Cache and Schema Inconsistencies
+
+If GraphQL queries fail or pages do not reflect recent markdown edits, clear the Gatsby internal cache:
+```bash
+yarn clean
+# or
+gatsby clean
+```
+Then restart the development server with `yarn develop`.
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
