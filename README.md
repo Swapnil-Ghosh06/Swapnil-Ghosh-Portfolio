@@ -44,7 +44,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Responsive dark and light theme switching with `localStorage` persistence and automatic `prefers-color-scheme` OS detection
 - Fluid mobile-first responsive layout
 - Interactive technical blog articles and case studies
-- Code syntax highlighting with PrismJS
+- Syntax highlighting via PrismJS with custom themes, inline language labels, and line numbering
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
 - Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
 
