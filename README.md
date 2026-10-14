@@ -100,7 +100,8 @@ portfolio/
 │   ├── templates/        # Dynamic page templates (blog-post, project-view)
 │   ├── markdown/         # Markdown content files
 │   │   ├── blog/         # Articles with frontmatter metadata
-│   │   └── page/         # Static markdown pages
+│   │   ├── page/         # Static markdown pages
+│   │   └── projects/     # Project case study cards and summaries
 │   ├── styles/           # Global SCSS, design tokens, and mixins
 │   └── utils/            # Helper functions, date formatters, and slug helpers
 ├── static/               # Static assets (favicons, robots.txt, photos)
