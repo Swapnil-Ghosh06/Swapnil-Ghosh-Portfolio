@@ -59,6 +59,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
 - Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
 - Offline reading and resilient client-side caching powered by Service Worker (PWA)
+- Dynamic reading time estimator and instant keyword/tag filtering on blog archives
 
 ## 🏗️ Architecture
 
