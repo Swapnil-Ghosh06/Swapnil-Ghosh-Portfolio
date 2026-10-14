@@ -130,6 +130,7 @@ portfolio/
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
 - **`ProjectCard`**: Showcase card displaying repository metadata, tech badges, and demo links.
+- **`TagList`**: Filterable pill badges for categorical article tags and search keywords.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
