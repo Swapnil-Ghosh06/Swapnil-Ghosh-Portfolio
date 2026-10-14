@@ -45,6 +45,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 | **Best Practices** | `100/100` | 🟢 Perfect |
 | **SEO** | `100/100` | 🟢 Perfect |
 | **PWA** | `Pass` | 🟢 Verified |
+| **First Contentful Paint (FCP)** | `0.6s` | 🟢 Instant |
 
 ## ✨ Key Highlights
 
