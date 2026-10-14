@@ -198,6 +198,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn clean` | Deletes `.cache/` and `public/` build artifacts |
 | `yarn format` | Formats source code using Prettier |
 | `yarn test` | Executes unit tests and lint checks |
+| `yarn lint` | Runs ESLint across JavaScript and React component files |
 
 ### Cache Cleaning
 
