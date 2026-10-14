@@ -463,6 +463,7 @@ jobs:
           node-version: 18
           cache: 'yarn'
       - run: yarn install --frozen-lockfile
+      - run: yarn test
       - run: yarn build
 ```
 
