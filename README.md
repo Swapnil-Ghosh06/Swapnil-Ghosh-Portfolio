@@ -543,6 +543,7 @@ yarn install
 - [ ] Newsletter subscription form integration
 - [ ] Comment system powered by Giscus (GitHub Discussions)
 - [ ] Internationalization (i18n) multi-language localization support
+- [ ] Webmentions integration for decentralized social interactions
 
 ## ❓ Frequently Asked Questions (FAQ)
 
