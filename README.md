@@ -403,6 +403,14 @@ Configuration is defined in `netlify.toml`:
 3. Build command: `yarn build` (Output Directory: `public`).
 4. Click **Deploy**.
 
+### ⚡ Deploying to Cloudflare Pages
+
+1. In the Cloudflare Dashboard, navigate to **Compute (Workers) > Pages**.
+2. Connect your GitHub account and select `Portfolio-Swap`.
+3. Set Framework preset to **Gatsby**.
+4. Build command: `yarn build` | Build output directory: `public`.
+5. Environment variable: Set `NODE_VERSION` to `18`.
+
 ### 🐙 Deploying to GitHub Pages
 
 Install `gh-pages` and run the deploy script:
