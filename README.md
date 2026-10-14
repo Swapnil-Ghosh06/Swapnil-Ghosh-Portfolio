@@ -129,6 +129,7 @@ portfolio/
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
+- **`ProjectCard`**: Showcase card displaying repository metadata, tech badges, and demo links.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
