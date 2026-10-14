@@ -46,6 +46,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 | **SEO** | `100/100` | 🟢 Perfect |
 | **PWA** | `Pass` | 🟢 Verified |
 | **First Contentful Paint (FCP)** | `0.6s` | 🟢 Instant |
+| **Cumulative Layout Shift (CLS)** | `0.00` | 🟢 Zero Shift |
 
 ## ✨ Key Highlights
 
