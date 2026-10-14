@@ -486,6 +486,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Microsoft Edge** | 90+ | Full Support |
 | **Mobile Safari (iOS)** | 14+ | Full Support |
 | **Chrome for Android** | Latest | Full Support |
+| **Opera** | 76+ | Full Support |
 
 ## 🔧 Troubleshooting
 
