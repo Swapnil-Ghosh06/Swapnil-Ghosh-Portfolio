@@ -364,6 +364,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_GA_TRACKING_ID` | Google Analytics 4 Measurement ID | `G-XXXXXXXXXX` |
 | `GATSBY_SITE_NAME` | Website display title override | `Swapnil Ghosh | Portfolio` |
 | `GATSBY_GITHUB_USERNAME` | GitHub handle for automated API repository fetching | `swapnilg` |
+| `GATSBY_CONTACT_EMAIL` | Destination email for contact form submissions | `contact@swapnilghosh.dev` |
 
 ### 📊 Web Analytics Configuration
 
