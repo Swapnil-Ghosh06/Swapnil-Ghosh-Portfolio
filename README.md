@@ -126,6 +126,7 @@ portfolio/
 
 - **`Layout`**: Root page wrapper providing navigation header, responsive footer, and global SEO metadata.
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
+- **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
