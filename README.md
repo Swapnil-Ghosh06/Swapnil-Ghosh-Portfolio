@@ -320,6 +320,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--text-primary` | `#0f172a` | `#f8fafc` | Primary body typography |
 | `--text-secondary` | `#64748b` | `#94a3b8` | Muted subtitles and dates |
 | `--accent-color` | `#3b82f6` | `#60a5fa` | Interactive links and buttons |
+| `--border-color` | `#e2e8f0` | `#334155` | Card borders and divider rules |
 
 ### 🔤 Typography & FontSource
 
