@@ -338,6 +338,16 @@ To replace the default preview card:
 1. Save your custom 1200x630px banner as `static/images/og-preview.png`.
 2. Update the `defaultImage` property in `src/components/seo.js`.
 
+### 🌟 Favicon & App Manifest Icons
+
+App icons and favicons are stored in `static/favicon/`:
+- `favicon.ico`: 32x32 legacy browser shortcut icon
+- `icon-192x192.png`: PWA Android home screen launcher icon
+- `icon-512x512.png`: High-resolution splash screen and PWA icon
+- `apple-touch-icon.png`: 180x180 iOS Safari home screen bookmark icon
+
+Configure icon generation settings in `gatsby-config.js` under `gatsby-plugin-manifest`.
+
 ### 🚫 404 Error Page
 
 The 404 Not Found page is configured at `src/pages/404.js`.
