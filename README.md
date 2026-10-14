@@ -102,7 +102,7 @@ portfolio/
 │   │   ├── blog/         # Articles with frontmatter metadata
 │   │   └── page/         # Static markdown pages
 │   ├── styles/           # Global SCSS, design tokens, and mixins
-│   └── utils/            # Helper functions and formatters
+│   └── utils/            # Helper functions, date formatters, and slug helpers
 ├── static/               # Static assets (favicons, robots.txt, photos)
 ├── gatsby-config.js      # Plugin pipeline and site metadata
 ├── gatsby-node.js        # Dynamic slug and page creation logic
