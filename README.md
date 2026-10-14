@@ -362,6 +362,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_SITE_URL` | Canonical public URL used for SEO meta tags | `https://swapnilghosh.netlify.app` |
 | `GATSBY_DISQUS_SHORTNAME` | Optional shortname for comments integration | `swapnil-portfolio` |
 | `GATSBY_GA_TRACKING_ID` | Google Analytics 4 Measurement ID | `G-XXXXXXXXXX` |
+| `GATSBY_SITE_NAME` | Website display title override | `Swapnil Ghosh | Portfolio` |
 
 ### 📊 Web Analytics Configuration
 
