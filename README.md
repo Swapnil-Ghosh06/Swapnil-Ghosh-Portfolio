@@ -200,6 +200,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn test` | Executes unit tests and lint checks |
 | `yarn lint` | Runs ESLint across JavaScript and React component files |
 | `yarn lint:fix` | Automatically fixes autofixable ESLint errors |
+| `yarn type-check` | Runs TypeScript/JSDoc type validation across codebase |
 
 ### Cache Cleaning
 
