@@ -509,6 +509,15 @@ npm rebuild --arch=x64 --platform=linux sharp
 rm -rf node_modules yarn.lock && yarn install
 ```
 
+### Port 8000 Already in Use
+
+If the development server indicates that port 8000 is occupied:
+```bash
+yarn develop -p 8001
+# or terminate the lingering process
+npx kill-port 8000
+```
+
 ### Node Memory Limit During Large Builds
 
 For large image processing builds, expand Node's memory ceiling:
