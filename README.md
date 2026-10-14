@@ -228,6 +228,18 @@ yarn serve
 npm run serve
 ```
 
+### 🐳 Docker Quickstart
+
+To run the portfolio in an isolated Docker container:
+
+```bash
+# Build the Docker image
+docker build -t portfolio-swap .
+
+# Run the containerized server
+docker run -p 8000:8000 portfolio-swap
+```
+
 ## 📝 Content Management
 
 Blog posts and case studies are managed using Markdown files located in `src/markdown/`.
