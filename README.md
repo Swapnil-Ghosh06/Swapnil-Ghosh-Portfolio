@@ -86,6 +86,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Typography** | FontSource self-hosted Google Fonts |
 | **Deployment** | Netlify Continuous Deployment |
 | **Package Management** | Yarn / npm |
+| **Search & Indexing** | FlexSearch, Lunr, Client-side AST Indexing |
 
 ## 📁 Directory Structure
 
