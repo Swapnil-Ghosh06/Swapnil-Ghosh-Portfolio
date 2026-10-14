@@ -321,6 +321,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--text-secondary` | `#64748b` | `#94a3b8` | Muted subtitles and dates |
 | `--accent-color` | `#3b82f6` | `#60a5fa` | Interactive links and buttons |
 | `--border-color` | `#e2e8f0` | `#334155` | Card borders and divider rules |
+| `--card-bg` | `#ffffff` | `#1e293b` | Surface elevation background for cards |
 
 ### 🔤 Typography & FontSource
 
