@@ -542,6 +542,7 @@ yarn install
 - [ ] Interactive live code sandbox for web experiment articles
 - [ ] Newsletter subscription form integration
 - [ ] Comment system powered by Giscus (GitHub Discussions)
+- [ ] Internationalization (i18n) multi-language localization support
 
 ## ❓ Frequently Asked Questions (FAQ)
 
