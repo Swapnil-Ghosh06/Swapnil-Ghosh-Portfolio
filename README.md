@@ -161,6 +161,7 @@ Data is queried declaratively via GraphQL:
   nvm use 18 || nvm use 20
   ```
 - Yarn or npm
+- Docker & Docker Compose (optional for isolated container builds)
 
 ### Installation
 
