@@ -275,6 +275,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `tags` | `Array` | No | List of categorical tags (e.g. `['React', 'Gatsby']`) |
 | `featuredImage` | `String` | No | Relative path to social share hero image |
 | `draft` | `Boolean` | No | Set to `true` to hide post from production builds |
+| `canonicalUrl` | `String` | No | Cross-post canonical URL to prevent SEO duplicate content penalties |
 
 ### 💻 Code Syntax & Highlight Blocks
 
