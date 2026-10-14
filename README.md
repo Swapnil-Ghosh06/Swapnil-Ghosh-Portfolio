@@ -58,6 +58,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Syntax highlighting via PrismJS with custom themes, inline language labels, and line numbering
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
 - Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
+- Offline reading and resilient client-side caching powered by Service Worker (PWA)
 
 ## 🏗️ Architecture
 
