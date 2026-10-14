@@ -562,6 +562,11 @@ Yes! The project is open-source under the MIT License. Feel free to fork and cus
 Update the navigation link array in <code>src/components/header.js</code> and create the matching page in <code>src/pages/</code>.
 </details>
 
+<details>
+<summary><b>How does the theme switcher detect OS color preferences?</b></summary>
+The theme manager reads <code>window.matchMedia('(prefers-color-scheme: dark)')</code> on first load. If the user manually toggles the theme, the explicit choice is saved to <code>localStorage</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
