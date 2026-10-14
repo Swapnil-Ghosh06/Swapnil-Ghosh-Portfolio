@@ -277,6 +277,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `draft` | `Boolean` | No | Set to `true` to hide post from production builds |
 | `canonicalUrl` | `String` | No | Cross-post canonical URL to prevent SEO duplicate content penalties |
 | `author` | `String` | No | Override default author name for guest contributors |
+| `updated` | `String` | No | Last revised date in `YYYY-MM-DD` format |
 
 ### 💻 Code Syntax & Highlight Blocks
 
