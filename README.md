@@ -420,6 +420,18 @@ yarn add -D gh-pages
 yarn deploy
 ```
 
+### ☁️ Deploying to AWS S3 & CloudFront
+
+1. Build static assets: `yarn build`.
+2. Sync the `public/` directory with your S3 bucket:
+   ```bash
+   aws s3 sync public/ s3://my-portfolio-bucket --delete
+   ```
+3. Invalidate CloudFront edge distribution cache:
+   ```bash
+   aws cloudfront create-invalidation --distribution-id YOUR_DIST_ID --paths "/*"
+   ```
+
 ### 🏷️ Custom Domain & DNS Settings
 
 To link a custom apex domain or subdomain:
