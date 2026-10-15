@@ -620,6 +620,7 @@ git checkout-index --force --all
 - [ ] Webmentions integration for decentralized social interactions
 - [ ] Accessible audio tactile sound effects on dark/light mode toggle
 - [ ] Offline notification toast banner when device connection is lost
+- [ ] In-browser WebAssembly code execution engine for interactive tutorials
 
 ## ❓ Frequently Asked Questions (FAQ)
 
