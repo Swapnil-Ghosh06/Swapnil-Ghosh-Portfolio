@@ -339,6 +339,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--border-color` | `#e2e8f0` | `#334155` | Card borders and divider rules |
 | `--card-bg` | `#ffffff` | `#1e293b` | Surface elevation background for cards |
 | `--code-bg` | `#f1f5f9` | `#0b1120` | Inline code snippet and pre block background |
+| `--selection-bg` | `#bfdbfe` | `#1e3a8a` | Highlighted text selection color |
 
 ### 🔤 Typography & FontSource
 
