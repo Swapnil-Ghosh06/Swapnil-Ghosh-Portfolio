@@ -547,6 +547,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Mobile Safari (iOS)** | 14+ | Full Support |
 | **Chrome for Android** | Latest | Full Support |
 | **Opera** | 76+ | Full Support |
+| **Samsung Internet** | 14+ | Full Support |
 
 ## 🔧 Troubleshooting
 
