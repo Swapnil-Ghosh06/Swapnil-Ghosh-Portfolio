@@ -312,7 +312,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 
 ### 💻 Code Syntax & Highlight Blocks
 
-Code snippets in markdown support syntax highlighting for JavaScript, Python, CSS, HTML, Bash, and more:
+Code snippets in markdown support syntax highlighting for JavaScript, TypeScript, Python, CSS, HTML, Bash, JSON, and YAML:
 
 ````markdown
 ```javascript
