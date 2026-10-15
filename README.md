@@ -440,6 +440,13 @@ Configuration is defined in `netlify.toml`:
   status = 200
 ```
 
+### 🚀 Deploying to Render
+
+1. Create a new **Static Site** on [Render](https://render.com).
+2. Connect your GitHub repository.
+3. Build Command: `yarn build` | Publish Directory: `public`.
+4. Click **Create Static Site**.
+
 ### ▲ Deploying to Vercel
 
 1. Import your GitHub repository into [Vercel](https://vercel.com).
