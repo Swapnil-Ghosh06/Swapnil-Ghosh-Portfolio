@@ -592,6 +592,11 @@ Update the navigation link array in <code>src/components/header.js</code> and cr
 The theme manager reads <code>window.matchMedia('(prefers-color-scheme: dark)')</code> on first load. If the user manually toggles the theme, the explicit choice is saved to <code>localStorage</code>.
 </details>
 
+<details>
+<summary><b>How does the PWA service worker refresh cache on new deployments?</b></summary>
+The service worker uses a stale-while-revalidate strategy for HTML and immutable hashed cache for JavaScript bundles. When a new deployment occurs, clients receive the updated version automatically on background refresh.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
