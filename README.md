@@ -403,6 +403,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_CONTACT_EMAIL` | Destination email for contact form submissions | `contact@swapnilghosh.dev` |
 | `GATSBY_SITE_DESCRIPTION` | Fallback meta description for search engine previews | `Software Engineer & Tech Blogger` |
 | `GATSBY_ALGOLIA_APP_ID` | Optional Algolia Search Application ID | `APP_XXXXXXXX` |
+| `GATSBY_ALGOLIA_SEARCH_KEY` | Public client-side Algolia search query key | `KEY_XXXXXXXX` |
 
 ### 📊 Web Analytics Configuration
 
