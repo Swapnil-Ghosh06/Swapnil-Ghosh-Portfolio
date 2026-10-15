@@ -95,6 +95,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Icons & Graphics** | React Icons (FontAwesome, Feather, Devicons), SVGO |
 | **Analytics & Telemetry** | Google Analytics 4, Privacy-first Anonymization |
 | **Hosting & Edge CDN** | Netlify Global High-Availability CDN, AWS S3 / CloudFront |
+| **Form Handling** | Netlify Forms, Honeypot Spam Protection |
 
 ## 📁 Directory Structure
 
