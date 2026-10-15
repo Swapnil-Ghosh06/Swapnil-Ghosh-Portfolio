@@ -649,6 +649,11 @@ The theme manager reads <code>window.matchMedia('(prefers-color-scheme: dark)')<
 The service worker uses a stale-while-revalidate strategy for HTML and immutable hashed cache for JavaScript bundles. When a new deployment occurs, clients receive the updated version automatically on background refresh.
 </details>
 
+<details>
+<summary><b>How can I speed up local image processing during development?</b></summary>
+Gatsby processes images with Sharp asynchronously. In development, placeholder blur-ups are generated quickly while high-res transforms are cached in <code>.cache/</code> for instant subsequent loads.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
