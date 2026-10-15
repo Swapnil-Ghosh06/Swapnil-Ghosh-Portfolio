@@ -654,6 +654,11 @@ The service worker uses a stale-while-revalidate strategy for HTML and immutable
 Gatsby processes images with Sharp asynchronously. In development, placeholder blur-ups are generated quickly while high-res transforms are cached in <code>.cache/</code> for instant subsequent loads.
 </details>
 
+<details>
+<summary><b>Why are fonts bundled with FontSource rather than CDN links?</b></summary>
+Bundling fonts self-hosted with FontSource eliminates third-party DNS lookups, protects visitor privacy (GDPR compliant), and avoids Render-Blocking Resources flags in Lighthouse audits.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
