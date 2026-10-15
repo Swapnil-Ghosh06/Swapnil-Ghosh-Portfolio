@@ -568,6 +568,7 @@ yarn install
 - [ ] Comment system powered by Giscus (GitHub Discussions)
 - [ ] Internationalization (i18n) multi-language localization support
 - [ ] Webmentions integration for decentralized social interactions
+- [ ] Accessible audio tactile sound effects on dark/light mode toggle
 
 ## ❓ Frequently Asked Questions (FAQ)
 
