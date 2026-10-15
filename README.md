@@ -48,6 +48,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 | **First Contentful Paint (FCP)** | `0.6s` | 🟢 Instant |
 | **Cumulative Layout Shift (CLS)** | `0.00` | 🟢 Zero Shift |
 | **Time to Interactive (TTI)** | `0.8s` | 🟢 Fast |
+| **Speed Index** | `0.7s` | 🟢 Top Tier |
 
 ## ✨ Key Highlights
 
