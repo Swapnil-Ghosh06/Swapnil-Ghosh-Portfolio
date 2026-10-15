@@ -63,6 +63,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Offline reading and resilient client-side caching powered by Service Worker (PWA)
 - Dynamic reading time estimator and instant keyword/tag filtering on blog archives
 - Rich Schema.org JSON-LD structured data markup for optimized Google Search results
+- Accessible 'Skip to content' navigation bypass link for screen reader and keyboard power users
 
 ## 🏗️ Architecture
 
