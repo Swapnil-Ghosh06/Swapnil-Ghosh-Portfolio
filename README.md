@@ -537,6 +537,11 @@ yarn develop -p 8001
 npx kill-port 8000
 ```
 
+To expose the development server across local network devices:
+```bash
+yarn develop -H 0.0.0.0
+```
+
 ### Node Memory Limit During Large Builds
 
 For large image processing builds, expand Node's memory ceiling:
