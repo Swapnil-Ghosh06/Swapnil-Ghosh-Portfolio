@@ -172,7 +172,7 @@ Data is queried declaratively via GraphQL:
   ```bash
   nvm use 18 || nvm use 20
   ```
-- Yarn or npm
+- Yarn, npm, or pnpm
 - Docker & Docker Compose (optional for isolated container builds)
 
 ### Installation
