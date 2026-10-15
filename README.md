@@ -47,6 +47,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 | **PWA** | `Pass` | 🟢 Verified |
 | **First Contentful Paint (FCP)** | `0.6s` | 🟢 Instant |
 | **Cumulative Layout Shift (CLS)** | `0.00` | 🟢 Zero Shift |
+| **Time to Interactive (TTI)** | `0.8s` | 🟢 Fast |
 
 ## ✨ Key Highlights
 
