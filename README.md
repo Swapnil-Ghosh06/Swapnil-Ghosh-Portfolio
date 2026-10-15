@@ -383,6 +383,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_SITE_NAME` | Website display title override | `Swapnil Ghosh | Portfolio` |
 | `GATSBY_GITHUB_USERNAME` | GitHub handle for automated API repository fetching | `swapnilg` |
 | `GATSBY_CONTACT_EMAIL` | Destination email for contact form submissions | `contact@swapnilghosh.dev` |
+| `GATSBY_SITE_DESCRIPTION` | Fallback meta description for search engine previews | `Software Engineer & Tech Blogger` |
 
 ### 📊 Web Analytics Configuration
 
