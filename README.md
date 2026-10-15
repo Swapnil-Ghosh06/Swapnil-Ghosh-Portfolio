@@ -154,6 +154,7 @@ portfolio/
 - **`ScrollToTop`**: Smooth floating button allowing users to glide back to page top.
 - **`ReadingProgress`**: Animated reading indicator displaying scroll percentage across articles.
 - **`Breadcrumb`**: Accessible hierarchical navigational path with Schema.org markup.
+- **`TableOfContents`**: Sticky in-page table of contents linking directly to section headings.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
