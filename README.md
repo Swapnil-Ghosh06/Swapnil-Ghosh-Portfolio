@@ -308,6 +308,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `keywords` | `Array` | No | List of comma-delimited SEO discovery keywords |
 | `series` | `String` | No | Name of multi-part article series for sequential linking |
 | `robots` | `String` | No | Custom SEO crawler directives (e.g. `noindex, nofollow`) |
+| `toc` | `Boolean` | No | Enable or disable sticky in-page table of contents sidebar |
 
 ### 💻 Code Syntax & Highlight Blocks
 
