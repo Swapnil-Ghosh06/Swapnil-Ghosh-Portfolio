@@ -93,6 +93,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Search & Indexing** | FlexSearch, Lunr, Client-side AST Indexing |
 | **Code Quality** | ESLint, Prettier, Husky git commit hooks |
 | **Icons & Graphics** | React Icons (FontAwesome, Feather, Devicons), SVGO |
+| **Analytics & Telemetry** | Google Analytics 4, Privacy-first Anonymization |
 
 ## 📁 Directory Structure
 
