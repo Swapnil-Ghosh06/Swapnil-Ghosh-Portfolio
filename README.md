@@ -293,6 +293,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `updated` | `String` | No | Last revised date in `YYYY-MM-DD` format |
 | `featured` | `Boolean` | No | Pin article to featured highlights grid on homepage |
 | `keywords` | `Array` | No | List of comma-delimited SEO discovery keywords |
+| `series` | `String` | No | Name of multi-part article series for sequential linking |
 
 ### 💻 Code Syntax & Highlight Blocks
 
