@@ -619,6 +619,7 @@ git checkout-index --force --all
 - [ ] Internationalization (i18n) multi-language localization support
 - [ ] Webmentions integration for decentralized social interactions
 - [ ] Accessible audio tactile sound effects on dark/light mode toggle
+- [ ] Offline notification toast banner when device connection is lost
 
 ## ❓ Frequently Asked Questions (FAQ)
 
