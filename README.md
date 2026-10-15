@@ -50,6 +50,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 | **Time to Interactive (TTI)** | `0.8s` | 🟢 Fast |
 | **Speed Index** | `0.7s` | 🟢 Top Tier |
 | **Total Blocking Time (TBT)** | `0ms` | 🟢 Zero Blocking |
+| **Interaction to Next Paint (INP)** | `< 50ms` | 🟢 Responsive |
 
 ## ✨ Key Highlights
 
