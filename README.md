@@ -705,6 +705,6 @@ Created and maintained by Swapnil Ghosh.
 - ✉️ Email: Contact via portfolio form
 
 ---
-*Crafted with ❤️ by Swapnil Ghosh • Documentation v3.1 • Last updated: October 2026*
+*Crafted with ❤️ by Swapnil Ghosh • Documentation v3.2 • Last updated: October 2026*
 
 [↑ Back to Top](#portfolio---swapnil-ghosh)
