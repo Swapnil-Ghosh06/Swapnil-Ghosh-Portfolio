@@ -169,7 +169,7 @@ Data is queried declaratively via GraphQL:
 
 ### Prerequisites
 
-- Git installed on your system
+- Git (v2.28+ recommended for default main/master support)
 - Gatsby CLI (optional but recommended for CLI workflows):
   ```bash
   npm install -g gatsby-cli
