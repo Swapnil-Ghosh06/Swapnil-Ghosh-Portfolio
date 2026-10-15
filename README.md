@@ -220,6 +220,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn serve` | Serves the production build locally on port 9000 for preview |
 | `yarn clean` | Deletes `.cache/` and `public/` build artifacts |
 | `yarn format` | Formats source code using Prettier |
+| `yarn format:check` | Verifies code formatting conformance without modifying files |
 | `yarn test` | Executes unit tests and lint checks |
 | `yarn lint` | Runs ESLint across JavaScript and React component files |
 | `yarn lint:fix` | Automatically fixes autofixable ESLint errors |
