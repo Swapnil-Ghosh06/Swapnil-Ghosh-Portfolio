@@ -559,7 +559,7 @@ yarn clean
 # or
 gatsby clean
 ```
-Then restart the development server with `yarn develop`.
+Then restart the development server with `yarn develop` (or start with `--clean-content` to rebuild schemas from scratch).
 
 ### Sharp / libvips Native Binding Errors
 
