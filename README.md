@@ -513,6 +513,15 @@ jobs:
         with:
           node-version: '20.x'
           cache: 'yarn'
+      - name: Cache Gatsby .cache and public
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache
+            public
+          key: ${{ runner.os }}-gatsby-cache-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-gatsby-cache-
       - run: yarn install --frozen-lockfile
       - run: yarn test
       - run: yarn build
