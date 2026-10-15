@@ -49,6 +49,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 | **Cumulative Layout Shift (CLS)** | `0.00` | 🟢 Zero Shift |
 | **Time to Interactive (TTI)** | `0.8s` | 🟢 Fast |
 | **Speed Index** | `0.7s` | 🟢 Top Tier |
+| **Total Blocking Time (TBT)** | `0ms` | 🟢 Zero Blocking |
 
 ## ✨ Key Highlights
 
