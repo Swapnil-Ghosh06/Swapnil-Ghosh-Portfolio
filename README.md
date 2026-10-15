@@ -100,6 +100,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Analytics & Telemetry** | Google Analytics 4, Privacy-first Anonymization |
 | **Hosting & Edge CDN** | Netlify Global High-Availability CDN, AWS S3 / CloudFront |
 | **Form Handling** | Netlify Forms, Honeypot Spam Protection |
+| **Data Sources** | Local Markdown / MDX, Contentful / Strapi (compatible) |
 
 ## 📁 Directory Structure
 
