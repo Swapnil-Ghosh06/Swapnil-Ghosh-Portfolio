@@ -419,7 +419,12 @@ The repository is configured for automated builds and deployment via Netlify usi
 - **Build Command**: `yarn build`
 - **Publish Directory**: `public/`
 
-Can also be deployed to Vercel, GitHub Pages, or AWS S3 as static HTML.
+Can also be deployed to Vercel, GitHub Pages, Render, or AWS S3 as static HTML.
+
+Deploy instant branch previews via the Netlify CLI:
+```bash
+npx netlify deploy --dir=public
+```
 
 ### 🌐 Netlify Configuration
 
