@@ -152,6 +152,7 @@ portfolio/
 - **`CodeBlock`**: Custom syntax-highlighted code container with one-click copy button.
 - **`ShareButtons`**: Social sharing shortcuts for Twitter/X, LinkedIn, and clipboard link copy.
 - **`ScrollToTop`**: Smooth floating button allowing users to glide back to page top.
+- **`ReadingProgress`**: Animated reading indicator displaying scroll percentage across articles.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
