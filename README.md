@@ -307,6 +307,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `featured` | `Boolean` | No | Pin article to featured highlights grid on homepage |
 | `keywords` | `Array` | No | List of comma-delimited SEO discovery keywords |
 | `series` | `String` | No | Name of multi-part article series for sequential linking |
+| `robots` | `String` | No | Custom SEO crawler directives (e.g. `noindex, nofollow`) |
 
 ### 💻 Code Syntax & Highlight Blocks
 
