@@ -599,6 +599,14 @@ rm -rf node_modules yarn.lock .cache public
 yarn install
 ```
 
+### Line Ending Discrepancies (CRLF vs LF)
+
+If Git reports unwanted file changes across operating systems:
+```bash
+git config core.autocrlf input
+git checkout-index --force --all
+```
+
 ## 🗺️ Roadmap & Planned Enhancements
 
 - [x] Responsive layout with theme switching (Light / Dark)
