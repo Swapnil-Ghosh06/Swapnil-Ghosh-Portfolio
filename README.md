@@ -142,6 +142,7 @@ portfolio/
 - **`ProjectCard`**: Showcase card displaying repository metadata, tech badges, and demo links.
 - **`TagList`**: Filterable pill badges for categorical article tags and search keywords.
 - **`CodeBlock`**: Custom syntax-highlighted code container with one-click copy button.
+- **`ShareButtons`**: Social sharing shortcuts for Twitter/X, LinkedIn, and clipboard link copy.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
