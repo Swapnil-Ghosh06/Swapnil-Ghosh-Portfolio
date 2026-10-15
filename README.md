@@ -357,6 +357,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--code-bg` | `#f1f5f9` | `#0b1120` | Inline code snippet and pre block background |
 | `--selection-bg` | `#bfdbfe` | `#1e3a8a` | Highlighted text selection color |
 | `--card-shadow` | `0 4px 6px rgba(0,0,0,0.05)` | `0 4px 6px rgba(0,0,0,0.3)` | Elevation drop shadow for hoverable cards |
+| `--font-sans` | `Inter, sans-serif` | `Inter, sans-serif` | Primary sans-serif font family |
 
 ### 🔤 Typography & FontSource
 
