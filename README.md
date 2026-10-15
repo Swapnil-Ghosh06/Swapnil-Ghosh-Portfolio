@@ -328,6 +328,7 @@ console.log(greeting);
 - Images render with responsive lazy-loading and blur-up placeholder effects.
 - SVG vector illustrations and logos are automatically optimized via SVGO to minimize payload size.
 - Next-gen image format negotiation prioritizes AVIF with automatic fallback to WebP and compressed PNG/JPEG.
+- CSS `aspect-ratio` reserving prevents Cumulative Layout Shift (CLS) during asynchronous image load.
 
 ### ⏱️ Drafts & Scheduling
 
