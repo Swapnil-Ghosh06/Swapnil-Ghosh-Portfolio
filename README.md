@@ -328,6 +328,8 @@ console.log(greeting);
 ```
 ````
 
+Code blocks include a one-click copy button that provides immediate visual feedback ("Copied!") when clipboard synchronization succeeds.
+
 ### 🖼️ Media & Image Optimization
 
 - Place post-specific images either co-located in `src/markdown/blog/images/` or in `static/images/`.
