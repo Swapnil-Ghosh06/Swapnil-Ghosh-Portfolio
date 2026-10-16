@@ -338,6 +338,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 - SVG vector illustrations and logos are automatically optimized via SVGO to minimize payload size.
 - Next-gen image format negotiation prioritizes AVIF with automatic fallback to WebP and compressed PNG/JPEG.
 - CSS `aspect-ratio` reserving prevents Cumulative Layout Shift (CLS) during asynchronous image load.
+- Automated `srcset` generation renders optimized responsive image sizes tailored for mobile, tablet, and retina screens.
 
 ### ⏱️ Drafts & Scheduling
 
