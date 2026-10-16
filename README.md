@@ -135,6 +135,7 @@ portfolio/
 | `/projects` | `src/pages/projects.js` | Interactive showcase of open-source libraries and apps |
 | `/tags` | `src/pages/tags.js` | Tag cloud catalog grouping articles by topic |
 | `/series` | `src/pages/series.js` | Curated multi-part article series and learning paths |
+| `/search` | `src/pages/search.js` | Instant client-side full-text search across all articles |
 | `/blog` | `src/pages/blog.js` | Archive of published articles sorted chronologically |
 | `/blog/:slug` | `src/templates/blog-post.js` | Individual blog post view parsed from markdown |
 | `/404` | `src/pages/404.js` | Custom animated 404 Not Found error page |
