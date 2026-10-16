@@ -604,6 +604,12 @@ For large image processing builds, expand Node's memory ceiling:
 NODE_OPTIONS="--max-old-space-size=4096" yarn build
 ```
 
+### Netlify Build Timeouts
+
+If high image counts cause deploy timeouts on CI:
+- Ensure Gatsby incremental build cache plugin is installed (`netlify-plugin-gatsby-cache`).
+- Avoid re-processing static SVGs through Sharp.
+
 ### Corrupted Node Modules Reinstallation
 
 When experiencing elusive module resolution errors:
