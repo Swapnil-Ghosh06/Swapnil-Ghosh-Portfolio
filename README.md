@@ -678,6 +678,11 @@ Gatsby processes images with Sharp asynchronously. In development, placeholder b
 Bundling fonts self-hosted with FontSource eliminates third-party DNS lookups, protects visitor privacy (GDPR compliant), and avoids Render-Blocking Resources flags in Lighthouse audits.
 </details>
 
+<details>
+<summary><b>How do visitors subscribe to new articles via RSS?</b></summary>
+The blog produces a compliant RSS 2.0 XML feed at <code>/rss.xml</code>. Visitors can copy this URL into Feedbin, Feedly, NetNewsWire, or any podcast/feed reader.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
