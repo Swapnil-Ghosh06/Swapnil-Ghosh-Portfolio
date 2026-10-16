@@ -362,6 +362,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--text-primary` | `#0f172a` | `#f8fafc` | Primary body typography |
 | `--text-secondary` | `#64748b` | `#94a3b8` | Muted subtitles and dates |
 | `--accent-color` | `#3b82f6` | `#60a5fa` | Interactive links and buttons |
+| `--success-color` | `#10b981` | `#34d399` | Success notifications and status pills |
 | `--border-color` | `#e2e8f0` | `#334155` | Card borders and divider rules |
 | `--card-bg` | `#ffffff` | `#1e293b` | Surface elevation background for cards |
 | `--code-bg` | `#f1f5f9` | `#0b1120` | Inline code snippet and pre block background |
