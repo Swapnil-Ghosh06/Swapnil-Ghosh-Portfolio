@@ -158,6 +158,7 @@ portfolio/
 - **`Breadcrumb`**: Accessible hierarchical navigational path with Schema.org markup.
 - **`TableOfContents`**: Sticky in-page table of contents linking directly to section headings.
 - **`NewsletterForm`**: Asynchronous newsletter subscription box with instant email validation.
+- **`Badge`**: Versatile status and skill tag badge supporting multiple visual color variants.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
