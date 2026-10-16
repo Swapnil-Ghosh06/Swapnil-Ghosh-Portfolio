@@ -187,7 +187,7 @@ Data is queried declaratively via GraphQL:
   ```bash
   nvm use 18 || nvm use 20
   ```
-- Yarn, npm, or pnpm
+- Yarn, npm, or pnpm (Node Corepack enabled: `corepack enable`)
 - Docker & Docker Compose (optional for isolated container builds)
 
 ### Installation
