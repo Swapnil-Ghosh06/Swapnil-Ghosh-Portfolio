@@ -416,6 +416,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_SITE_DESCRIPTION` | Fallback meta description for search engine previews | `Software Engineer & Tech Blogger` |
 | `GATSBY_ALGOLIA_APP_ID` | Optional Algolia Search Application ID | `APP_XXXXXXXX` |
 | `GATSBY_ALGOLIA_SEARCH_KEY` | Public client-side Algolia search query key | `KEY_XXXXXXXX` |
+| `GATSBY_GISCUS_REPO` | GitHub Discussions repository for Giscus comments | `swapnilg/Portfolio-Swap` |
 
 ### 📊 Web Analytics Configuration
 
