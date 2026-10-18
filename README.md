@@ -736,6 +736,11 @@ Bundling fonts self-hosted with FontSource eliminates third-party DNS lookups, p
 The blog produces a compliant RSS 2.0 XML feed at <code>/rss.xml</code>. Visitors can copy this URL into Feedbin, Feedly, NetNewsWire, or any podcast/feed reader.
 </details>
 
+<details>
+<summary><b>How does sitemap.xml update when new posts are added?</b></summary>
+During production builds, <code>gatsby-plugin-sitemap</code> traverses GraphQL routes and automatically appends every valid page and blog post URL to <code>/sitemap.xml</code> with appropriate changefreq and priority attributes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
