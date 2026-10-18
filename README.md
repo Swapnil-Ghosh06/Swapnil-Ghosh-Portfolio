@@ -283,6 +283,9 @@ docker build -t portfolio-swap .
 
 # Run the containerized server
 docker run -p 8000:8000 portfolio-swap
+
+# Or start via Docker Compose
+docker compose up -d
 ```
 
 ## 📝 Content Management
