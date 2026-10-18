@@ -668,6 +668,15 @@ git config core.autocrlf input
 git checkout-index --force --all
 ```
 
+### Detached Git HEAD Recovery
+
+If local HEAD becomes detached during rebase:
+```bash
+git branch backup-work
+git checkout master
+git merge backup-work
+```
+
 ## 🗺️ Roadmap & Planned Enhancements
 
 - [x] Responsive layout with theme switching (Light / Dark)
