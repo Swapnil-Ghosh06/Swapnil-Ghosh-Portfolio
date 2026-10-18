@@ -168,6 +168,7 @@ portfolio/
 - **`SearchBar`**: Real-time debounce search input filtering posts by keyword, tag, or title.
 - **`Pagination`**: Accessible page navigation controls for large multi-page blog archives.
 - **`SocialLinks`**: Configurable row of verified social media icons with safe rel attributes.
+- **`SkeletonLoader`**: Fluid placeholder shimmer animation during asynchronous content fetching.
 - **`Badge`**: Versatile status and skill tag badge supporting multiple visual color variants.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
