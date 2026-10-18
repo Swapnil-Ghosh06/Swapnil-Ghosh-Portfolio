@@ -593,6 +593,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Chrome for Android** | Latest | Full Support |
 | **Opera** | 76+ | Full Support |
 | **Samsung Internet** | 14+ | Full Support |
+| **Brave Browser** | Latest | Full Support |
 
 ## 🔧 Troubleshooting
 
