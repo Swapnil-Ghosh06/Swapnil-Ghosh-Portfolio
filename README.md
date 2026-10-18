@@ -241,6 +241,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn lint:fix` | Automatically fixes autofixable ESLint errors |
 | `yarn type-check` | Runs TypeScript/JSDoc type validation across codebase |
 | `yarn serve:docker` | Builds and runs the Docker production image locally |
+| `yarn serve:clean` | Performs clean cache reset before building and serving production |
 | `yarn analyze` | Generates Webpack bundle visualizer report to inspect bundle sizes |
 | `yarn deploy` | Builds static assets and publishes directly to deployment target |
 | `yarn postinstall` | Automatically configures Git hooks and patches local dependencies |
