@@ -741,6 +741,11 @@ The blog produces a compliant RSS 2.0 XML feed at <code>/rss.xml</code>. Visitor
 During production builds, <code>gatsby-plugin-sitemap</code> traverses GraphQL routes and automatically appends every valid page and blog post URL to <code>/sitemap.xml</code> with appropriate changefreq and priority attributes.
 </details>
 
+<details>
+<summary><b>How does the site prevent dark mode flash of unstyled content (FOUC)?</b></summary>
+A lightweight inline script in Gatsby's HTML wrapper reads the stored theme preference before body rendering, applying the proper CSS classes before paint.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
