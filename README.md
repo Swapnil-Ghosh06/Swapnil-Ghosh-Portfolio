@@ -105,6 +105,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Form Handling** | Netlify Forms, Honeypot Spam Protection |
 | **Data Sources** | Local Markdown / MDX, Contentful / Strapi (compatible) |
 | **Testing** | Jest, React Testing Library |
+| **Performance Monitoring** | Web Vitals API, Google Lighthouse CI |
 | **Compression & Bundling** | Brotli & Gzip static compression, Webpack 5 code-splitting |
 
 ## 📁 Directory Structure
