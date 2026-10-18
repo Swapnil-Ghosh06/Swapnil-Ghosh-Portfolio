@@ -106,6 +106,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Data Sources** | Local Markdown / MDX, Contentful / Strapi (compatible) |
 | **Testing** | Jest, React Testing Library |
 | **Performance Monitoring** | Web Vitals API, Google Lighthouse CI |
+| **Security & Headers** | CSP, HSTS, X-Frame-Options, Subresource Integrity (SRI) |
 | **Compression & Bundling** | Brotli & Gzip static compression, Webpack 5 code-splitting |
 
 ## 📁 Directory Structure
