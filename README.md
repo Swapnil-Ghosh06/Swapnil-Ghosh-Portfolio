@@ -692,6 +692,7 @@ git merge backup-work
 - [ ] Offline notification toast banner when device connection is lost
 - [ ] In-browser WebAssembly code execution engine for interactive tutorials
 - [ ] Native browser View Transitions API for seamless cross-page morph animations
+- [ ] Local reading list bookmarks with offline storage via IndexedDB
 
 ## ❓ Frequently Asked Questions (FAQ)
 
