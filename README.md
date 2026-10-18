@@ -68,6 +68,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Dynamic reading time estimator and instant keyword/tag filtering on blog archives
 - Rich Schema.org JSON-LD structured data markup for optimized Google Search results
 - Accessible 'Skip to content' navigation bypass link for screen reader and keyboard power users
+- Respects `prefers-reduced-motion` media queries by disabling decorative CSS animations
 - Dynamic OpenGraph preview card generation for high-impact social media sharing
 - Smart viewport link preloading and route prefetching for near-instant page transitions
 
