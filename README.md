@@ -797,6 +797,7 @@ Created and maintained by Swapnil Ghosh.
 - 💼 LinkedIn: [Swapnil Ghosh](https://linkedin.com)
 - 🐙 GitHub: [@swapnilg](https://github.com/swapnilg)
 - ✉️ Email: Contact via portfolio form
+- 📡 RSS Feed: [swapnilghosh.netlify.app/rss.xml](https://swapnilghosh.netlify.app/rss.xml)
 
 ---
 *Crafted with ❤️ by Swapnil Ghosh • Documentation v3.3 • Last updated: October 2026*
