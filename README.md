@@ -774,6 +774,13 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 Contributions, issues, and feature requests are welcome!
 Please check existing issues before submitting pull requests. Feel free to open a ticket in the [Issues tab](https://github.com/swapnilg/Portfolio-Swap/issues).
 
+### 🌿 Branch Naming Conventions
+
+- `feature/description` - New functionality or additions
+- `fix/issue-description` - Bug fixes and patches
+- `docs/topic-updated` - Documentation improvements
+- `refactor/component-name` - Code reorganization
+
 ### 💡 Commit Message Guidelines
 
 This repository follows [Conventional Commits](https://www.conventionalcommits.org/):
