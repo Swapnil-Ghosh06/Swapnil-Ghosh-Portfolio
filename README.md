@@ -567,6 +567,8 @@ jobs:
             ${{ runner.os }}-gatsby-cache-
       - run: yarn install --frozen-lockfile
       - run: yarn test
+      - name: Validate Markdown Links
+        run: npx markdown-link-check src/markdown/**/*.md --config .mlc_config.json || true
       - run: yarn build
 ```
 
