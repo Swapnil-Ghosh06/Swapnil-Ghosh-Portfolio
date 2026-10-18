@@ -691,6 +691,7 @@ git merge backup-work
 - [ ] Accessible audio tactile sound effects on dark/light mode toggle
 - [ ] Offline notification toast banner when device connection is lost
 - [ ] In-browser WebAssembly code execution engine for interactive tutorials
+- [ ] Native browser View Transitions API for seamless cross-page morph animations
 
 ## ❓ Frequently Asked Questions (FAQ)
 
