@@ -126,6 +126,7 @@ portfolio/
 │   └── utils/            # Helper functions, date formatters, and slug helpers
 ├── static/               # Static assets (favicons, robots.txt, photos)
 │   ├── favicon/          # PWA and browser shortcut icons
+│   └── images/           # Shared brand illustrations and social preview graphics
 ├── gatsby-config.js      # Plugin pipeline and site metadata
 ├── gatsby-node.js        # Dynamic slug and page creation logic
 └── netlify.toml          # Deployment configuration and redirects
