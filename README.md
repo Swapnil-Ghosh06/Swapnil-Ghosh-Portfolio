@@ -651,6 +651,15 @@ rm -rf node_modules yarn.lock .cache public
 yarn install
 ```
 
+### Custom Domain DNS Propagation Delays
+
+When assigning a custom domain, global DNS records can take up to 24 hours to resolve. You can verify propagation using:
+```bash
+dig +short A swapnilghosh.dev
+# or inspect NS records
+dig +short NS swapnilghosh.dev
+```
+
 ### Line Ending Discrepancies (CRLF vs LF)
 
 If Git reports unwanted file changes across operating systems:
