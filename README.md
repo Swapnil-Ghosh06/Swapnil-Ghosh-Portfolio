@@ -330,6 +330,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `toc` | `Boolean` | No | Enable or disable sticky in-page table of contents sidebar |
 | `heroCredit` | `String` | No | Attribution text and license info for featured post image |
 | `audioUrl` | `String` | No | Optional URL to audio narration or companion podcast episode |
+| `math` | `Boolean` | No | Enables KaTeX LaTeX mathematical formula rendering |
 
 ### 💻 Code Syntax & Highlight Blocks
 
