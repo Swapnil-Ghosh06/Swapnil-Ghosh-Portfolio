@@ -67,6 +67,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - Offline reading and resilient client-side caching powered by Service Worker (PWA)
 - Dynamic reading time estimator and instant keyword/tag filtering on blog archives
 - Rich Schema.org JSON-LD structured data markup for optimized Google Search results
+- Self-referencing and syndication-ready canonical URL tags preventing duplicate indexing
 - Accessible 'Skip to content' navigation bypass link for screen reader and keyboard power users
 - Respects `prefers-reduced-motion` media queries by disabling decorative CSS animations
 - Dynamic OpenGraph preview card generation for high-impact social media sharing
