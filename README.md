@@ -371,6 +371,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 - Images render with responsive lazy-loading, blur-up placeholder effects, and SVG traced outlines.
 - SVG vector illustrations and logos are automatically optimized via SVGO to minimize payload size.
 - Next-gen image format negotiation prioritizes AVIF with automatic fallback to WebP and compressed PNG/JPEG.
+- Native HTML5 `<picture>` elements provide standards-compliant fallback for older browser engines.
 - CSS `aspect-ratio` reserving prevents Cumulative Layout Shift (CLS) during asynchronous image load.
 - Automated `srcset` generation renders optimized responsive image sizes tailored for mobile, tablet, and retina screens.
 
