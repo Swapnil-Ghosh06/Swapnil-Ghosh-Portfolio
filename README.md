@@ -495,6 +495,11 @@ Configuration is defined in `netlify.toml`:
   to = "/index.html"
   status = 200
 
+[[redirects]]
+  from = "/old-blog/*"
+  to = "/blog/:splat"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
