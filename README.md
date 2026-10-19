@@ -178,6 +178,7 @@ portfolio/
 - **`SkeletonLoader`**: Fluid placeholder shimmer animation during asynchronous content fetching.
 - **`Badge`**: Versatile status and skill tag badge supporting multiple visual color variants.
 - **`Modal`**: Accessible dialog overlay with focus trap, backdrop blur, and escape key listener.
+- **`Tooltip`**: Lightweight floating contextual hint positioned via CSS anchor or floating-ui.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
