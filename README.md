@@ -735,6 +735,7 @@ git merge backup-work
 - [ ] Native browser View Transitions API for seamless cross-page morph animations
 - [ ] Local reading list bookmarks with offline storage via IndexedDB
 - [ ] User-configurable reading speed multiplier for customized reading time estimates
+- [ ] Content-based related articles recommendation engine using tag co-occurrence
 
 ## ❓ Frequently Asked Questions (FAQ)
 
