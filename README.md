@@ -108,6 +108,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Data Sources** | Local Markdown / MDX, Contentful / Strapi (compatible) |
 | **Font Optimization** | FontSource (self-hosted), zero FOIT/FOUT font-display swap |
 | **Feeds & Metadata** | `gatsby-plugin-sitemap`, `gatsby-plugin-feed` (RSS 2.0) |
+| **Head Management** | React Helmet, Gatsby Head API (SSR meta injection) |
 | **Testing** | Jest, React Testing Library |
 | **Performance Monitoring** | Web Vitals API, Google Lighthouse CI |
 | **Security & Headers** | CSP, HSTS, X-Frame-Options, Subresource Integrity (SRI) |
