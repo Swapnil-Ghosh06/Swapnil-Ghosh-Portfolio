@@ -734,6 +734,7 @@ git merge backup-work
 - [ ] In-browser WebAssembly code execution engine for interactive tutorials
 - [ ] Native browser View Transitions API for seamless cross-page morph animations
 - [ ] Local reading list bookmarks with offline storage via IndexedDB
+- [ ] User-configurable reading speed multiplier for customized reading time estimates
 
 ## ❓ Frequently Asked Questions (FAQ)
 
