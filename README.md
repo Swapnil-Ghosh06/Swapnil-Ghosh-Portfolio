@@ -459,6 +459,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_FORM_ENDPOINT` | Custom endpoint URL for serverless contact form handler | `https://api.example.com/contact` |
 | `GATSBY_PREVIEW_SECRET` | Secret token authorizing live headless CMS drafting previews | `sec_XXXXXXXX` |
 | `GATSBY_SENTRY_DSN` | Sentry DSN endpoint for production JavaScript error logging | `https://xxx@sentry.io/xxx` |
+| `GATSBY_ENABLE_COMMENTS` | Global feature flag toggle for comment discussion threads | `true` |
 
 ### 📊 Web Analytics Configuration
 
