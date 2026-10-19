@@ -348,6 +348,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `heroCredit` | `String` | No | Attribution text and license info for featured post image |
 | `audioUrl` | `String` | No | Optional URL to audio narration or companion podcast episode |
 | `math` | `Boolean` | No | Enables KaTeX LaTeX mathematical formula rendering |
+| `comments` | `Boolean` | No | Explicitly toggle comment stream display on a per-post basis |
 
 ### 💻 Code Syntax & Highlight Blocks
 
