@@ -106,6 +106,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Hosting & Edge CDN** | Netlify Global High-Availability CDN, AWS S3 / CloudFront |
 | **Form Handling** | Netlify Forms, Honeypot Spam Protection |
 | **Data Sources** | Local Markdown / MDX, Contentful / Strapi (compatible) |
+| **Font Optimization** | FontSource (self-hosted), zero FOIT/FOUT font-display swap |
 | **Testing** | Jest, React Testing Library |
 | **Performance Monitoring** | Web Vitals API, Google Lighthouse CI |
 | **Security & Headers** | CSP, HSTS, X-Frame-Options, Subresource Integrity (SRI) |
