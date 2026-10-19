@@ -511,6 +511,14 @@ Configuration is defined in `netlify.toml`:
 3. Build Command: `yarn build` | Publish Directory: `public`.
 4. Click **Create Static Site**.
 
+### ⚡ Deploying to Surge.sh
+
+Deploy in seconds with the single-command static web publishing tool:
+```bash
+yarn build
+npx surge public swapnilghosh.surge.sh
+```
+
 ### ▲ Deploying to Vercel
 
 1. Import your GitHub repository into [Vercel](https://vercel.com).
