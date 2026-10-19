@@ -630,6 +630,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Opera** | 76+ | Full Support |
 | **Samsung Internet** | 14+ | Full Support |
 | **Brave Browser** | Latest | Full Support |
+| **Vivaldi** | Latest | Full Support |
 
 ## 🔧 Troubleshooting
 
