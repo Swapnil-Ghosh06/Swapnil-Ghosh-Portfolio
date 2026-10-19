@@ -601,6 +601,8 @@ jobs:
             ${{ runner.os }}-gatsby-cache-
       - run: yarn install --frozen-lockfile
       - run: yarn test
+      - name: Dependency Security Audit
+        run: yarn audit --level high || true
       - name: Validate Markdown Links
         run: npx markdown-link-check src/markdown/**/*.md --config .mlc_config.json || true
       - run: yarn build
