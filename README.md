@@ -409,6 +409,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--card-shadow` | `0 4px 6px rgba(0,0,0,0.05)` | `0 4px 6px rgba(0,0,0,0.3)` | Elevation drop shadow for hoverable cards |
 | `--font-sans` | `Inter, sans-serif` | `Inter, sans-serif` | Primary sans-serif font family |
 | `--font-mono` | `JetBrains Mono, monospace` | `JetBrains Mono, monospace` | Monospace font family for code snippets |
+| `--line-height-base` | `1.7` | `1.7` | Optimal typography line-height for readability |
 
 ### 🔤 Typography & FontSource
 
