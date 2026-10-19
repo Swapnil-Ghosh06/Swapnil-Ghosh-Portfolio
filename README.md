@@ -789,6 +789,11 @@ During production builds, <code>gatsby-plugin-sitemap</code> traverses GraphQL r
 A lightweight inline script in Gatsby's HTML wrapper reads the stored theme preference before body rendering, applying the proper CSS classes before paint.
 </details>
 
+<details>
+<summary><b>When should I use useStaticQuery vs a page query?</b></summary>
+Use <code>useStaticQuery</code> inside UI components (like Header, Footer, SEO) where GraphQL queries do not require dynamic variables. Use page queries inside <code>src/pages/</code> and <code>src/templates/</code> when querying specific variables (like markdown slug or tag filters).
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
