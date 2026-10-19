@@ -848,6 +848,6 @@ Created and maintained by Swapnil Ghosh.
 - 📡 RSS Feed: [swapnilghosh.netlify.app/rss.xml](https://swapnilghosh.netlify.app/rss.xml)
 
 ---
-*Crafted with ❤️ by Swapnil Ghosh • Documentation v3.4 • Last updated: October 2026*
+*Crafted with ❤️ by Swapnil Ghosh • Documentation v3.5 • Last updated: October 2026*
 
 [↑ Back to Top](#portfolio---swapnil-ghosh)
