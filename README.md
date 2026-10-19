@@ -642,6 +642,10 @@ yarn clean
 # or
 gatsby clean
 ```
+If Gatsby complains that a process is already running, remove stale lock files:
+```bash
+rm -f .cache/.develop.lock
+```
 Then restart the development server with `yarn develop` (or start with `--clean-content` to rebuild schemas from scratch).
 
 ### Sharp / libvips Native Binding Errors
