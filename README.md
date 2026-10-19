@@ -349,6 +349,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `audioUrl` | `String` | No | Optional URL to audio narration or companion podcast episode |
 | `math` | `Boolean` | No | Enables KaTeX LaTeX mathematical formula rendering |
 | `comments` | `Boolean` | No | Explicitly toggle comment stream display on a per-post basis |
+| `license` | `String` | No | Content license declaration (e.g. `CC-BY-4.0`) |
 
 ### 💻 Code Syntax & Highlight Blocks
 
