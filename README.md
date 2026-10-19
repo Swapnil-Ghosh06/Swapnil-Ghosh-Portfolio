@@ -401,6 +401,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--warning-color` | `#f59e0b` | `#fbbf24` | Alert warnings and caution callouts |
 | `--danger-color` | `#ef4444` | `#f87171` | Error alerts and destructive actions |
 | `--border-radius` | `8px` | `8px` | Default corner rounding for cards and buttons |
+| `--focus-ring` | `0 0 0 3px rgba(59,130,246,0.5)` | `0 0 0 3px rgba(96,165,250,0.5)` | High-visibility focus indicator for keyboard navigation |
 | `--border-color` | `#e2e8f0` | `#334155` | Card borders and divider rules |
 | `--card-bg` | `#ffffff` | `#1e293b` | Surface elevation background for cards |
 | `--code-bg` | `#f1f5f9` | `#0b1120` | Inline code snippet and pre block background |
