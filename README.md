@@ -154,6 +154,7 @@ portfolio/
 | `/rss.xml` | Generated static artifact | Automated RSS 2.0 XML syndication feed |
 | `/sitemap.xml` | Generated static artifact | XML search engine index sitemap |
 | `/manifest.webmanifest` | Generated static artifact | Progressive Web App install manifest |
+| `/robots.txt` | `static/robots.txt` | Search engine indexing rules and sitemap location |
 
 ### 🧩 Component Catalog
 
