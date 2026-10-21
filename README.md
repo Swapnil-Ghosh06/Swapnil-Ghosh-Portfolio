@@ -187,6 +187,7 @@ portfolio/
 - **`ExternalLink`**: Secure outbound anchor tag automatically applying `rel='noopener noreferrer'`.
 - **`CopyButton`**: Standalone clipboard copy trigger button with dynamic animated checkmark icon.
 - **`Accordion`**: Accessible collapsible disclosures component for interactive FAQs and notes.
+- **`HeroBio`**: Homepage hero banner introducing author role, animated avatar, and social handles.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
