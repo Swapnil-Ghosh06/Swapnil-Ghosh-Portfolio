@@ -895,6 +895,14 @@ Please check existing issues before submitting pull requests. Feel free to open 
 - `docs/topic-updated` - Documentation improvements
 - `refactor/component-name` - Code reorganization
 
+### 📝 Pull Request Checklist
+
+Before submitting a pull request, ensure:
+- [ ] Code passes linting: `yarn lint`
+- [ ] Production build succeeds: `yarn build`
+- [ ] New components have clean, accessible markup
+- [ ] Documentation has been updated to reflect changes
+
 ### 💡 Commit Message Guidelines
 
 This repository follows [Conventional Commits](https://www.conventionalcommits.org/):
