@@ -354,7 +354,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `tags` | `Array` | No | List of categorical tags (e.g. `['React', 'Gatsby']`) |
 | `featuredImage` | `String` | No | Relative path to social share hero image |
 | `draft` | `Boolean` | No | Set to `true` to hide post from production builds |
-| `canonicalUrl` | `String` | No | Cross-post canonical URL to prevent SEO duplicate content penalties |
+| `canonicalUrl` | `String` | No | Cross-post canonical URL to prevent SEO duplicate content penalties (or `canonical_url`) |
 | `author` | `String` | No | Override default author name for guest contributors |
 | `updated` | `String` | No | Last revised date in `YYYY-MM-DD` format |
 | `featured` | `Boolean` | No | Pin article to featured highlights grid on homepage |
