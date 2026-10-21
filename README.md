@@ -686,6 +686,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Brave Browser** | Latest | Full Support |
 | **Vivaldi** | Latest | Full Support |
 | **Arc Browser** | Latest | Full Support |
+| **DuckDuckGo Privacy Browser** | Latest | Full Support |
 
 ## 🔧 Troubleshooting
 
