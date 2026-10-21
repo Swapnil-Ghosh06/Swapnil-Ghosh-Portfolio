@@ -855,6 +855,11 @@ Use <code>useStaticQuery</code> inside UI components (like Header, Footer, SEO) 
 If a blog post specifies a <code>featuredImage</code> in its YAML frontmatter, that image is prioritized. Otherwise, the fallback 1200x630 banner from <code>static/images/og-preview.png</code> is used.
 </details>
 
+<details>
+<summary><b>Are analytics beacons sent during local development?</b></summary>
+No. The analytics plugin is conditionally initialized only in production environments (`NODE_ENV === 'production'`), ensuring your local development page views never pollute production analytics data.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
