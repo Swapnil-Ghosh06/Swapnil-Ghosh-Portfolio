@@ -159,6 +159,7 @@ portfolio/
 | `/sitemap.xml` | Generated static artifact | XML search engine index sitemap |
 | `/manifest.webmanifest` | Generated static artifact | Progressive Web App install manifest |
 | `/robots.txt` | `static/robots.txt` | Search engine indexing rules and sitemap location |
+| `/privacy` | `src/pages/privacy.js` | Privacy policy and zero-tracking analytics disclosure |
 
 ### 🧩 Component Catalog
 
