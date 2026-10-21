@@ -917,6 +917,7 @@ This repository follows [Conventional Commits](https://www.conventionalcommits.o
 Created and maintained by Swapnil Ghosh.
 
 - 💼 LinkedIn: [Swapnil Ghosh](https://linkedin.com)
+- 🦋 Bluesky: [@swapnilg.bsky.social](https://bsky.app)
 - 🐙 GitHub: [@swapnilg](https://github.com/swapnilg)
 - ✉️ Email: Contact via portfolio form
 - 📡 RSS Feed: [swapnilghosh.netlify.app/rss.xml](https://swapnilghosh.netlify.app/rss.xml)
