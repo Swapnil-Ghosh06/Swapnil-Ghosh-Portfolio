@@ -671,6 +671,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Samsung Internet** | 14+ | Full Support |
 | **Brave Browser** | Latest | Full Support |
 | **Vivaldi** | Latest | Full Support |
+| **Arc Browser** | Latest | Full Support |
 
 ## 🔧 Troubleshooting
 
