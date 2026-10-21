@@ -477,6 +477,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_SENTRY_DSN` | Sentry DSN endpoint for production JavaScript error logging | `https://xxx@sentry.io/xxx` |
 | `GATSBY_ENABLE_COMMENTS` | Global feature flag toggle for comment discussion threads | `true` |
 | `GATSBY_TWITTER_HANDLE` | Twitter/X username used for `twitter:creator` social card tags | `@swapnilg` |
+| `GATSBY_CACHE_BUSTER` | Optional deployment timestamp string forcing asset cache bust | `20261021` |
 
 ### 📊 Web Analytics Configuration
 
