@@ -566,6 +566,8 @@ yarn add -D gh-pages
 yarn deploy
 ```
 
+When deploying to GitHub Pages with a custom domain, ensure a `CNAME` file is generated inside `public/` (or stored in `static/CNAME`).
+
 ### ☁️ Deploying to AWS S3 & CloudFront
 
 1. Build static assets: `yarn build`.
