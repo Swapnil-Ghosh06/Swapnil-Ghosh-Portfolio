@@ -186,6 +186,7 @@ portfolio/
 - **`Tooltip`**: Lightweight floating contextual hint positioned via CSS anchor or floating-ui.
 - **`ExternalLink`**: Secure outbound anchor tag automatically applying `rel='noopener noreferrer'`.
 - **`CopyButton`**: Standalone clipboard copy trigger button with dynamic animated checkmark icon.
+- **`Accordion`**: Accessible collapsible disclosures component for interactive FAQs and notes.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
