@@ -58,6 +58,7 @@ A modern, responsive web application showcasing engineering projects, technical 
 - WCAG 2.1 Level AA compliant with semantic HTML5 elements, ARIA labels, and full keyboard navigation
 - Responsive dark and light theme switching with `localStorage` persistence and automatic `prefers-color-scheme` OS detection
 - Silky 200ms CSS color-property transitions preventing abrupt screen flashing during theme changes
+- Clean CSS `@media print` styling rules stripping navigation chrome for clutter-free paper/PDF printing
 - High-contrast color ratios exceeding WCAG AAA standard guidelines across light and dark modes
 - Fluid mobile-first layout tested across mobile, tablet, and widescreen desktop viewport breakpoints
 - Interactive technical blog articles and case studies
