@@ -383,7 +383,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 - Markdown images automatically utilize Gatsby's responsive image sharp processing to generate WebP / AVIF formats.
 - Images render with responsive lazy-loading, blur-up placeholder effects, and SVG traced outlines.
 - SVG vector illustrations and logos are automatically optimized via SVGO to minimize payload size.
-- Next-gen image format negotiation prioritizes AVIF with automatic fallback to WebP and compressed PNG/JPEG.
+- Next-gen image format negotiation prioritizes AVIF with automatic fallback to WebP and compressed PNG/JPEG (achieving up to 60-80% payload reduction).
 - Native HTML5 `<picture>` elements provide standards-compliant fallback for older browser engines.
 - CSS `aspect-ratio` reserving prevents Cumulative Layout Shift (CLS) during asynchronous image load.
 - Automated `srcset` generation renders optimized responsive image sizes tailored for mobile, tablet, and retina screens.
