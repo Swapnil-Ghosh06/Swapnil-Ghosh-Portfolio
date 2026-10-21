@@ -217,9 +217,11 @@ Data is queried declaratively via GraphQL:
   ```bash
   node -v
   ```
-  If using Node Version Manager (`nvm`):
+  If using Node Version Manager (`nvm` or `fnm`):
   ```bash
   nvm use 18 || nvm use 20
+  # or using Fast Node Manager
+  fnm use 20
   ```
 - Yarn, npm, or pnpm (Node Corepack enabled: `corepack enable`, or Volta toolchain pinned)
 - Docker & Docker Compose (optional for isolated container builds)
