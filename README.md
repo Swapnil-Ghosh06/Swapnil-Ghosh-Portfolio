@@ -568,6 +568,24 @@ yarn deploy
 
 When deploying to GitHub Pages with a custom domain, ensure a `CNAME` file is generated inside `public/` (or stored in `static/CNAME`).
 
+### 🦊 Deploying to GitLab Pages
+
+Configure `.gitlab-ci.yml`:
+```yaml
+pages:
+  image: node:20
+  stage: deploy
+  script:
+    - yarn install
+    - yarn build --prefix-paths
+    - mv public public_site && mv public_site public
+  artifacts:
+    paths:
+      - public
+  only:
+    - master
+```
+
 ### ☁️ Deploying to AWS S3 & CloudFront
 
 1. Build static assets: `yarn build`.
