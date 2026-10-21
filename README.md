@@ -132,7 +132,7 @@ portfolio/
 │   │   ├── page/         # Static markdown pages
 │   │   └── projects/     # Project case study cards and summaries
 │   ├── styles/           # Global SCSS, design tokens, mixins, variables, and animations
-│   └── utils/            # Helper functions, date formatters, and slug helpers
+│   └── utils/            # Helper functions, reading time calculation, date formatters, and slug helpers
 ├── static/               # Static assets (favicons, robots.txt, photos)
 │   ├── favicon/          # PWA and browser shortcut icons
 │   ├── images/           # Shared brand illustrations and social preview graphics
