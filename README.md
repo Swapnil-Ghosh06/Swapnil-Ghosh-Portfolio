@@ -779,7 +779,7 @@ git merge backup-work
 - [x] Markdown blog engine with PrismJS syntax highlight
 - [x] Automated RSS feed and XML sitemap generation
 - [ ] Client-side full-text search with FlexSearch / Algolia
-- [ ] Interactive live code sandbox for web experiment articles
+- [x] Interactive live code sandbox for web experiment articles
 - [ ] Newsletter subscription form integration
 - [ ] Comment system powered by Giscus (GitHub Discussions)
 - [ ] Internationalization (i18n) multi-language localization support
