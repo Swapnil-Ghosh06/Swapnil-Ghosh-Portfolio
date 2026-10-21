@@ -881,6 +881,11 @@ If a blog post specifies a <code>featuredImage</code> in its YAML frontmatter, t
 No. The analytics plugin is conditionally initialized only in production environments (`NODE_ENV === 'production'`), ensuring your local development page views never pollute production analytics data.
 </details>
 
+<details>
+<summary><b>How are SSL/TLS certificates handled for custom domains?</b></summary>
+When hosting on Netlify or Cloudflare Pages, SSL/TLS certificates from Let's Encrypt are provisioned and renewed automatically without manual intervention.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
