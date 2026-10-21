@@ -362,6 +362,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `comments` | `Boolean` | No | Explicitly toggle comment stream display on a per-post basis |
 | `license` | `String` | No | Content license declaration (e.g. `CC-BY-4.0`) |
 | `redirect_from` | `Array` | No | Legacy URLs that should client-redirect to this post |
+| `pinned` | `Boolean` | No | Pinned to top of author blog archive listing |
 
 ### 💻 Code Syntax & Highlight Blocks
 
