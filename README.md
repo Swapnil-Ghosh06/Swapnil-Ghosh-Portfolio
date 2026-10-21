@@ -644,6 +644,8 @@ jobs:
       - name: Validate Markdown Links
         run: npx markdown-link-check src/markdown/**/*.md --config .mlc_config.json || true
       - run: yarn build
+      - name: Verify Bundle Output
+        run: test -d public && test -f public/index.html
 ```
 
 ### ⚡ Automated Lighthouse CI
