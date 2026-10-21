@@ -189,6 +189,7 @@ portfolio/
 - **`Accordion`**: Accessible collapsible disclosures component for interactive FAQs and notes.
 - **`HeroBio`**: Homepage hero banner introducing author role, animated avatar, and social handles.
 - **`Timeline`**: Vertical chronological career and milestone component with animated badges.
+- **`Callout`**: Styled visual notice boxes for markdown tips, warnings, and code notes.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
 ### 🔄 GraphQL Data Pipeline
