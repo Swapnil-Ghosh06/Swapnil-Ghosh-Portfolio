@@ -4,7 +4,7 @@
 
 Personal developer portfolio, interactive engineering project showcase, and technical blog website built with Gatsby and React.
 
-## 📑 Table of Contents.
+## 📑 Table of Contents
 
 - [Live Demo](#-live-demo)
 - [Overview](#-overview)
