@@ -689,6 +689,12 @@ rm -f .cache/.develop.lock
 ```
 Then restart the development server with `yarn develop` (or start with `--clean-content` to rebuild schemas from scratch).
 
+### Missing GraphQL Slug Fields
+
+If a GraphQL query errors with `Cannot query field "slug" on type "MarkdownRemark"`:
+- Verify that `onCreateNode` in `gatsby-node.js` successfully calls `createFilePath`.
+- Ensure the markdown document resides within the configured `gatsby-source-filesystem` path.
+
 ### Sharp / libvips Native Binding Errors
 
 If you encounter native binary architecture errors with `sharp` after switching Node versions:
