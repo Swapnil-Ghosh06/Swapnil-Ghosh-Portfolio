@@ -702,6 +702,11 @@ If Gatsby complains that a process is already running, remove stale lock files:
 ```bash
 rm -f .cache/.develop.lock
 ```
+
+To opt out of anonymous Gatsby telemetry collection:
+```bash
+npx gatsby telemetry --disable
+```
 Then restart the development server with `yarn develop` (or start with `--clean-content` to rebuild schemas from scratch).
 
 ### Missing GraphQL Slug Fields
