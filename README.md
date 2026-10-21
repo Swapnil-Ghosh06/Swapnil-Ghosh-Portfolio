@@ -361,6 +361,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `math` | `Boolean` | No | Enables KaTeX LaTeX mathematical formula rendering |
 | `comments` | `Boolean` | No | Explicitly toggle comment stream display on a per-post basis |
 | `license` | `String` | No | Content license declaration (e.g. `CC-BY-4.0`) |
+| `redirect_from` | `Array` | No | Legacy URLs that should client-redirect to this post |
 
 ### 💻 Code Syntax & Highlight Blocks
 
