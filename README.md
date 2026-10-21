@@ -262,6 +262,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn test:watch` | Runs Jest in interactive watch mode for TDD workflows |
 | `yarn info:env` | Outputs Gatsby environment and diagnostic system specifications |
 | `yarn audit:fix` | Runs npm/yarn package vulnerability scan and performs security fixes |
+| `yarn staged` | Executes lint-staged on pre-commit staged files |
 | `yarn lint` | Runs ESLint across JavaScript and React component files |
 | `yarn lint:fix` | Automatically fixes autofixable ESLint errors |
 | `yarn type-check` | Runs TypeScript/JSDoc type validation across codebase |
