@@ -756,6 +756,14 @@ git config core.autocrlf input
 git checkout-index --force --all
 ```
 
+### Out-of-Sync Package Locks
+
+If yarn/npm report package integrity checksum mismatches:
+```bash
+yarn cache clean
+yarn install --check-files
+```
+
 ### Detached Git HEAD Recovery
 
 If local HEAD becomes detached during rebase:
