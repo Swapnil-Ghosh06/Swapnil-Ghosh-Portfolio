@@ -921,6 +921,7 @@ Created and maintained by Swapnil Ghosh.
 - 🐙 GitHub: [@swapnilg](https://github.com/swapnilg)
 - ✉️ Email: Contact via portfolio form
 - 📡 RSS Feed: [swapnilghosh.netlify.app/rss.xml](https://swapnilghosh.netlify.app/rss.xml)
+- 🔑 PGP Fingerprint: Available upon request for encrypted communications
 
 ---
 *Crafted with ❤️ by Swapnil Ghosh • Documentation v3.5 • Last updated: October 2026*
