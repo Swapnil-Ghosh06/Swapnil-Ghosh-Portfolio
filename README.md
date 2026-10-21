@@ -508,6 +508,7 @@ Deploy instant branch previews via the Netlify CLI:
 ```bash
 npx netlify deploy --dir=public
 ```
+Pull requests automatically receive unique Netlify Preview URLs with live feedback widgets.
 
 ### 🌐 Netlify Configuration
 
