@@ -850,6 +850,11 @@ A lightweight inline script in Gatsby's HTML wrapper reads the stored theme pref
 Use <code>useStaticQuery</code> inside UI components (like Header, Footer, SEO) where GraphQL queries do not require dynamic variables. Use page queries inside <code>src/pages/</code> and <code>src/templates/</code> when querying specific variables (like markdown slug or tag filters).
 </details>
 
+<details>
+<summary><b>How are OpenGraph social share previews generated?</b></summary>
+If a blog post specifies a <code>featuredImage</code> in its YAML frontmatter, that image is prioritized. Otherwise, the fallback 1200x630 banner from <code>static/images/og-preview.png</code> is used.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
