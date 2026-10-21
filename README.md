@@ -812,6 +812,7 @@ git merge backup-work
 - [ ] User-configurable reading speed multiplier for customized reading time estimates
 - [ ] Content-based related articles recommendation engine using tag co-occurrence
 - [ ] Multi-part article series progress tracker with sequential next/previous banners
+- [ ] Personal annual reading goal tracker and stats dashboard
 
 ## ❓ Frequently Asked Questions (FAQ)
 
