@@ -866,7 +866,7 @@ If you find this portfolio template helpful, please consider giving it a star on
 
 ## 🌟 Acknowledgements
 
-Special thanks to the Gatsby community, open-source React contributors, and icons from React Icons.
+Special thanks to the Gatsby community, open-source React contributors, Netlify, and icons from React Icons.
 
 ## 📜 Code of Conduct
 
