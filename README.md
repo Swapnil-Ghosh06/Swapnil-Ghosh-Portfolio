@@ -375,6 +375,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 - Native HTML5 `<picture>` elements provide standards-compliant fallback for older browser engines.
 - CSS `aspect-ratio` reserving prevents Cumulative Layout Shift (CLS) during asynchronous image load.
 - Automated `srcset` generation renders optimized responsive image sizes tailored for mobile, tablet, and retina screens.
+- Lazy-loaded embedded media widgets and iframes minimizing third-party script execution overhead.
 
 ### ⏱️ Drafts & Scheduling
 
