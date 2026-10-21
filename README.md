@@ -161,6 +161,7 @@ portfolio/
 | `/manifest.webmanifest` | Generated static artifact | Progressive Web App install manifest |
 | `/robots.txt` | `static/robots.txt` | Search engine indexing rules and sitemap location |
 | `/privacy` | `src/pages/privacy.js` | Privacy policy and zero-tracking analytics disclosure |
+| `/resume` | `src/pages/resume.js` | Dedicated digital curriculum vitae and career timeline |
 
 ### 🧩 Component Catalog
 
