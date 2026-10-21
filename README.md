@@ -791,6 +791,7 @@ git merge backup-work
 - [ ] Local reading list bookmarks with offline storage via IndexedDB
 - [ ] User-configurable reading speed multiplier for customized reading time estimates
 - [ ] Content-based related articles recommendation engine using tag co-occurrence
+- [ ] Multi-part article series progress tracker with sequential next/previous banners
 
 ## ❓ Frequently Asked Questions (FAQ)
 
