@@ -342,6 +342,9 @@ docker run -p 8000:8000 portfolio-swap
 
 # Or start via Docker Compose
 docker compose up -d
+
+# To stop the running container
+docker compose down
 ```
 
 ## 📝 Content Management
