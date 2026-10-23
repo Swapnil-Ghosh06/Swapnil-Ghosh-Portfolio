@@ -993,7 +993,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
-Please check existing issues before submitting pull requests. Feel free to open a ticket in the [Issues tab](https://github.com/swapnilg/Portfolio-Swap/issues).
+Please check existing issues before submitting pull requests. For major architectural changes or large refactors, please open a discussion issue first so we can align on design decisions. Feel free to open a ticket in the [Issues tab](https://github.com/swapnilg/Portfolio-Swap/issues).
 
 ### 🌿 Branch Naming Conventions
 
