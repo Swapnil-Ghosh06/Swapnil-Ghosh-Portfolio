@@ -787,6 +787,8 @@ If the development server indicates that port 8000 is occupied:
 yarn develop -p 8001
 # or terminate the lingering process
 npx kill-port 8000
+# or locate process manually
+lsof -i :8000
 ```
 
 To expose the development server across local network devices:
