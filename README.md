@@ -101,6 +101,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Framework** | [Gatsby](https://www.gatsbyjs.com/) v3+, [React](https://reactjs.org/) 17+ |
 | **Data Layer** | GraphQL schema, Gatsby Node APIs, StaticQueries |
 | **Styling** | Emotion, Sass / SCSS modules, CSS Custom Properties |
+| **CSS Preprocessing** | PostCSS, Autoprefixer, CSS Modules local scoping |
 | **Content Engine** | `gatsby-transformer-remark`, PrismJS, Markdown AST |
 | **Markdown Plugins** | `gatsby-remark-images`, `gatsby-remark-autolink-headers`, `gatsby-remark-prismjs` |
 | **Typography** | FontSource self-hosted Google Fonts |
