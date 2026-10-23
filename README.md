@@ -376,6 +376,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | Field | Type | Required | Description |
 | :--- | :---: | :---: | :--- |
 | `title` | `String` | Yes | Headline of the post |
+| `subtitle` | `String` | No | Secondary subheading providing immediate context |
 | `date` | `String` | Yes | Publication date in `YYYY-MM-DD` format |
 | `description` | `String` | Yes | Brief summary used for preview card & SEO meta description |
 | `path` | `String` | Yes | Route slug (e.g. `/blog/my-post`) |
