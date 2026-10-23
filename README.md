@@ -218,6 +218,7 @@ portfolio/
 Data is queried declaratively via GraphQL:
 
 - **Static Queries (`useStaticQuery`)**: Component-level queries for site metadata, navigation items, and theme settings.
+- **GraphQL Fragments**: Reusable query fragments collocated with components (`PostCardFragment`, `SiteMetaFragment`).
 - **Page Queries**: Page-level queries retrieving markdown content, featured images, and frontmatter.
 - **Slug Generation**: Handled in `gatsby-node.js` via `createFilePath` to produce clean URL paths.
 
