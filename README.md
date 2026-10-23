@@ -280,6 +280,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn develop` | Starts Gatsby development server with hot-reload on port 8000 |
 | `yarn dev:clean` | Wipes Gatsby cache and immediately launches development server |
 | `yarn build` | Creates optimized production build output in `public/` directory |
+| `yarn build:profile` | Builds production bundle with React Profiling instrumentation enabled |
 | `yarn serve` | Serves the production build locally on port 9000 for preview |
 | `yarn clean` | Deletes `.cache/` and `public/` build artifacts |
 | `yarn format` | Formats source code using Prettier |
