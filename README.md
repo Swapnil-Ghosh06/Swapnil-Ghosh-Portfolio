@@ -181,6 +181,7 @@ portfolio/
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
 - **`DarkModeScript`**: Inline anti-FOUC script executing ahead of DOM render to prevent theme flashing.
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
+- **`RelatedPosts`**: Contextual grid suggesting related articles based on matching categorical tags.
 - **`ProjectCard`**: Showcase card displaying repository metadata, tech badges, and demo links.
 - **`TagList`**: Filterable pill badges for categorical article tags and search keywords.
 - **`CodeBlock`**: Custom syntax-highlighted code container with one-click copy button.
