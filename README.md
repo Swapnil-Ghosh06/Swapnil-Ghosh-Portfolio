@@ -34,7 +34,7 @@ Experience the live site deployed at [swapnilghosh.netlify.app](https://swapnilg
 
 ## 🚀 Overview
 
-A modern, responsive web application showcasing engineering projects, technical blogs, and professional background with 95+ Google Lighthouse scores across performance and accessibility.
+A modern, ultra-responsive web application showcasing engineering projects, technical blogs, and professional background, powered by static pre-rendering and instant React hydration with 95+ Google Lighthouse scores across performance and accessibility.
 
 ### 🏆 Lighthouse Audit Scores
 
