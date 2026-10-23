@@ -183,6 +183,7 @@ portfolio/
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
 - **`RelatedPosts`**: Contextual grid suggesting related articles based on matching categorical tags.
 - **`ProjectCard`**: Showcase card displaying repository metadata, tech badges, and demo links.
+- **`CardGrid`**: Responsive CSS grid container organizing cards into 1, 2, or 3 columns by screen size.
 - **`TagList`**: Filterable pill badges for categorical article tags and search keywords.
 - **`CodeBlock`**: Custom syntax-highlighted code container with one-click copy button.
 - **`ShareButtons`**: Social sharing shortcuts for Twitter/X, LinkedIn, and clipboard link copy.
