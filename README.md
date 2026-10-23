@@ -73,6 +73,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 - Rich Schema.org JSON-LD structured data markup for optimized Google Search results
 - Self-referencing and syndication-ready canonical URL tags preventing duplicate indexing
 - Accessible 'Skip to content' navigation bypass link for screen reader and keyboard power users
+- Keyboard-accessible dialog overlays with proper ARIA attributes, focus trapping, and Esc key dismissal
 - Respects `prefers-reduced-motion` media queries by disabling decorative CSS animations
 - Dynamic OpenGraph preview card generation for high-impact social media sharing
 - Smart viewport link preloading and route prefetching for near-instant page transitions
