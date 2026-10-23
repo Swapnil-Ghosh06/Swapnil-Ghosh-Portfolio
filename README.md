@@ -524,6 +524,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_CACHE_BUSTER` | Optional deployment timestamp string forcing asset cache bust | `20261021` |
 | `GATSBY_HOTJAR_ID` | Optional Hotjar Site ID for behavioral user experience heatmaps | `1234567` |
 | `GATSBY_SHOW_DRAFTS` | Forces drafts to display even in production builds when set to `true` | `false` |
+| `GATSBY_RECAPTCHA_KEY` | Optional Google reCAPTCHA v3 site key for contact form spam protection | `6Lc_XXXXXXXX` |
 
 ### 📊 Web Analytics Configuration
 
