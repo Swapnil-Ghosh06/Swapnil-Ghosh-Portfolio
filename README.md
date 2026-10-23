@@ -862,7 +862,7 @@ git merge backup-work
 - [x] Responsive layout with theme switching (Light / Dark)
 - [x] Markdown blog engine with PrismJS syntax highlight
 - [x] Automated RSS feed and XML sitemap generation
-- [ ] Client-side full-text search with FlexSearch / Algolia
+- [ ] Client-side full-text search with FlexSearch / Algolia (integrated with `Cmd+K` / `Ctrl+K` modal shortcut)
 - [x] Interactive live code sandbox for web experiment articles
 - [ ] Newsletter subscription form integration
 - [ ] Comment system powered by Giscus (GitHub Discussions)
