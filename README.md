@@ -464,6 +464,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--font-mono` | `JetBrains Mono, monospace` | `JetBrains Mono, monospace` | Monospace font family for code snippets |
 | `--line-height-base` | `1.7` | `1.7` | Optimal typography line-height for readability |
 | `--font-weight-bold` | `700` | `700` | Standard font-weight for bold headings |
+| `--font-weight-normal` | `400` | `400` | Standard font-weight for body text |
 | `--transition-speed` | `0.2s ease` | `0.2s ease` | Universal smooth transition timing function |
 | `--header-height` | `64px` | `64px` | Fixed height of the sticky navigation header |
 | `--max-content-width` | `1200px` | `1200px` | Maximum container width for desktop viewports |
