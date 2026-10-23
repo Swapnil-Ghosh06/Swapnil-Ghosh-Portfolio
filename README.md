@@ -63,7 +63,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 - High-contrast color ratios exceeding WCAG AAA standard guidelines across light and dark modes
 - Fluid mobile-first layout tested across mobile, tablet, and widescreen desktop viewport breakpoints
 - Interactive technical blog articles and case studies
-- Syntax highlighting via PrismJS with custom themes, inline language labels, and line numbering
+- Syntax highlighting via PrismJS with custom themes, inline language labels, copy button, and line numbering
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
 - Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
 - Head `<link rel='alternate' type='application/rss+xml'>` auto-discovery for automated feed readers
