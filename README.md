@@ -65,6 +65,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 - Interactive technical blog articles and case studies
 - Syntax highlighting via PrismJS with custom themes, inline language labels, copy button, and line numbering
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
+- Automatic lossy and lossless image compression converting uploads into modern AVIF and WebP formats
 - Automated RSS / Atom syndication feeds (`/rss.xml`) and comprehensive XML sitemap generation (`/sitemap.xml`)
 - Head `<link rel='alternate' type='application/rss+xml'>` auto-discovery for automated feed readers
 - OpenSearch XML descriptor integration for direct browser address bar searching
