@@ -1025,6 +1025,7 @@ Created and maintained by Swapnil Ghosh.
 
 - 💼 LinkedIn: [Swapnil Ghosh](https://linkedin.com)
 - 🦋 Bluesky: [@swapnilg.bsky.social](https://bsky.app)
+- 💬 Discord: swapnilg (Tech discussions & developer chat)
 - 🐙 GitHub: [@swapnilg](https://github.com/swapnilg)
 - ✉️ Email: Contact via portfolio form
 - 📡 RSS Feed: [swapnilghosh.netlify.app/rss.xml](https://swapnilghosh.netlify.app/rss.xml)
