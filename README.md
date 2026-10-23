@@ -256,6 +256,8 @@ cd Portfolio-Swap/portfolio
 yarn install
 # or
 npm install
+# or
+bun install
 ```
 
 ### Development Server
