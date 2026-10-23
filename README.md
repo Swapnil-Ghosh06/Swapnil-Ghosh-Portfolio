@@ -544,6 +544,10 @@ Can also be deployed to Vercel, GitHub Pages, Render, or AWS S3 as static HTML.
 
 Deploy instant branch previews via the Netlify CLI:
 ```bash
+# Log in to your Netlify account
+npx netlify login
+
+# Deploy preview draft
 npx netlify deploy --dir=public
 ```
 Pull requests automatically receive unique Netlify Preview URLs with live feedback widgets.
