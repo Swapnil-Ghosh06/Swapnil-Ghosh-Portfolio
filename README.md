@@ -771,6 +771,12 @@ If a GraphQL query errors with `Cannot query field "slug" on type "MarkdownRemar
 - Verify that `onCreateNode` in `gatsby-node.js` successfully calls `createFilePath`.
 - Ensure the markdown document resides within the configured `gatsby-source-filesystem` path.
 
+### Node-gyp Build Tooling Errors
+
+If native modules fail compilation, install standard system build tools:
+- **Ubuntu/Debian**: `sudo apt install build-essential python3`
+- **macOS**: `xcode-select --install`
+
 ### Sharp / libvips Native Binding Errors
 
 If you encounter native binary architecture errors with `sharp` after switching Node versions:
