@@ -928,6 +928,11 @@ Yes! Add a <code>path: "/blog/my-custom-url"</code> entry into the post's YAML f
 </details>
 
 <details>
+<summary><b>How quickly do new posts get indexed by Google?</b></summary>
+With pre-rendered HTML, valid Schema.org Article microdata, and automatic sitemap pinging, Google typically discovers and crawls new posts within 24 to 48 hours of deployment.
+</details>
+
+<details>
 <summary><b>How do visitors subscribe to new articles via RSS?</b></summary>
 The blog produces a compliant RSS 2.0 XML feed at <code>/rss.xml</code>. Visitors can copy this URL into Feedbin, Feedly, NetNewsWire, or any podcast/feed reader.
 </details>
