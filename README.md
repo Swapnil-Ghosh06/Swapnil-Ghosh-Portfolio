@@ -201,6 +201,7 @@ portfolio/
 - **`ExternalLink`**: Secure outbound anchor tag automatically applying `rel='noopener noreferrer'`.
 - **`CopyButton`**: Standalone clipboard copy trigger button with dynamic animated checkmark icon.
 - **`Accordion`**: Accessible collapsible disclosures component for interactive FAQs and notes.
+- **`Tabs`**: Tabbed interface switching between alternative code snippets (e.g. npm, yarn, pnpm).
 - **`HeroBio`**: Homepage hero banner introducing author role, animated avatar, and social handles.
 - **`Avatar`**: Responsive circular profile image component with optimized Sharp responsive source sets.
 - **`Timeline`**: Vertical chronological career and milestone component with animated badges.
