@@ -918,6 +918,11 @@ Bundling fonts self-hosted with FontSource eliminates third-party DNS lookups, p
 </details>
 
 <details>
+<summary><b>How do I switch the website fonts to a different Google Font?</b></summary>
+Install the FontSource package (e.g. <code>yarn add @fontsource/roboto</code>), import it in <code>src/styles/global.scss</code>, and update <code>--font-sans</code> in the CSS variable declarations.
+</details>
+
+<details>
 <summary><b>How do visitors subscribe to new articles via RSS?</b></summary>
 The blog produces a compliant RSS 2.0 XML feed at <code>/rss.xml</code>. Visitors can copy this URL into Feedbin, Feedly, NetNewsWire, or any podcast/feed reader.
 </details>
