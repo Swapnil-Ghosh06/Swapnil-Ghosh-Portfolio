@@ -549,6 +549,9 @@ npx netlify login
 
 # Deploy preview draft
 npx netlify deploy --dir=public
+
+# Release live to production
+npx netlify deploy --dir=public --prod
 ```
 Pull requests automatically receive unique Netlify Preview URLs with live feedback widgets.
 
