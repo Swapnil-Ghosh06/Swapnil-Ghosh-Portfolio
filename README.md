@@ -70,6 +70,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 - OpenSearch XML descriptor integration for direct browser address bar searching
 - Offline reading and resilient client-side caching powered by Service Worker (PWA)
 - Dynamic reading time estimator and instant keyword/tag filtering on blog archives
+- Zero-latency client-side search filtering across article titles, tags, and excerpts
 - Rich Schema.org JSON-LD structured data markup for optimized Google Search results
 - Self-referencing and syndication-ready canonical URL tags preventing duplicate indexing
 - Accessible 'Skip to content' navigation bypass link for screen reader and keyboard power users
