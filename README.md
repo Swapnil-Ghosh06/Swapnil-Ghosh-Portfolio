@@ -417,7 +417,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 
 ### 🖼️ Media & Image Optimization
 
-- Place post-specific images either co-located in `src/markdown/blog/images/` or in `static/images/`.
+- Place post-specific images either co-located in `src/markdown/blog/images/` or in `static/images/` (prefer JPG/PNG originals for Sharp compilation).
 - Markdown images automatically utilize Gatsby's responsive image sharp processing to generate WebP / AVIF formats.
 - Images render with responsive lazy-loading, blur-up placeholder effects, and SVG traced outlines.
 - SVG vector illustrations and logos are automatically optimized via SVGO to minimize payload size.
