@@ -977,7 +977,7 @@ Special thanks to the Gatsby community, open-source React contributors, Netlify,
 
 ## 📜 Code of Conduct
 
-We are committed to providing a friendly, safe, and welcoming environment for all contributors. Please treat everyone with respect and empathy. Harassment of any kind will not be tolerated. We actively champion diversity, inclusion, and constructive collaboration. Instances of unacceptable behavior may be reported confidentially to the maintainer.
+We are committed to providing a friendly, safe, and welcoming environment for all contributors. Please treat everyone with respect and empathy. Harassment of any kind will not be tolerated. We actively champion diversity, inclusion, and constructive collaboration. Instances of unacceptable behavior may be reported confidentially to the maintainer. Maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, and issues not aligned with this Code of Conduct.
 
 ## 🔒 Security Policy
 
