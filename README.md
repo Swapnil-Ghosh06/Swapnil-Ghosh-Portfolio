@@ -291,6 +291,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn staged` | Executes lint-staged on pre-commit staged files |
 | `yarn size` | Inspects and asserts production asset sizes against performance budget |
 | `yarn lint` | Runs ESLint across JavaScript and React component files |
+| `yarn lint:styles` | Validates SCSS/CSS style modules using Stylelint |
 | `yarn lint:fix` | Automatically fixes autofixable ESLint errors |
 | `yarn type-check` | Runs TypeScript/JSDoc type validation across codebase |
 | `yarn serve:docker` | Builds and runs the Docker production image locally |
