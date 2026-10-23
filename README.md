@@ -923,6 +923,11 @@ Install the FontSource package (e.g. <code>yarn add @fontsource/roboto</code>), 
 </details>
 
 <details>
+<summary><b>Can I specify a custom URL slug instead of using the filename?</b></summary>
+Yes! Add a <code>path: "/blog/my-custom-url"</code> entry into the post's YAML frontmatter. <code>gatsby-node.js</code> will prioritize that path over the default file path.
+</details>
+
+<details>
 <summary><b>How do visitors subscribe to new articles via RSS?</b></summary>
 The blog produces a compliant RSS 2.0 XML feed at <code>/rss.xml</code>. Visitors can copy this URL into Feedbin, Feedly, NetNewsWire, or any podcast/feed reader.
 </details>
