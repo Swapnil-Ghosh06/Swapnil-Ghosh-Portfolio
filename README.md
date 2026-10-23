@@ -179,6 +179,7 @@ portfolio/
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
+- **`DarkModeScript`**: Inline anti-FOUC script executing ahead of DOM render to prevent theme flashing.
 - **`PostCard`**: Card component displaying post thumbnail, title, excerpt, date, and reading time.
 - **`ProjectCard`**: Showcase card displaying repository metadata, tech badges, and demo links.
 - **`TagList`**: Filterable pill badges for categorical article tags and search keywords.
