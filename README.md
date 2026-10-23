@@ -398,6 +398,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `license` | `String` | No | Content license declaration (e.g. `CC-BY-4.0`) |
 | `redirect_from` | `Array` | No | Legacy URLs that should client-redirect to this post |
 | `pinned` | `Boolean` | No | Pinned to top of author blog archive listing |
+| `estimatedTime` | `String` | No | Manual override for calculated article reading duration |
 
 ### 💻 Code Syntax & Highlight Blocks
 
