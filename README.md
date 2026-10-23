@@ -467,6 +467,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--font-weight-normal` | `400` | `400` | Standard font-weight for body text |
 | `--transition-speed` | `0.2s ease` | `0.2s ease` | Universal smooth transition timing function |
 | `--z-index-header` | `100` | `100` | Elevation layer stacking order for sticky header |
+| `--z-index-modal` | `1000` | `1000` | Elevation layer stacking order for modal dialogs |
 | `--header-height` | `64px` | `64px` | Fixed height of the sticky navigation header |
 | `--max-content-width` | `1200px` | `1200px` | Maximum container width for desktop viewports |
 
