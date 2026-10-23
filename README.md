@@ -226,7 +226,7 @@ Data is queried declaratively via GraphQL:
 
 ### Prerequisites
 
-- Git (v2.28+ recommended; Git LFS optional for high-resolution static media)
+- Git (v2.28+ recommended; Git LFS optional for high-resolution static media; Homebrew on macOS)
 - Gatsby CLI (optional but recommended for CLI workflows):
   ```bash
   npm install -g gatsby-cli
