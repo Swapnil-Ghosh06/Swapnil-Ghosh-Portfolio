@@ -171,6 +171,7 @@ portfolio/
 | `/privacy` | `src/pages/privacy.js` | Privacy policy and zero-tracking analytics disclosure |
 | `/resume` | `src/pages/resume.js` | Dedicated digital curriculum vitae and career timeline |
 | `/contact` | `src/pages/contact.js` | Interactive direct contact form with honeypot spam protection |
+| `/uses` | `src/pages/uses.js` | Curated workspace gear, hardware, software, and editor configuration |
 
 ### 🧩 Component Catalog
 
