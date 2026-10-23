@@ -399,6 +399,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `redirect_from` | `Array` | No | Legacy URLs that should client-redirect to this post |
 | `pinned` | `Boolean` | No | Pinned to top of author blog archive listing |
 | `estimatedTime` | `String` | No | Manual override for calculated article reading duration |
+| `hideHeader` | `Boolean` | No | Hides top hero banner on special landing pages |
 
 ### 💻 Code Syntax & Highlight Blocks
 
