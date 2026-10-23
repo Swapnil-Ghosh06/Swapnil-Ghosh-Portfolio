@@ -695,7 +695,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20.x'
+          node-version: '20.x' # Also supports Node 22 LTS
           cache: 'yarn'
       - name: Cache Gatsby .cache and public
         uses: actions/cache@v4
