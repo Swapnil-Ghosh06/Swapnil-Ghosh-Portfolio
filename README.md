@@ -597,6 +597,16 @@ yarn build
 npx surge public swapnilghosh.surge.sh
 ```
 
+### 🔥 Deploying to Firebase Hosting
+
+1. Install Firebase tools: `npm install -g firebase-tools`
+2. Initialize project: `firebase init hosting` (set public directory to `public`)
+3. Build and deploy:
+   ```bash
+   yarn build
+   firebase deploy --only hosting
+   ```
+
 ### ▲ Deploying to Vercel
 
 1. Import your GitHub repository into [Vercel](https://vercel.com).
