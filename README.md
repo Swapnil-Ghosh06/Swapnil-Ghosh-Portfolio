@@ -871,6 +871,7 @@ git merge backup-work
 - [ ] Accessible audio tactile sound effects on dark/light mode toggle
 - [ ] Offline notification toast banner when device connection is lost
 - [ ] In-browser WebAssembly code execution engine for interactive tutorials
+- [ ] Interactive modal lightbox image zoom for high-resolution graphics in blog posts
 - [ ] Native browser View Transitions API for seamless cross-page morph animations
 - [ ] Local reading list bookmarks with offline storage via IndexedDB
 - [ ] User-configurable reading speed multiplier for customized reading time estimates
