@@ -206,6 +206,7 @@ portfolio/
 - **`Avatar`**: Responsive circular profile image component with optimized Sharp responsive source sets.
 - **`Timeline`**: Vertical chronological career and milestone component with animated badges.
 - **`Callout`**: Styled visual notice boxes for markdown tips, warnings, and code notes.
+- **`Notice`**: Dismissible top notification banner for announcements and release notes.
 - **`BackToTop`**: Sticky progress ring floating button with smooth back-to-top transition.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 
