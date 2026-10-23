@@ -476,7 +476,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 Fonts are self-hosted via FontSource packages to prevent third-party network blocking and eliminate layout shift:
 - Headings: Inter / Outfit / system-ui, sans-serif
 - Body: Inter / System UI sans-serif
-- Monospace: JetBrains Mono / Fira Code
+- Monospace: JetBrains Mono / Fira Code / Consolas, monospace
 
 ### 🖼️ Social Share Preview Cards
 
