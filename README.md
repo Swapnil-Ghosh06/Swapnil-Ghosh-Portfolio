@@ -258,7 +258,7 @@ Data is queried declaratively via GraphQL:
   fnm use 20
   ```
 - Yarn, npm, pnpm, or Bun (Node Corepack enabled: `corepack enable`, or Volta toolchain pinned)
-- Docker & Docker Compose (optional for isolated container builds)
+- Docker & Docker Compose (v20.10+ recommended for isolated container builds)
 - Windows Subsystem for Linux (WSL 2) recommended when developing on Windows machines
 
 ### Installation
