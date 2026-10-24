@@ -928,6 +928,7 @@ git merge backup-work
 - [ ] In-browser authoring studio draft auto-save using local browser storage
 - [ ] Native browser View Transitions API for seamless cross-page morph animations
 - [ ] Local reading list bookmarks with offline storage via IndexedDB
+- [ ] Export and import reading bookmarks via serialized base64 URL hashes
 - [ ] User-configurable reading speed multiplier for customized reading time estimates
 - [ ] Content-based related articles recommendation engine using tag co-occurrence
 - [ ] Multi-part article series progress tracker with sequential next/previous banners
