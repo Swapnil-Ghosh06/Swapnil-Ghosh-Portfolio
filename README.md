@@ -403,6 +403,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `featuredImage` | `String` | No | Relative path to social share hero image |
 | `draft` | `Boolean` | No | Set to `true` to hide post from production builds |
 | `unlisted` | `Boolean` | No | Publish page accessible via direct link but hidden from index and RSS |
+| `lang` | `String` | No | Document language code (e.g. `en`, `es`, `fr`, defaults to `en`) |
 | `canonicalUrl` | `String` | No | Cross-post canonical URL to prevent SEO duplicate content penalties (or `canonical_url`) |
 | `author` | `String` | No | Override default author name for guest contributors |
 | `updated` | `String` | No | Last revised date in `YYYY-MM-DD` format |
