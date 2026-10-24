@@ -127,6 +127,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Security & Headers** | CSP, HSTS, X-Frame-Options, Subresource Integrity (SRI) |
 | **PWA Engine** | Workbox, Service Worker Cache API, Offline Fallback |
 | **Compression & Bundling** | Brotli & Gzip static compression, Webpack 5 code-splitting |
+| **Asset Optimization** | Terser JS minification, CSS nano rules, SVG symbol spriting |
 
 ## 📁 Directory Structure
 
