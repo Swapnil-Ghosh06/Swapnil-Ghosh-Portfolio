@@ -201,6 +201,7 @@ portfolio/
 - **`ShareButtons`**: Social sharing shortcuts for Twitter/X, LinkedIn, and clipboard link copy.
 - **`ScrollToTop`**: Smooth floating button allowing users to glide back to page top.
 - **`ReadingProgress`**: Animated reading indicator displaying scroll percentage across articles.
+- **`ProgressBar`**: Smooth horizontal loading indicator for client route navigation.
 - **`Breadcrumb`**: Accessible hierarchical navigational path with Schema.org markup.
 - **`TableOfContents`**: Sticky in-page table of contents linking directly to section headings.
 - **`NewsletterForm`**: Asynchronous newsletter subscription box with instant email validation.
