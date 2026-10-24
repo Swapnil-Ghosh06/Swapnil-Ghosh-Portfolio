@@ -196,6 +196,7 @@ portfolio/
 - **`CardGrid`**: Responsive CSS grid container organizing cards into 1, 2, or 3 columns by screen size.
 - **`TagList`**: Filterable pill badges for categorical article tags and search keywords.
 - **`FilterPill`**: Interactive toggle button filtering the active archive view by clicked topic.
+- **`TagGroup`**: Horizontal wrapping flex container grouping multiple topic tags with responsive margins.
 - **`CodeBlock`**: Custom syntax-highlighted code container with one-click copy button.
 - **`CodePlayground`**: Interactive editable code editor running live React and JavaScript experiments directly in browser.
 - **`ShareButtons`**: Social sharing shortcuts for Twitter/X, LinkedIn, and clipboard link copy.
