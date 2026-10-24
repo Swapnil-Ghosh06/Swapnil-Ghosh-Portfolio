@@ -1018,6 +1018,11 @@ No. The analytics plugin is conditionally initialized only in production environ
 </details>
 
 <details>
+<summary><b>How does custom 404 page routing work on static hosts?</b></summary>
+The custom 404 page is generated at <code>public/404.html</code>. Static hosting providers (like Netlify, Vercel, and GitHub Pages) detect this file automatically and render it whenever an unmatched URL path is requested.
+</details>
+
+<details>
 <summary><b>How are SSL/TLS certificates handled for custom domains?</b></summary>
 When hosting on Netlify or Cloudflare Pages, SSL/TLS certificates from Let's Encrypt are provisioned and renewed automatically without manual intervention.
 </details>
