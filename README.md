@@ -1067,6 +1067,7 @@ Please check existing issues before submitting pull requests. For major architec
 Before submitting a pull request, ensure:
 - [ ] Code passes linting: `yarn lint`
 - [ ] Production build succeeds: `yarn build`
+- [ ] Pre-commit Git hooks run cleanly: `yarn staged`
 - [ ] New components have clean, accessible markup
 - [ ] Documentation has been updated to reflect changes
 
