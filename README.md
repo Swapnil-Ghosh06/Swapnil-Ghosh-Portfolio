@@ -212,6 +212,7 @@ portfolio/
 - **`Badge`**: Versatile status and skill tag badge supporting multiple visual color variants.
 - **`Kbd`**: Semantic keyboard shortcut key styling component (e.g. `Ctrl+K`, `Esc`).
 - **`Modal`**: Accessible dialog overlay with focus trap, backdrop blur, and escape key listener.
+- **`Dropdown`**: Accessible interactive dropdown menu container with arrow key navigation.
 - **`Tooltip`**: Lightweight floating contextual hint positioned via CSS anchor or floating-ui.
 - **`ExternalLink`**: Secure outbound anchor tag automatically applying `rel='noopener noreferrer'`.
 - **`CopyButton`**: Standalone clipboard copy trigger button with dynamic animated checkmark icon.
