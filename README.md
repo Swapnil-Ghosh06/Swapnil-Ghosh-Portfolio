@@ -868,6 +868,14 @@ dig +short A swapnilghosh.dev
 dig +short NS swapnilghosh.dev
 ```
 
+### Watchman File Watching Limits (macOS/Linux)
+
+If the development watcher crashes with `EMFILE: too many open files`:
+```bash
+# Increase file watch limits (Linux)
+echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
+```
+
 ### Line Ending Discrepancies (CRLF vs LF)
 
 If Git reports unwanted file changes across operating systems:
