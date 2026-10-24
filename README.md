@@ -730,6 +730,8 @@ jobs:
         with:
           node-version: '20.x' # Also supports Node 22 LTS
           cache: 'yarn'
+      - name: Verify Node & Package Manager Versions
+        run: node -v && yarn -v
       - name: Cache Gatsby .cache and public
         uses: actions/cache@v4
         with:
