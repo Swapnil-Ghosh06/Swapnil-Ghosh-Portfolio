@@ -184,6 +184,7 @@ portfolio/
 ### 🧩 Component Catalog
 
 - **`Layout`**: Root page wrapper providing navigation header, responsive footer, and global SEO metadata.
+- **`SkipNavLink`**: Accessible hidden anchor allowing keyboard navigators to bypass navigation bars directly to main content.
 - **`Divider`**: Themed horizontal divider rule providing subtle visual separation between sections.
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
