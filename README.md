@@ -876,6 +876,15 @@ git config core.autocrlf input
 git checkout-index --force --all
 ```
 
+### Frozen Lockfile Mismatch During CI Builds
+
+If `yarn install --frozen-lockfile` fails on CI servers:
+```bash
+# Update lockfile locally to match package.json
+yarn install --no-immutable
+git commit -am "fix(deps): refresh yarn lockfile"
+```
+
 ### Out-of-Sync Package Locks
 
 If yarn/npm report package integrity checksum mismatches:
