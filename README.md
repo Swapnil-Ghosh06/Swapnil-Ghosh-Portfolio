@@ -440,7 +440,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 
 - Place post-specific images either co-located in `src/markdown/blog/images/` or in `static/images/` (prefer JPG/PNG originals for Sharp compilation).
 - Markdown images automatically utilize Gatsby's responsive image sharp processing to generate WebP / AVIF formats with 80% perceptual quality.
-- Images render with responsive lazy-loading, blur-up placeholder effects, and SVG traced outlines.
+- Images render with responsive lazy-loading, smooth 300ms blur-up placeholder cross-fades, and SVG traced outlines.
 - SVG vector illustrations and logos are automatically optimized via SVGO to minimize payload size.
 - Next-gen image format negotiation prioritizes AVIF with automatic fallback to WebP and compressed PNG/JPEG (achieving up to 60-80% payload reduction).
 - Native HTML5 `<picture>` elements provide standards-compliant fallback for older browser engines.
