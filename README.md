@@ -541,6 +541,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_GISCUS_REPO` | GitHub Discussions repository for Giscus comments | `swapnilg/Portfolio-Swap` |
 | `GATSBY_FORM_ENDPOINT` | Custom endpoint URL for serverless contact form handler | `https://api.example.com/contact` |
 | `GATSBY_PREVIEW_SECRET` | Secret token authorizing live headless CMS drafting previews | `sec_XXXXXXXX` |
+| `GATSBY_GRAPHQL_ENDPOINT` | Optional custom external GraphQL API proxy endpoint | `https://api.example.com/graphql` |
 | `GATSBY_SENTRY_DSN` | Sentry DSN endpoint for production JavaScript error logging | `https://xxx@sentry.io/xxx` |
 | `GATSBY_ENABLE_COMMENTS` | Global feature flag toggle for comment discussion threads | `true` |
 | `GATSBY_TWITTER_HANDLE` | Twitter/X username used for `twitter:creator` social card tags | `@swapnilg` |
