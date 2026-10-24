@@ -582,7 +582,7 @@ Pull requests automatically receive unique Netlify Preview URLs with live feedba
 
 ### 🌐 Netlify Configuration
 
-Configuration is defined in `netlify.toml`:
+Configuration is defined in `netlify.toml` (compatible with Netlify Edge Functions):
 ```toml
 [build]
   publish = "public"
