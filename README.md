@@ -924,6 +924,7 @@ git merge backup-work
 - [ ] Accessible audio tactile sound effects on dark/light mode toggle
 - [ ] Offline notification toast banner when device connection is lost
 - [ ] In-browser WebAssembly code execution engine for interactive tutorials
+- [ ] Web Speech API browser text-to-speech audio reader for all long-form articles
 - [ ] Interactive modal lightbox image zoom for high-resolution graphics in blog posts
 - [ ] In-browser authoring studio draft auto-save using local browser storage
 - [ ] Native browser View Transitions API for seamless cross-page morph animations
