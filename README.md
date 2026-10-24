@@ -171,6 +171,7 @@ portfolio/
 | `/blog/:slug` | `src/templates/blog-post.js` | Individual blog post view parsed from markdown |
 | `/404` | `src/pages/404.js` | Custom animated 404 Not Found error page |
 | `/rss.xml` | Generated static artifact | Automated RSS 2.0 XML syndication feed |
+| `/feed.json` | Generated static artifact | JSON Feed v1.1 syndication specification endpoint |
 | `/sitemap.xml` | Generated static artifact | XML search engine index sitemap |
 | `/manifest.webmanifest` | Generated static artifact | Progressive Web App install manifest |
 | `/robots.txt` | `static/robots.txt` | Search engine indexing rules and sitemap location |
