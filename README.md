@@ -221,6 +221,7 @@ portfolio/
 - **`Notice`**: Dismissible top notification banner for announcements and release notes.
 - **`BackToTop`**: Sticky progress ring floating button with smooth back-to-top transition.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
+- **`MetaTag`**: Declarative sub-component rendering verified OpenGraph, Twitter, and Schema.org meta properties.
 
 ### 🔄 GraphQL Data Pipeline
 
