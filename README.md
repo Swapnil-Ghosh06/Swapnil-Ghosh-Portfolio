@@ -148,6 +148,7 @@ portfolio/
 │   └── utils/            # Helper functions, reading time calculation, date formatters, and slug helpers
 ├── static/               # Static assets (favicons, robots.txt, photos)
 │   ├── favicon/          # PWA and browser shortcut icons
+│   ├── downloads/        # Downloadable resume PDFs and presentation slides
 │   ├── images/           # Shared brand illustrations and social preview graphics
 │   └── robots.txt        # Search engine crawler crawl-delay and sitemap pointer
 ├── gatsby-config.js      # Plugin pipeline and site metadata
