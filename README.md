@@ -632,6 +632,14 @@ npx surge public swapnilghosh.surge.sh
    firebase deploy --only hosting
    ```
 
+### 🦕 Deploying to Deno Deploy
+
+Deploy static assets using the `deployctl` CLI:
+```bash
+yarn build
+deployctl deploy --project=swapnil-portfolio --prod public
+```
+
 ### ▲ Deploying to Vercel
 
 1. Import your GitHub repository into [Vercel](https://vercel.com).
