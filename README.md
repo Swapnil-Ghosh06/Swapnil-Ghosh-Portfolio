@@ -175,6 +175,7 @@ portfolio/
 | `/manifest.webmanifest` | Generated static artifact | Progressive Web App install manifest |
 | `/robots.txt` | `static/robots.txt` | Search engine indexing rules and sitemap location |
 | `/privacy` | `src/pages/privacy.js` | Privacy policy and zero-tracking analytics disclosure |
+| `/accessibility` | `src/pages/accessibility.js` | WCAG 2.1 Level AA conformance statement and feedback channel |
 | `/resume` | `src/pages/resume.js` | Dedicated digital curriculum vitae and career timeline |
 | `/contact` | `src/pages/contact.js` | Interactive direct contact form with honeypot spam protection |
 | `/uses` | `src/pages/uses.js` | Curated workspace gear, hardware, software, and editor configuration |
