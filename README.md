@@ -128,6 +128,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **PWA Engine** | Workbox, Service Worker Cache API, Offline Fallback |
 | **Compression & Bundling** | Brotli & Gzip static compression, Webpack 5 code-splitting |
 | **Asset Optimization** | Terser JS minification, CSS nano rules, SVG symbol spriting |
+| **Cache Control** | Long-term immutable hashed static caching (Cache-Control: max-age=31536000) |
 
 ## 📁 Directory Structure
 
