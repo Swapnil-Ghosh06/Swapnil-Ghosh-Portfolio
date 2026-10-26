@@ -53,7 +53,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 | **Total Blocking Time (TBT)** | `0ms` | 🟢 Zero Blocking |
 | **Interaction to Next Paint (INP)** | `< 50ms` | 🟢 Responsive |
 
-## ✨ Key Highlights
+## ✨ Key Highlights.
 
 - Fast static site generation with Gatsby
 - WCAG 2.1 Level AA compliant with semantic HTML5 elements, ARIA labels, and full keyboard navigation
@@ -261,7 +261,7 @@ Data is queried declaratively via GraphQL:
 - Docker & Docker Compose (v20.10+ recommended for isolated container builds)
 - Windows Subsystem for Linux (WSL 2) recommended when developing on Windows machines
 
-### Installation
+### Installation..
 
 Clone the repository and install dependencies:
 
