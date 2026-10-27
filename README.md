@@ -321,6 +321,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn audit:fix` | Runs npm/yarn package vulnerability scan and performs security fixes |
 | `yarn staged` | Executes lint-staged on pre-commit staged files |
 | `yarn size` | Inspects and asserts production asset sizes against performance budget |
+| `yarn size:why` | Analyzes specific dependencies contributing to JavaScript bundle size |
 | `yarn lint` | Runs ESLint across JavaScript and React component files |
 | `yarn lint:styles` | Validates SCSS/CSS style modules using Stylelint |
 | `yarn lint:fix` | Automatically fixes autofixable ESLint errors |
