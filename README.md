@@ -437,6 +437,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `estimatedTime` | `String` | No | Manual override for calculated article reading duration |
 | `hideHeader` | `Boolean` | No | Hides top hero banner on special landing pages |
 | `sidebar` | `Boolean` | No | Enables two-column sidebar layout on designated pages |
+| `related` | `Array` | No | Explicit slugs of related articles to display in footer recommendations |
 
 ### 💻 Code Syntax & Highlight Blocks
 
