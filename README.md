@@ -125,6 +125,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Head Management** | React Helmet, Gatsby Head API (SSR meta injection) |
 | **State Management** | React Context API, custom hooks (`useTheme`, `useSearch`) |
 | **Testing** | Jest, React Testing Library |
+| **E2E Testing** | Playwright, Cypress headless end-to-end browser testing |
 | **Accessibility Auditing** | axe-core, Pa11y automated WCAG 2.1 compliance checks |
 | **Performance Monitoring** | Web Vitals API, Google Lighthouse CI |
 | **Security & Headers** | CSP, HSTS, X-Frame-Options, Subresource Integrity (SRI) |
