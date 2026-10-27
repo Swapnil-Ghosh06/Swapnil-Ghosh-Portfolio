@@ -810,6 +810,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Vivaldi** | Latest | Full Support |
 | **Arc Browser** | Latest | Full Support |
 | **DuckDuckGo Privacy Browser** | Latest | Full Support |
+| **Tor Browser** | Latest | Full Support (No Scripts fallback) |
 | **KaiOS Browser** | 2.5+ | Functional Support |
 
 ## 🔧 Troubleshooting
