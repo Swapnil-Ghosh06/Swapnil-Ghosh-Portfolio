@@ -971,6 +971,7 @@ git merge backup-work
 - [ ] Content-based related articles recommendation engine using tag co-occurrence
 - [ ] Multi-part article series progress tracker with sequential next/previous banners
 - [ ] Personal annual reading goal tracker and stats dashboard
+- [ ] Web Audio API synthesized ambient background focus soundscapes
 
 ## ❓ Frequently Asked Questions (FAQ)
 
