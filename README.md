@@ -777,6 +777,8 @@ jobs:
         run: yarn audit --level high || true
       - name: Validate Markdown Links
         run: npx markdown-link-check src/markdown/**/*.md --config .mlc_config.json || true
+      - name: Spell Check Markdown Articles
+        run: npx cspell "src/markdown/**/*.md" || true
       - run: yarn build
       - name: Verify Bundle Output
         run: test -d public && test -f public/index.html
