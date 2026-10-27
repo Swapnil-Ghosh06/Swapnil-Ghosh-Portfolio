@@ -706,6 +706,14 @@ pages:
     - master
 ```
 
+### ⚡ Deploying to Cloudflare Workers
+
+Deploy static assets globally via Cloudflare Workers Static Assets:
+```bash
+yarn build
+npx wrangler pages deploy public --project-name=swapnil-portfolio
+```
+
 ### ☁️ Deploying to AWS S3 & CloudFront
 
 1. Build static assets: `yarn build`.
