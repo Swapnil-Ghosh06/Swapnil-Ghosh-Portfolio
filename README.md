@@ -116,7 +116,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Code Quality** | ESLint, Prettier, Husky git commit hooks |
 | **Code Formatting** | Prettier with customized tab width, semicolons, and trailing commas |
 | **Icons & Graphics** | React Icons (FontAwesome, Feather, Devicons), SVGO |
-| **Analytics & Telemetry** | Google Analytics 4, Privacy-first Anonymization |
+| **Analytics & Telemetry** | Google Analytics 4, Privacy-first Anonymization, Plausible / Umami (compatible) |
 | **Hosting & Edge CDN** | Netlify Global High-Availability CDN, AWS S3 / CloudFront |
 | **Form Handling** | Netlify Forms, Honeypot Spam Protection |
 | **Data Sources** | Local Markdown / MDX, Contentful / Strapi (compatible) |
