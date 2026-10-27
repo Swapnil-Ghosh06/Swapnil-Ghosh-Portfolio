@@ -465,6 +465,7 @@ Code blocks include a one-click copy button that provides immediate visual feedb
 - CSS `aspect-ratio` reserving prevents Cumulative Layout Shift (CLS) during asynchronous image load.
 - Automated `srcset` generation renders optimized responsive image sizes tailored for mobile, tablet, and retina screens.
 - Lazy-loaded embedded media widgets and iframes minimizing third-party script execution overhead.
+- Native image `loading="lazy"` attribute applied to below-the-fold content for instant initial paint.
 
 ### ⏱️ Drafts & Scheduling
 
