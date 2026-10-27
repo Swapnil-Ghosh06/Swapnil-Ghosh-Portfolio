@@ -934,6 +934,10 @@ yarn cache clean
 yarn install --check-files
 ```
 
+### Content Security Policy (CSP) Inline Script Violations
+
+If third-party widgets fail with `Refused to execute inline script`: Add a SHA-256 hash or custom nonce to `netlify.toml` under `Content-Security-Policy` header directives.
+
 ### Detached Git HEAD Recovery
 
 If local HEAD becomes detached during rebase:
