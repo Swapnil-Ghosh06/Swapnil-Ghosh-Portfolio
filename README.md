@@ -222,6 +222,7 @@ portfolio/
 - **`Dropdown`**: Accessible interactive dropdown menu container with arrow key navigation.
 - **`Tooltip`**: Lightweight floating contextual hint positioned via CSS anchor or floating-ui.
 - **`ExternalLink`**: Secure outbound anchor tag automatically applying `rel='noopener noreferrer'`.
+- **`LinkPreview`**: Hover card card displaying thumbnail preview of external referenced links.
 - **`CopyButton`**: Standalone clipboard copy trigger button with dynamic animated checkmark icon.
 - **`Accordion`**: Accessible collapsible disclosures component for interactive FAQs and notes.
 - **`Tabs`**: Tabbed interface switching between alternative code snippets (e.g. npm, yarn, pnpm).
