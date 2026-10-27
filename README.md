@@ -334,6 +334,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn deploy` | Builds static assets and publishes directly to deployment target |
 | `yarn release` | Generates semantic changelog, tags git commit, and bumps version |
 | `yarn postinstall` | Automatically configures Git hooks and patches local dependencies |
+| `yarn validate` | Runs lint, type-check, tests, and build sequentially as a comprehensive check |
 
 ### Cache Cleaning
 
