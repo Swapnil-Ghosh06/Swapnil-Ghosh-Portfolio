@@ -570,6 +570,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_HOTJAR_ID` | Optional Hotjar Site ID for behavioral user experience heatmaps | `1234567` |
 | `GATSBY_SHOW_DRAFTS` | Forces drafts to display even in production builds when set to `true` | `false` |
 | `GATSBY_RECAPTCHA_KEY` | Optional Google reCAPTCHA v3 site key for contact form spam protection | `6Lc_XXXXXXXX` |
+| `GATSBY_MEILISEARCH_HOST` | Optional self-hosted MeiliSearch server instance URL | `https://search.example.com` |
 
 ### 📊 Web Analytics Configuration
 
