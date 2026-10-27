@@ -63,6 +63,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 - High-contrast color ratios exceeding WCAG AAA standard guidelines across light and dark modes
 - Strict Content Security Policy (CSP) and automated Subresource Integrity (SRI) hashes preventing XSS
 - Fluid mobile-first layout tested across mobile, tablet, and widescreen desktop viewport breakpoints
+- Comprehensive keyboard accessibility with visible high-contrast focus rings and skip-to-content links
 - Interactive technical blog articles and case studies
 - Syntax highlighting via PrismJS with custom themes, inline language labels, copy button, and line numbering
 - Optimized web assets and SEO-friendly structure with automated OpenGraph preview cards and Twitter summary cards
