@@ -1113,6 +1113,7 @@ Before submitting a pull request, ensure:
 - [ ] Pre-commit Git hooks run cleanly: `yarn staged`
 - [ ] New components have clean, accessible markup
 - [ ] Documentation has been updated to reflect changes
+- [ ] Accessibility verified with keyboard tab navigation and screen reader
 
 ### 💡 Commit Message Guidelines
 
