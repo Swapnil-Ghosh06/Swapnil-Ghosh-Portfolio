@@ -511,6 +511,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--z-index-modal` | `1000` | `1000` | Elevation layer stacking order for modal dialogs |
 | `--header-height` | `64px` | `64px` | Fixed height of the sticky navigation header |
 | `--max-content-width` | `1200px` | `1200px` | Maximum container width for desktop viewports |
+| `--content-padding` | `1.5rem` | `1.5rem` | Responsive gutter horizontal padding for layout containers |
 
 ### 🔤 Typography & FontSource
 
