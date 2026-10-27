@@ -568,6 +568,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_TWITTER_HANDLE` | Twitter/X username used for `twitter:creator` social card tags | `@swapnilg` |
 | `GATSBY_CACHE_BUSTER` | Optional deployment timestamp string forcing asset cache bust | `20261021` |
 | `GATSBY_HOTJAR_ID` | Optional Hotjar Site ID for behavioral user experience heatmaps | `1234567` |
+| `GATSBY_PLAUSIBLE_DOMAIN` | Optional Plausible Analytics custom domain for cookieless tracking | `swapnilghosh.dev` |
 | `GATSBY_SHOW_DRAFTS` | Forces drafts to display even in production builds when set to `true` | `false` |
 | `GATSBY_RECAPTCHA_KEY` | Optional Google reCAPTCHA v3 site key for contact form spam protection | `6Lc_XXXXXXXX` |
 | `GATSBY_MEILISEARCH_HOST` | Optional self-hosted MeiliSearch server instance URL | `https://search.example.com` |
