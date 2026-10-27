@@ -216,6 +216,7 @@ portfolio/
 - **`Pagination`**: Accessible page navigation controls for large multi-page blog archives.
 - **`SocialLinks`**: Configurable row of verified social media icons with safe rel attributes.
 - **`SkeletonLoader`**: Fluid placeholder shimmer animation during asynchronous content fetching.
+- **`RatingStars`**: Accessible star rating component for book reviews and tech assessments.
 - **`Badge`**: Versatile status and skill tag badge supporting multiple visual color variants.
 - **`Kbd`**: Semantic keyboard shortcut key styling component (e.g. `Ctrl+K`, `Esc`).
 - **`Modal`**: Accessible dialog overlay with focus trap, backdrop blur, and escape key listener.
