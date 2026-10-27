@@ -509,6 +509,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--transition-speed` | `0.2s ease` | `0.2s ease` | Universal smooth transition timing function |
 | `--z-index-header` | `100` | `100` | Elevation layer stacking order for sticky header |
 | `--z-index-modal` | `1000` | `1000` | Elevation layer stacking order for modal dialogs |
+| `--z-index-toast` | `2000` | `2000` | Elevation layer stacking order for top-level toast notifications |
 | `--header-height` | `64px` | `64px` | Fixed height of the sticky navigation header |
 | `--max-content-width` | `1200px` | `1200px` | Maximum container width for desktop viewports |
 | `--content-padding` | `1.5rem` | `1.5rem` | Responsive gutter horizontal padding for layout containers |
