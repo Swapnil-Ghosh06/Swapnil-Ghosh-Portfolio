@@ -153,6 +153,7 @@ portfolio/
 │   ├── favicon/          # PWA and browser shortcut icons
 │   ├── downloads/        # Downloadable resume PDFs and presentation slides
 │   ├── images/           # Shared brand illustrations and social preview graphics
+│   ├── fonts/            # Local fallback woff2 typography assets
 │   └── robots.txt        # Search engine crawler crawl-delay and sitemap pointer
 ├── gatsby-config.js      # Plugin pipeline and site metadata
 ├── gatsby-node.js        # Dynamic slug and page creation logic
