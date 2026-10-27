@@ -226,6 +226,7 @@ portfolio/
 - **`Accordion`**: Accessible collapsible disclosures component for interactive FAQs and notes.
 - **`Tabs`**: Tabbed interface switching between alternative code snippets (e.g. npm, yarn, pnpm).
 - **`HeroBio`**: Homepage hero banner introducing author role, animated avatar, and social handles.
+- **`ProfileCard`**: Floating bio card showcasing avatar, title, bio, and vCard contact download.
 - **`Avatar`**: Responsive circular profile image component with optimized Sharp responsive source sets.
 - **`Timeline`**: Vertical chronological career and milestone component with animated badges.
 - **`Callout`**: Styled visual notice boxes for markdown tips, warnings, and code notes.
