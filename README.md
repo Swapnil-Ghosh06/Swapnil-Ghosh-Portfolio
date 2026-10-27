@@ -183,6 +183,7 @@ portfolio/
 | `/terms` | `src/pages/terms.js` | Website terms of service and content attribution policies |
 | `/accessibility` | `src/pages/accessibility.js` | WCAG 2.1 Level AA conformance statement and feedback channel |
 | `/resume` | `src/pages/resume.js` | Dedicated digital curriculum vitae and career timeline |
+| `/colophon` | `src/pages/colophon.js` | Detailed software specifications, font credits, and tooling colophon |
 | `/contact` | `src/pages/contact.js` | Interactive direct contact form with honeypot spam protection |
 | `/uses` | `src/pages/uses.js` | Curated workspace gear, hardware, software, and editor configuration |
 
