@@ -253,6 +253,7 @@ Data is queried declaratively via GraphQL:
 ### Prerequisites
 
 - Git (v2.28+ recommended; Git LFS optional for high-resolution static media; Homebrew on macOS)
+- Make / task runner (optional for running standardized repository automation targets)
 - Gatsby CLI (optional but recommended for CLI workflows):
   ```bash
   npm install -g gatsby-cli
