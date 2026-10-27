@@ -61,6 +61,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 - Silky 200ms CSS color-property transitions preventing abrupt screen flashing during theme changes
 - Clean CSS `@media print` styling rules stripping navigation chrome for clutter-free paper/PDF printing
 - High-contrast color ratios exceeding WCAG AAA standard guidelines across light and dark modes
+- Zero layout shift font loading via FontSource self-hosting and CSS font-display swap
 - Strict Content Security Policy (CSP) and automated Subresource Integrity (SRI) hashes preventing XSS
 - Fluid mobile-first layout tested across mobile, tablet, and widescreen desktop viewport breakpoints
 - Comprehensive keyboard accessibility with visible high-contrast focus rings and skip-to-content links
