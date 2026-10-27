@@ -436,6 +436,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `pinned` | `Boolean` | No | Pinned to top of author blog archive listing |
 | `estimatedTime` | `String` | No | Manual override for calculated article reading duration |
 | `hideHeader` | `Boolean` | No | Hides top hero banner on special landing pages |
+| `hideFooter` | `Boolean` | No | Hides standard footer on distraction-free presentation pages |
 | `sidebar` | `Boolean` | No | Enables two-column sidebar layout on designated pages |
 | `related` | `Array` | No | Explicit slugs of related articles to display in footer recommendations |
 
