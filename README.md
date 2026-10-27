@@ -1065,6 +1065,11 @@ The custom 404 page is generated at <code>public/404.html</code>. Static hosting
 When hosting on Netlify or Cloudflare Pages, SSL/TLS certificates from Let's Encrypt are provisioned and renewed automatically without manual intervention.
 </details>
 
+<details>
+<summary><b>Can I enable full offline reading for blog posts?</b></summary>
+The service worker automatically caches visited articles using Cache API stale-while-revalidate strategy, enabling seamless offline reading.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
