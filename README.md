@@ -524,6 +524,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--max-content-width` | `1200px` | `1200px` | Maximum container width for desktop viewports |
 | `--content-padding` | `1.5rem` | `1.5rem` | Responsive gutter horizontal padding for layout containers |
 | `--border-radius-pill` | `9999px` | `9999px` | Full round border-radius for badges and pill tags |
+| `--font-serif` | `Merriweather, serif` | `Merriweather, serif` | Serif font family for long-form literary prose |
 
 ### 🔤 Typography & FontSource
 
