@@ -188,6 +188,7 @@ portfolio/
 | `/uses` | `src/pages/uses.js` | Curated workspace gear, hardware, software, and editor configuration |
 | `/stats` | `src/pages/stats.js` | Real-time personal analytics, writing frequency, and GitHub contribution metrics |
 | `/guestbook` | `src/pages/guestbook.js` | Interactive visitor guestbook with instant signing and moderation |
+| `/bookmarks` | `src/pages/bookmarks.js` | Curated directory of developer resources, articles, and useful tools |
 
 ### 🧩 Component Catalog
 
