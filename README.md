@@ -305,6 +305,8 @@ Run the local development server:
 yarn develop
 # or
 npm run develop
+# or
+bun run develop
 ```
 
 The application will be available at `http://localhost:8000`.
