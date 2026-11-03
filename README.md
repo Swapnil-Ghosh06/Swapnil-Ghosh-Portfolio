@@ -572,6 +572,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_SHOW_DRAFTS` | Forces drafts to display even in production builds when set to `true` | `false` |
 | `GATSBY_RECAPTCHA_KEY` | Optional Google reCAPTCHA v3 site key for contact form spam protection | `6Lc_XXXXXXXX` |
 | `GATSBY_MEILISEARCH_HOST` | Optional self-hosted MeiliSearch server instance URL | `https://search.example.com` |
+| `GATSBY_UMAMI_WEBSITE_ID` | Umami Analytics website tracker UUID | `9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d` |
 
 ### 📊 Web Analytics Configuration
 
