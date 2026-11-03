@@ -525,6 +525,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--content-padding` | `1.5rem` | `1.5rem` | Responsive gutter horizontal padding for layout containers |
 | `--border-radius-pill` | `9999px` | `9999px` | Full round border-radius for badges and pill tags |
 | `--font-serif` | `Merriweather, serif` | `Merriweather, serif` | Serif font family for long-form literary prose |
+| `--box-shadow-hover` | `0 10px 15px -3px rgba(0,0,0,0.1)` | `0 10px 15px -3px rgba(0,0,0,0.5)` | Elevated card shadow on hover state |
 
 ### 🔤 Typography & FontSource
 
