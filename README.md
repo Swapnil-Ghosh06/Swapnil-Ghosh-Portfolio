@@ -186,6 +186,7 @@ portfolio/
 | `/colophon` | `src/pages/colophon.js` | Detailed software specifications, font credits, and tooling colophon |
 | `/contact` | `src/pages/contact.js` | Interactive direct contact form with honeypot spam protection |
 | `/uses` | `src/pages/uses.js` | Curated workspace gear, hardware, software, and editor configuration |
+| `/stats` | `src/pages/stats.js` | Real-time personal analytics, writing frequency, and GitHub contribution metrics |
 
 ### 🧩 Component Catalog
 
