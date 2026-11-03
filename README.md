@@ -1020,6 +1020,7 @@ NODE_OPTIONS="--max-old-space-size=4096" yarn build
 - [ ] Multi-part article series progress tracker with sequential next/previous banners
 - [ ] Personal annual reading goal tracker and stats dashboard
 - [ ] Web Audio API synthesized ambient background focus soundscapes
+- [ ] Dynamic Open Graph banner generation at build time via Satori and SVG canvas
 
 ## ❓ Frequently Asked Questions (FAQ)
 
