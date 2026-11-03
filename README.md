@@ -452,6 +452,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `coAuthors` | `Array` | No | List of guest co-authors with avatars and social links |
 | `featuredImageAlt` | `String` | No | Accessible descriptive alternative text for the hero image |
 | `expiryDate` | `String` | No | Automated unpublishing expiration date in `YYYY-MM-DD` format |
+| `showBreadcrumbs` | `Boolean` | No | Toggle display of hierarchical breadcrumb navigation on post |
 
 ### 💻 Code Syntax & Highlight Blocks
 
