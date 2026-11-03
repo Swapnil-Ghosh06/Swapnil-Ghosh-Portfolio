@@ -1125,6 +1125,11 @@ The service worker automatically caches visited articles using Cache API stale-w
 Social cards pull title and category tags into a 1200x630 canvas, pre-rendered during build time with responsive typography and branding colors.
 </details>
 
+<details>
+<summary><b>Does the blog support RSS autodiscovery in web browsers?</b></summary>
+Yes. The <code>&lt;SEO /&gt;</code> component embeds standard <code>&lt;link rel="alternate" type="application/rss+xml"&gt;</code> tags into the document head for automatic detection by RSS readers.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
