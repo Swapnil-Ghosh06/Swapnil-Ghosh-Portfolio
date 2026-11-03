@@ -451,6 +451,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `related` | `Array` | No | Explicit slugs of related articles to display in footer recommendations |
 | `coAuthors` | `Array` | No | List of guest co-authors with avatars and social links |
 | `featuredImageAlt` | `String` | No | Accessible descriptive alternative text for the hero image |
+| `expiryDate` | `String` | No | Automated unpublishing expiration date in `YYYY-MM-DD` format |
 
 ### 💻 Code Syntax & Highlight Blocks
 
