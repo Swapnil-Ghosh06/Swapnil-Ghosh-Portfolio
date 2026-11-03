@@ -187,6 +187,7 @@ portfolio/
 | `/contact` | `src/pages/contact.js` | Interactive direct contact form with honeypot spam protection |
 | `/uses` | `src/pages/uses.js` | Curated workspace gear, hardware, software, and editor configuration |
 | `/stats` | `src/pages/stats.js` | Real-time personal analytics, writing frequency, and GitHub contribution metrics |
+| `/guestbook` | `src/pages/guestbook.js` | Interactive visitor guestbook with instant signing and moderation |
 
 ### 🧩 Component Catalog
 
