@@ -240,6 +240,7 @@ portfolio/
 - **`MetaTag`**: Declarative sub-component rendering verified OpenGraph, Twitter, and Schema.org meta properties.
 - **`AudioPlayer`**: Accessible audio player with scrub bar and speed toggles for voice notes and podcast episodes.
 - **`CollapsibleTree`**: Interactive collapsible directory tree component for illustrating file system hierarchies.
+- **`MetricCard`**: Key achievement and metric counter card with animated count-up numbers.
 
 ### 🔄 GraphQL Data Pipeline
 
