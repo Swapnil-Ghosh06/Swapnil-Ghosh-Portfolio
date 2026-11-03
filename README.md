@@ -754,6 +754,14 @@ npx wrangler pages deploy public --project-name=swapnil-portfolio
    aws cloudfront create-invalidation --distribution-id YOUR_DIST_ID --paths "/*"
    ```
 
+### 🪰 Deploying to Fly.io
+
+Deploy the containerized Nginx image to Fly.io edge infrastructure:
+```bash
+fly launch --no-deploy
+fly deploy
+```
+
 ### 🏷️ Custom Domain & DNS Settings
 
 To link a custom apex domain or subdomain:
