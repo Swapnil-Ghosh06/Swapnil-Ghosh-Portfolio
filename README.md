@@ -346,6 +346,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn postinstall` | Automatically configures Git hooks and patches local dependencies |
 | `yarn validate` | Runs lint, type-check, tests, and build sequentially as a comprehensive check |
 | `yarn test:e2e` | Executes Playwright end-to-end browser automation test suite |
+| `yarn test:a11y` | Executes automated axe-core accessibility checks across built pages |
 
 ### Cache Cleaning
 
