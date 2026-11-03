@@ -449,6 +449,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `hideFooter` | `Boolean` | No | Hides standard footer on distraction-free presentation pages |
 | `sidebar` | `Boolean` | No | Enables two-column sidebar layout on designated pages |
 | `related` | `Array` | No | Explicit slugs of related articles to display in footer recommendations |
+| `coAuthors` | `Array` | No | List of guest co-authors with avatars and social links |
 
 ### 💻 Code Syntax & Highlight Blocks
 
