@@ -243,6 +243,7 @@ portfolio/
 - **`MetricCard`**: Key achievement and metric counter card with animated count-up numbers.
 - **`CommandMenu`**: Spotlight quick-actions palette (`Cmd+K` / `Ctrl+K`) for rapid navigation and search.
 - **`DiffViewer`**: Side-by-side and unified git diff viewer for technical code walkthroughs.
+- **`ImageCompare`**: Interactive split slider component for before-and-after visual comparisons.
 
 ### 🔄 GraphQL Data Pipeline
 
