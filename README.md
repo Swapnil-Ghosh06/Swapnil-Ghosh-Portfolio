@@ -983,6 +983,11 @@ git checkout master
 git merge backup-work
 ```
 
+### React SSR DOM Hydration Mismatches
+
+If browser console warns about server/client HTML divergence (e.g. `Text content did not match`):
+Ensure client-only values like `localStorage` or `window.innerWidth` are accessed exclusively inside `useEffect` or `componentDidMount` lifecycle hooks.
+
 ## 🗺️ Roadmap & Planned Enhancements
 
 - [x] Responsive layout with theme switching (Light / Dark)
