@@ -988,6 +988,13 @@ git merge backup-work
 If browser console warns about server/client HTML divergence (e.g. `Text content did not match`):
 Ensure client-only values like `localStorage` or `window.innerWidth` are accessed exclusively inside `useEffect` or `componentDidMount` lifecycle hooks.
 
+### Webpack Heap Memory Exhaustion During Large Builds
+
+If the build terminates with `JavaScript heap out of memory`:
+```bash
+NODE_OPTIONS="--max-old-space-size=4096" yarn build
+```
+
 ## 🗺️ Roadmap & Planned Enhancements
 
 - [x] Responsive layout with theme switching (Light / Dark)
