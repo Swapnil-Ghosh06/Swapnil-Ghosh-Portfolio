@@ -348,6 +348,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn test:e2e` | Executes Playwright end-to-end browser automation test suite |
 | `yarn test:a11y` | Executes automated axe-core accessibility checks across built pages |
 | `yarn spellcheck` | Runs automated cspell spell checking across markdown articles and docs |
+| `yarn generate:rss` | Validates and regenerates RSS 2.0 and Atom XML syndication feeds locally |
 
 ### Cache Cleaning
 
