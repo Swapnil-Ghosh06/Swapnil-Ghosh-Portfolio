@@ -574,6 +574,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_MEILISEARCH_HOST` | Optional self-hosted MeiliSearch server instance URL | `https://search.example.com` |
 | `GATSBY_UMAMI_WEBSITE_ID` | Umami Analytics website tracker UUID | `9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d` |
 | `GATSBY_SUPABASE_URL` | Supabase project URL for guestbook comments backend | `https://xyzproject.supabase.co` |
+| `GATSBY_SUPABASE_ANON_KEY` | Supabase anonymous public client API key | `eyJhbGciOi...` |
 
 ### 📊 Web Analytics Configuration
 
