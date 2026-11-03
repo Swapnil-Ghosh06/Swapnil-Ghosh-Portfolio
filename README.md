@@ -1120,6 +1120,11 @@ When hosting on Netlify or Cloudflare Pages, SSL/TLS certificates from Let's Enc
 The service worker automatically caches visited articles using Cache API stale-while-revalidate strategy, enabling seamless offline reading.
 </details>
 
+<details>
+<summary><b>How are dynamic social cards generated for blog articles?</b></summary>
+Social cards pull title and category tags into a 1200x630 canvas, pre-rendered during build time with responsive typography and branding colors.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
