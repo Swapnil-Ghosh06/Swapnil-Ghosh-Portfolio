@@ -1021,6 +1021,7 @@ NODE_OPTIONS="--max-old-space-size=4096" yarn build
 - [ ] Personal annual reading goal tracker and stats dashboard
 - [ ] Web Audio API synthesized ambient background focus soundscapes
 - [ ] Dynamic Open Graph banner generation at build time via Satori and SVG canvas
+- [ ] Automated broken external link detector during continuous integration test runs
 
 ## ❓ Frequently Asked Questions (FAQ)
 
