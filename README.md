@@ -238,6 +238,7 @@ portfolio/
 - **`StatusIndicator`**: Real-time pulsing badge showing current employment availability status.
 - **`SEO`**: React Helmet container configuring meta title, description, canonical link, and social tags.
 - **`MetaTag`**: Declarative sub-component rendering verified OpenGraph, Twitter, and Schema.org meta properties.
+- **`AudioPlayer`**: Accessible audio player with scrub bar and speed toggles for voice notes and podcast episodes.
 
 ### 🔄 GraphQL Data Pipeline
 
