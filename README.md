@@ -450,6 +450,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `sidebar` | `Boolean` | No | Enables two-column sidebar layout on designated pages |
 | `related` | `Array` | No | Explicit slugs of related articles to display in footer recommendations |
 | `coAuthors` | `Array` | No | List of guest co-authors with avatars and social links |
+| `featuredImageAlt` | `String` | No | Accessible descriptive alternative text for the hero image |
 
 ### 💻 Code Syntax & Highlight Blocks
 
