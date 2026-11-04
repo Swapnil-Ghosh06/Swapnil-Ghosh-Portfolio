@@ -527,6 +527,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--danger-color` | `#ef4444` | `#f87171` | Error alerts and destructive actions |
 | `--border-radius` | `8px` | `8px` | Default corner rounding for cards and buttons |
 | `--border-radius-sm` | `4px` | `4px` | Compact border radius for badges, inline tags, and small pill buttons |
+| `--border-radius-lg` | `16px` | `16px` | Rounded corner radius for modal dialogs, featured cards, and hero elements |
 | `--border-width` | `1px` | `1px` | Standard border stroke thickness |
 | `--focus-ring` | `0 0 0 3px rgba(59,130,246,0.5)` | `0 0 0 3px rgba(96,165,250,0.5)` | High-visibility focus indicator for keyboard navigation |
 | `--border-color` | `#e2e8f0` | `#334155` | Card borders and divider rules |
