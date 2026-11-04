@@ -335,6 +335,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn clean:hard` | Deep cleans `.cache/`, `public/`, and temporary build artifacts |
 | `yarn format` | Formats source code using Prettier |
 | `yarn format:check` | Verifies code formatting conformance without modifying files |
+| `yarn format:diff` | Shows unified diff of styling and formatting changes required by Prettier |
 | `yarn test` | Executes unit tests and lint checks |
 | `yarn test:watch` | Runs Jest in interactive watch mode for TDD workflows |
 | `yarn test:coverage` | Generates Jest unit test code coverage report in HTML format |
