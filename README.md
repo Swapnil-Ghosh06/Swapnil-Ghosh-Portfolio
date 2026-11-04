@@ -143,6 +143,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 portfolio/
 ├── src/
 │   ├── components/       # UI elements (Header, Footer, Layout, SEO, ThemeToggle)
+│   ├── context/          # Global React state providers (ThemeContext, SearchContext)
 │   ├── hooks/            # Reusable custom React hooks (`useTheme`, `useSiteMetadata`)
 │   ├── pages/            # Route pages (index, about, projects, tags, series, 404)
 │   ├── templates/        # Dynamic page templates (blog-post, project-view)
