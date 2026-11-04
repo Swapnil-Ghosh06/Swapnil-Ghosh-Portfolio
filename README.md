@@ -203,6 +203,7 @@ portfolio/
 - **`SkipNavLink`**: Accessible hidden anchor allowing keyboard navigators to bypass navigation bars directly to main content.
 - **`Divider`**: Themed horizontal divider rule providing subtle visual separation between sections.
 - **`Banner`**: Dismissible top announcement bar for time-sensitive alerts, release notes, and job availability.
+- **`Drawer`**: Accessible slide-out navigation sheet for mobile viewports with backdrop overlay and touch swipe dismissal.
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
