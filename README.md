@@ -1151,6 +1151,11 @@ Social cards pull title and category tags into a 1200x630 canvas, pre-rendered d
 Yes. The <code>&lt;SEO /&gt;</code> component embeds standard <code>&lt;link rel="alternate" type="application/rss+xml"&gt;</code> tags into the document head for automatic detection by RSS readers.
 </details>
 
+<details>
+<summary><b>How do I enable Giscus comments via GitHub Discussions?</b></summary>
+Install the Giscus app on your GitHub repository, enable Discussions in repository settings, and configure <code>GATSBY_GISCUS_REPO</code> in your <code>.env.production</code> file.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
