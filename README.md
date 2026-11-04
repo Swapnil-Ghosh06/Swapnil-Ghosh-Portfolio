@@ -461,6 +461,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `license` | `String` | No | Content license declaration (e.g. `CC-BY-4.0`) |
 | `redirect_from` | `Array` | No | Legacy URLs that should client-redirect to this post |
 | `pinned` | `Boolean` | No | Pinned to top of author blog archive listing |
+| `weight` | `Number` | No | Numeric weight ordering for custom sorting articles on pinned showcase carousels |
 | `estimatedTime` | `String` | No | Manual override for calculated article reading duration |
 | `hideHeader` | `Boolean` | No | Hides top hero banner on special landing pages |
 | `hideFooter` | `Boolean` | No | Hides standard footer on distraction-free presentation pages |
