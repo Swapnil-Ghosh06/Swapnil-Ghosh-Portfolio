@@ -145,6 +145,7 @@ portfolio/
 │   ├── components/       # UI elements (Header, Footer, Layout, SEO, ThemeToggle)
 │   ├── context/          # Global React state providers (ThemeContext, SearchContext)
 │   ├── hooks/            # Reusable custom React hooks (`useTheme`, `useSiteMetadata`)
+│   ├── types/            # TypeScript ambient typings and GraphQL query definitions
 │   ├── pages/            # Route pages (index, about, projects, tags, series, 404)
 │   ├── templates/        # Dynamic page templates (blog-post, project-view)
 │   ├── markdown/         # Markdown content files
