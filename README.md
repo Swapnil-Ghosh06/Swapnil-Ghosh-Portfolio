@@ -999,6 +999,11 @@ git checkout master
 git merge backup-work
 ```
 
+### Duplicate GraphQL Query Name Collision
+
+If Gatsby build fails with `GraphQLError: There can be only one query named <QueryName>`:
+Every GraphQL query in Gatsby must have a globally unique identifier across all `.js` and `.jsx` files. Rename duplicate query identifiers (e.g. `query IndexQuery` vs `query BlogIndexQuery`).
+
 ### React SSR DOM Hydration Mismatches
 
 If browser console warns about server/client HTML divergence (e.g. `Text content did not match`):
