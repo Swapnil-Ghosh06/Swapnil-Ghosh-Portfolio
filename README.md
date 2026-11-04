@@ -195,6 +195,7 @@ portfolio/
 | `/guestbook` | `src/pages/guestbook.js` | Interactive visitor guestbook with instant signing and moderation |
 | `/bookmarks` | `src/pages/bookmarks.js` | Curated directory of developer resources, articles, and useful tools |
 | `/now` | `src/pages/now.js` | Current focus, recent reading list, and active project priorities |
+| `/changelog` | `src/pages/changelog.js` | Release history, feature changelog, and documentation updates timeline |
 
 ### 🧩 Component Catalog
 
