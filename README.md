@@ -453,6 +453,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `keywords` | `Array` | No | List of comma-delimited SEO discovery keywords |
 | `series` | `String` | No | Name of multi-part article series for sequential linking |
 | `robots` | `String` | No | Custom SEO crawler directives (e.g. `noindex, nofollow`) |
+| `noindex` | `Boolean` | No | Shorthand boolean flag injecting `<meta name='robots' content='noindex'>` |
 | `toc` | `Boolean` | No | Enable or disable sticky in-page table of contents sidebar (or `tableOfContents`) |
 | `heroCredit` | `String` | No | Attribution text and license info for featured post image |
 | `audioUrl` | `String` | No | Optional URL to audio narration or companion podcast episode |
