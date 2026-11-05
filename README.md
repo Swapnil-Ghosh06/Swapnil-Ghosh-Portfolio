@@ -57,6 +57,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 
 - Fast static site generation with Gatsby
 - Seamless cross-page morph animations powered by the modern browser View Transitions API
+- Real-time reading depth indicator smoothly tracking viewport scroll progress across long-form posts
 - Real-time horizontal reading progress indicator dynamically tracking viewport scroll depth across long-form posts
 - Seamless one-click code snippet copying with accessible screen reader announcements and animated checkmark feedback
 - WCAG 2.1 Level AA compliant with semantic HTML5 elements, ARIA labels, and full keyboard navigation
