@@ -360,6 +360,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn serve:docker` | Builds and runs the Docker production image locally |
 | `yarn serve:clean` | Performs clean cache reset before building and serving production |
 | `yarn analyze` | Generates Webpack bundle visualizer report to inspect bundle sizes |
+| `yarn analyze:bundle` | Launches interactive Webpack bundle analyzer visualization in default browser |
 | `yarn deploy` | Builds static assets and publishes directly to deployment target |
 | `yarn release` | Generates semantic changelog, tags git commit, and bumps version |
 | `yarn postinstall` | Automatically configures Git hooks and patches local dependencies |
