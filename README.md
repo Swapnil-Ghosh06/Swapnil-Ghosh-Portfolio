@@ -561,6 +561,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--border-radius-pill` | `9999px` | `9999px` | Full round border-radius for badges and pill tags |
 | `--font-serif` | `Merriweather, serif` | `Merriweather, serif` | Serif font family for long-form literary prose |
 | `--box-shadow-hover` | `0 10px 15px -3px rgba(0,0,0,0.1)` | `0 10px 15px -3px rgba(0,0,0,0.5)` | Elevated card shadow on hover state |
+| `--shadow-hover` | `0 10px 25px -5px rgba(0,0,0,0.1)` | `0 10px 25px -5px rgba(0,0,0,0.4)` | Dynamic box shadow applied on card hover interactions |
 | `--z-index-tooltip` | `3000` | `3000` | Stacking order for contextual tooltips and popovers |
 
 ### 🔤 Typography & FontSource
