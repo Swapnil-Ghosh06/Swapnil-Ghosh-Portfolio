@@ -210,6 +210,7 @@ portfolio/
 - **`Drawer`**: Accessible slide-out navigation sheet for mobile viewports with backdrop overlay and touch swipe dismissal.
 - **`Confetti`**: Canvas-based lightweight celebratory particle effect triggered on interactive post completion.
 - **`AudioPlayer`**: Accessible custom HTML5 audio player for listening to spoken article narrations with speed control.
+- **`StatCard`**: Highlight card presenting numerical metrics, GitHub stats, or project download counts with animated counters.
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
 - **`ThemeToggle`**: Animated dark/light mode button leveraging CSS variables and browser storage.
