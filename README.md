@@ -1170,6 +1170,11 @@ Yes. The <code>&lt;SEO /&gt;</code> component embeds standard <code>&lt;link rel
 Install the Giscus app on your GitHub repository, enable Discussions in repository settings, and configure <code>GATSBY_GISCUS_REPO</code> in your <code>.env.production</code> file.
 </details>
 
+<details>
+<summary><b>How can I migrate markdown articles from Jekyll or Hugo?</b></summary>
+Copy your markdown files into <code>src/markdown/blog/</code> and ensure frontmatter contains <code>title</code>, <code>date</code>, and <code>description</code> keys. Gatsby's remark parser handles standard Markdown and frontmatter automatically.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
