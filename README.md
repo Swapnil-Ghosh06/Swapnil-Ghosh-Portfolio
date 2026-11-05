@@ -1242,6 +1242,6 @@ Created and maintained by Swapnil Ghosh.
 - 🔑 PGP Fingerprint: Available upon request for encrypted communications
 
 ---
-*Crafted with ❤️ by Swapnil Ghosh • Documentation v4.2 • Last updated: November 2026*
+*Crafted with ❤️ by Swapnil Ghosh • Documentation v4.3 • Last updated: November 2026*
 
 [↑ Back to Top](#portfolio---swapnil-ghosh)
