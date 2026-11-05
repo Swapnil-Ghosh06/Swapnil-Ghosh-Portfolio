@@ -610,6 +610,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_ALGOLIA_APP_ID` | Optional Algolia Search Application ID | `APP_XXXXXXXX` |
 | `GATSBY_ALGOLIA_SEARCH_KEY` | Public client-side Algolia search query key | `KEY_XXXXXXXX` |
 | `GATSBY_GISCUS_REPO` | GitHub Discussions repository for Giscus comments | `swapnilg/Portfolio-Swap` |
+| `GATSBY_UTTERANCES_REPO` | GitHub repository identifier for Utterances GitHub issue comments fallback | `swapnilg/portfolio-comments` |
 | `GATSBY_FORM_ENDPOINT` | Custom endpoint URL for serverless contact form handler | `https://api.example.com/contact` |
 | `GATSBY_PREVIEW_SECRET` | Secret token authorizing live headless CMS drafting previews | `sec_XXXXXXXX` |
 | `GATSBY_GRAPHQL_ENDPOINT` | Optional custom external GraphQL API proxy endpoint | `https://api.example.com/graphql` |
