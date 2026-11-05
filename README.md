@@ -868,6 +868,7 @@ The portfolio is continuously tested and verified on modern evergreen browsers:
 | **Microsoft Edge** | 90+ | Full Support |
 | **Edge WebView2 (Desktop)** | Latest | Full Support |
 | **Mobile Safari (iOS)** | 14+ | Full Support |
+| **Firefox for Android** | Latest | Full Support |
 | **Chrome for Android** | Latest | Full Support |
 | **Opera** | 76+ | Full Support |
 | **Samsung Internet** | 14+ | Full Support |
