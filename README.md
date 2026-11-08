@@ -563,6 +563,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--font-sans` | `Inter, sans-serif` | `Inter, sans-serif` | Primary sans-serif font family |
 | `--font-mono` | `JetBrains Mono, monospace` | `JetBrains Mono, monospace` | Monospace font family for code snippets |
 | `--line-height-base` | `1.7` | `1.7` | Optimal typography line-height for readability |
+| `--line-height-tight` | `1.2` | `1.2` | Compact leading for hero titles and prominent display headlines |
 | `--font-weight-bold` | `700` | `700` | Standard font-weight for bold headings |
 | `--letter-spacing-heading` | `-0.02em` | `-0.02em` | Tight tracking for modern display typography |
 | `--font-weight-normal` | `400` | `400` | Standard font-weight for body text |
