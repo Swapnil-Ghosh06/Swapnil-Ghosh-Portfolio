@@ -475,6 +475,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `robots` | `String` | No | Custom SEO crawler directives (e.g. `noindex, nofollow`) |
 | `noindex` | `Boolean` | No | Shorthand boolean flag injecting `<meta name='robots' content='noindex'>` |
 | `toc` | `Boolean` | No | Enable or disable sticky in-page table of contents sidebar (or `tableOfContents`) |
+| `tocDepth` | `Number` | No | Maximum heading depth level (e.g. `2` or `3`) displayed in the generated table of contents |
 | `heroCredit` | `String` | No | Attribution text and license info for featured post image |
 | `heroAlt` | `String` | No | Accessible descriptive alternative text for post featured cover image |
 | `audioUrl` | `String` | No | Optional URL to audio narration or companion podcast episode |
