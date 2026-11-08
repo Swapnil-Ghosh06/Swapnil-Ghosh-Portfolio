@@ -1278,6 +1278,11 @@ Automated eslint-plugin-jsx-a11y checks run in CI, all interactive controls have
 CSS animations and smooth scrolling respect <code>@media (prefers-reduced-motion: reduce)</code>, replacing sliding transforms with instant transitions for users with motion sensitivities.
 </details>
 
+<details>
+<summary><b>How are robots.txt crawling permissions configured?</b></summary>
+The <code>robots.txt</code> file permits search engine indexing on public pages, references <code>/sitemap.xml</code>, and excludes build cache and preview artifacts.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
