@@ -1258,6 +1258,11 @@ A React wrapper component attaches to Prism code containers, accessing <code>nav
 Yes! The Netlify contact form includes a hidden <code>bot-field</code> input that bots fill automatically, filtering out spam submissions silently without user CAPTCHA friction.
 </details>
 
+<details>
+<summary><b>How are responsive picture elements rendered with modern AVIF and WebP formats?</b></summary>
+The <code>gatsby-plugin-image</code> component automatically generates AVIF and WebP sources alongside fallback formats, delivering the optimal compressed format supported by the user's browser.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
