@@ -204,6 +204,7 @@ portfolio/
 | `/now` | `src/pages/now.js` | Current focus, recent reading list, and active project priorities |
 | `/changelog` | `src/pages/changelog.js` | Release history, feature changelog, and documentation updates timeline |
 | `/snippets` | `src/pages/snippets.js` | Searchable library of reusable code snippets and developer cheatsheets |
+| `/library` | `src/pages/library.js` | Curated reading log of engineering books, papers, and key takeaways |
 
 ### 🧩 Component Catalog
 
