@@ -348,6 +348,7 @@ Access the GraphiQL interactive IDE at `http://localhost:8000/___graphql`.
 | `yarn serve:port` | Serves the production preview on a custom designated port |
 | `yarn clean` | Deletes `.cache/` and `public/` build artifacts |
 | `yarn clean:hard` | Deep cleans `.cache/`, `public/`, and temporary build artifacts |
+| `yarn clean:all` | Comprehensive purge deleting `.cache/`, `public/`, and `node_modules/` |
 | `yarn format` | Formats source code using Prettier |
 | `yarn format:check` | Verifies code formatting conformance without modifying files |
 | `yarn format:diff` | Shows unified diff of styling and formatting changes required by Prettier |
