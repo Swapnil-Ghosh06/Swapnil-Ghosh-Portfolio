@@ -1273,6 +1273,11 @@ Yes! Add <code>featured: true</code> in the blog post's frontmatter. The GraphQL
 Automated eslint-plugin-jsx-a11y checks run in CI, all interactive controls have accessible names and focus rings, and color palettes pass WCAG 2.1 AA contrast ratios.
 </details>
 
+<details>
+<summary><b>How does the site support reduced motion user preferences?</b></summary>
+CSS animations and smooth scrolling respect <code>@media (prefers-reduced-motion: reduce)</code>, replacing sliding transforms with instant transitions for users with motion sensitivities.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
