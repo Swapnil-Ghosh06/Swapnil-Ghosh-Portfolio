@@ -1243,6 +1243,11 @@ Yes! Gatsby remark calculates total word count during build time and displays an
 Integrated share buttons open share dialogs for Twitter/X, LinkedIn, and Bluesky, along with a one-click clipboard copy button with visual feedback.
 </details>
 
+<details>
+<summary><b>Can I enable syntax highlighting line numbers in code blocks?</b></summary>
+Yes! Pass <code>{numberLines: true}</code> in the code fence header (e.g. <code>```javascript{numberLines: true}</code>) to render line numbers with PrismJS.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
