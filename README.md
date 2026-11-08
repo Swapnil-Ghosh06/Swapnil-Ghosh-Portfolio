@@ -1263,6 +1263,11 @@ Yes! The Netlify contact form includes a hidden <code>bot-field</code> input tha
 The <code>gatsby-plugin-image</code> component automatically generates AVIF and WebP sources alongside fallback formats, delivering the optimal compressed format supported by the user's browser.
 </details>
 
+<details>
+<summary><b>Can I pin featured articles to the top of the blog index?</b></summary>
+Yes! Add <code>featured: true</code> in the blog post's frontmatter. The GraphQL query will sort featured articles ahead of standard chronological ordering.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
