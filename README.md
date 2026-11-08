@@ -203,6 +203,7 @@ portfolio/
 | `/bookmarks` | `src/pages/bookmarks.js` | Curated directory of developer resources, articles, and useful tools |
 | `/now` | `src/pages/now.js` | Current focus, recent reading list, and active project priorities |
 | `/changelog` | `src/pages/changelog.js` | Release history, feature changelog, and documentation updates timeline |
+| `/snippets` | `src/pages/snippets.js` | Searchable library of reusable code snippets and developer cheatsheets |
 
 ### 🧩 Component Catalog
 
