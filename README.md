@@ -1233,6 +1233,11 @@ Yes! Set the build command to <code>yarn build</code>, output directory to <code
 Primary font files are linked with <code>rel="preload" as="font" type="font/woff2" crossorigin</code> in the HTML header to eliminate text flashes and lower CLS.
 </details>
 
+<details>
+<summary><b>Does the blog support estimated reading time?</b></summary>
+Yes! Gatsby remark calculates total word count during build time and displays an estimated reading speed metric (based on 200 words per minute) on every blog header.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
