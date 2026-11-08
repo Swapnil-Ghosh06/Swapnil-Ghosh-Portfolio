@@ -1218,6 +1218,11 @@ Copy your markdown files into <code>src/markdown/blog/</code> and ensure frontma
 By using Plausible or Umami, page views are anonymized without collecting personal identifiers or storing tracking cookies, satisfying GDPR, CCPA, and PECR requirements out of the box.
 </details>
 
+<details>
+<summary><b>Can readers subscribe to individual topic categories or tags via RSS?</b></summary>
+Yes! Individual feeds are generated at <code>/tags/:tag/rss.xml</code>, allowing subscribers to follow only specific technical topics of interest.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
