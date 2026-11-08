@@ -568,6 +568,7 @@ The website utilizes CSS custom properties to switch between color modes dynamic
 | `--letter-spacing-heading` | `-0.02em` | `-0.02em` | Tight tracking for modern display typography |
 | `--font-weight-normal` | `400` | `400` | Standard font-weight for body text |
 | `--transition-speed` | `0.2s ease` | `0.2s ease` | Universal smooth transition timing function |
+| `--transition-bounce` | `cubic-bezier(0.34, 1.56, 0.64, 1)` | `cubic-bezier(0.34, 1.56, 0.64, 1)` | Playful spring cubic-bezier easing for buttons and badges |
 | `--z-index-header` | `100` | `100` | Elevation layer stacking order for sticky header |
 | `--z-index-dropdown` | `500` | `500` | Layer elevation stacking order for popovers and dropdown menus |
 | `--z-index-modal` | `1000` | `1000` | Elevation layer stacking order for modal dialogs |
