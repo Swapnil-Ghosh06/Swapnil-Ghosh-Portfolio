@@ -647,6 +647,7 @@ Create a `.env.development` or `.env.production` file at the root of `portfolio/
 | `GATSBY_SUPABASE_URL` | Supabase project URL for guestbook comments backend | `https://xyzproject.supabase.co` |
 | `GATSBY_SUPABASE_ANON_KEY` | Supabase anonymous public client API key | `eyJhbGciOi...` |
 | `GATSBY_POSTHOG_API_KEY` | PostHog product analytics public client key | `phc_XXXXXXXX` |
+| `GATSBY_CANONICAL_DOMAIN` | Production host domain name for enforcing HTTPS redirection | `swapnilghosh.dev` |
 
 ### 📊 Web Analytics Configuration
 
