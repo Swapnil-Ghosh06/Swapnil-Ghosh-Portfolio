@@ -1043,6 +1043,14 @@ Every GraphQL query in Gatsby must have a globally unique identifier across all 
 If browser console warns about server/client HTML divergence (e.g. `Text content did not match`):
 Ensure client-only values like `localStorage` or `window.innerWidth` are accessed exclusively inside `useEffect` or `componentDidMount` lifecycle hooks.
 
+### Stale CSS Module Hash Conflicts
+
+If class name mappings in `.module.scss` files get out of sync with generated JavaScript:
+```bash
+rm -rf .cache public
+yarn develop
+```
+
 ### Webpack Heap Memory Exhaustion During Large Builds
 
 If the build terminates with `JavaScript heap out of memory`:
