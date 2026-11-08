@@ -1094,6 +1094,7 @@ NODE_OPTIONS="--max-old-space-size=4096" yarn build
 - [ ] Automated broken external link detector during continuous integration test runs
 - [ ] KaTeX inline and display LaTeX mathematical equations with copyable TeX source
 - [ ] Interactive markdown knowledge check quiz widgets for technical tutorial comprehension
+- [ ] Zen Mode reader toggle hiding headers, sidebars, and peripheral chrome for focused reading
 
 ## ❓ Frequently Asked Questions (FAQ)
 
