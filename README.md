@@ -1238,6 +1238,11 @@ Primary font files are linked with <code>rel="preload" as="font" type="font/woff
 Yes! Gatsby remark calculates total word count during build time and displays an estimated reading speed metric (based on 200 words per minute) on every blog header.
 </details>
 
+<details>
+<summary><b>How does social sharing work for blog posts?</b></summary>
+Integrated share buttons open share dialogs for Twitter/X, LinkedIn, and Bluesky, along with a one-click clipboard copy button with visual feedback.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
