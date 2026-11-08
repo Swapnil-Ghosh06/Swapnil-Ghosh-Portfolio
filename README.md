@@ -467,6 +467,7 @@ Markdown files are parsed via `gatsby-transformer-remark` with automatic slug ge
 | `unlisted` | `Boolean` | No | Publish page accessible via direct link but hidden from index and RSS |
 | `lang` | `String` | No | Document language code (e.g. `en`, `es`, `fr`, defaults to `en`) |
 | `canonicalUrl` | `String` | No | Cross-post canonical URL to prevent SEO duplicate content penalties (or `canonical_url`) |
+| `canonicalPublisher` | `String` | No | Original publication platform name (e.g. `Medium`, `Substack`, `Dev.to`) |
 | `author` | `String` | No | Override default author name for guest contributors |
 | `updated` | `String` | No | Last revised date in `YYYY-MM-DD` format |
 | `featured` | `Boolean` | No | Pin article to featured highlights grid on homepage |
