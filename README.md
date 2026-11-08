@@ -1268,6 +1268,11 @@ The <code>gatsby-plugin-image</code> component automatically generates AVIF and 
 Yes! Add <code>featured: true</code> in the blog post's frontmatter. The GraphQL query will sort featured articles ahead of standard chronological ordering.
 </details>
 
+<details>
+<summary><b>How does the project maintain strict accessibility (a11y) standards?</b></summary>
+Automated eslint-plugin-jsx-a11y checks run in CI, all interactive controls have accessible names and focus rings, and color palettes pass WCAG 2.1 AA contrast ratios.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
