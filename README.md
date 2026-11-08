@@ -1213,6 +1213,11 @@ Install the Giscus app on your GitHub repository, enable Discussions in reposito
 Copy your markdown files into <code>src/markdown/blog/</code> and ensure frontmatter contains <code>title</code>, <code>date</code>, and <code>description</code> keys. Gatsby's remark parser handles standard Markdown and frontmatter automatically.
 </details>
 
+<details>
+<summary><b>How do privacy-friendly analytics work without tracking cookies?</b></summary>
+By using Plausible or Umami, page views are anonymized without collecting personal identifiers or storing tracking cookies, satisfying GDPR, CCPA, and PECR requirements out of the box.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
