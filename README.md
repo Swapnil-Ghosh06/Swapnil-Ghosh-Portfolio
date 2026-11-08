@@ -217,6 +217,7 @@ portfolio/
 - **`AudioPlayer`**: Accessible custom HTML5 audio player for listening to spoken article narrations with speed control.
 - **`TableOfContents`**: Sticky in-page navigation outline highlighting active sections as the user scrolls.
 - **`CodeTabs`**: Accessible tabbed container allowing visitors to toggle between alternative language snippets (e.g. JS / TS / Python).
+- **`NewsletterSignup`**: Clean, accessible newsletter subscription form with client-side email verification and instant state feedback.
 - **`StatCard`**: Highlight card presenting numerical metrics, GitHub stats, or project download counts with animated counters.
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
