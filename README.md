@@ -136,7 +136,7 @@ At build time, Markdown files are transformed into GraphQL nodes. `gatsby-node.j
 | **Performance Monitoring** | Web Vitals API, Google Lighthouse CI |
 | **Security & Headers** | CSP, HSTS, X-Frame-Options, Subresource Integrity (SRI) |
 | **PWA Engine** | Workbox, Service Worker Cache API, Offline Fallback |
-| **Compression & Bundling** | Brotli & Gzip static compression, Webpack 5 code-splitting |
+| **Compression & Bundling** | Brotli & Gzip static compression (pre-compressed at build), Webpack 5 code-splitting |
 | **Bundle Optimization** | Terser JS minification, route-based code splitting, and dynamic imports |
 | **Asset Optimization** | Terser JS minification, CSS nano rules, SVG symbol spriting |
 | **Cache Control** | Long-term immutable hashed static caching (Cache-Control: max-age=31536000) |
