@@ -151,6 +151,7 @@ portfolio/
 │   ├── hooks/            # Reusable custom React hooks (`useTheme`, `useSiteMetadata`)
 │   ├── types/            # TypeScript ambient typings and GraphQL query definitions
 │   ├── data/             # Static navigation menus, project metadata, and resume data
+│   ├── constants/        # Application constants, route paths, and social media URLs
 │   ├── pages/            # Route pages (index, about, projects, tags, series, 404)
 │   ├── templates/        # Dynamic page templates (blog-post, project-view)
 │   ├── markdown/         # Markdown content files
