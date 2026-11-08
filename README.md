@@ -1253,6 +1253,11 @@ Yes! Pass <code>{numberLines: true}</code> in the code fence header (e.g. <code>
 A React wrapper component attaches to Prism code containers, accessing <code>navigator.clipboard.writeText</code> to copy snippet contents with temporary 'Copied!' tooltip feedback.
 </details>
 
+<details>
+<summary><b>Does the contact form support anti-spam honeypot fields?</b></summary>
+Yes! The Netlify contact form includes a hidden <code>bot-field</code> input that bots fill automatically, filtering out spam submissions silently without user CAPTCHA friction.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
