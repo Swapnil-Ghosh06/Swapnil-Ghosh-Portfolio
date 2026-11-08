@@ -1093,6 +1093,7 @@ NODE_OPTIONS="--max-old-space-size=4096" yarn build
 - [ ] Dynamic Open Graph banner generation at build time via Satori and SVG canvas
 - [ ] Automated broken external link detector during continuous integration test runs
 - [ ] KaTeX inline and display LaTeX mathematical equations with copyable TeX source
+- [ ] Interactive markdown knowledge check quiz widgets for technical tutorial comprehension
 
 ## ❓ Frequently Asked Questions (FAQ)
 
