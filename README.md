@@ -1092,6 +1092,7 @@ NODE_OPTIONS="--max-old-space-size=4096" yarn build
 - [ ] Web Audio API synthesized ambient background focus soundscapes
 - [ ] Dynamic Open Graph banner generation at build time via Satori and SVG canvas
 - [ ] Automated broken external link detector during continuous integration test runs
+- [ ] KaTeX inline and display LaTeX mathematical equations with copyable TeX source
 
 ## ❓ Frequently Asked Questions (FAQ)
 
