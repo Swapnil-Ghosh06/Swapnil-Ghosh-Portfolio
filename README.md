@@ -1248,6 +1248,11 @@ Integrated share buttons open share dialogs for Twitter/X, LinkedIn, and Bluesky
 Yes! Pass <code>{numberLines: true}</code> in the code fence header (e.g. <code>```javascript{numberLines: true}</code>) to render line numbers with PrismJS.
 </details>
 
+<details>
+<summary><b>How does the copy code button on markdown code blocks work?</b></summary>
+A React wrapper component attaches to Prism code containers, accessing <code>navigator.clipboard.writeText</code> to copy snippet contents with temporary 'Copied!' tooltip feedback.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
