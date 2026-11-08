@@ -56,6 +56,7 @@ A modern, ultra-responsive web application showcasing engineering projects, tech
 ## ✨ Key Highlights.
 
 - Fast static site generation with Gatsby
+- Global keyboard navigation shortcuts (`Cmd+K`, `/`, `j`/`k`, `Esc`) for lightning-fast power user browsing
 - Seamless cross-page morph animations powered by the modern browser View Transitions API
 - Real-time reading depth indicator smoothly tracking viewport scroll progress across long-form posts
 - Real-time horizontal reading progress indicator dynamically tracking viewport scroll depth across long-form posts
