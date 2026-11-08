@@ -1223,6 +1223,11 @@ By using Plausible or Umami, page views are anonymized without collecting person
 Yes! Individual feeds are generated at <code>/tags/:tag/rss.xml</code>, allowing subscribers to follow only specific technical topics of interest.
 </details>
 
+<details>
+<summary><b>Can I deploy this portfolio on Cloudflare Pages?</b></summary>
+Yes! Set the build command to <code>yarn build</code>, output directory to <code>public/</code>, and Node.js version environment variable to <code>NODE_VERSION=18</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
