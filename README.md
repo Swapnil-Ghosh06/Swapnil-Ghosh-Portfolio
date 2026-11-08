@@ -1228,6 +1228,11 @@ Yes! Individual feeds are generated at <code>/tags/:tag/rss.xml</code>, allowing
 Yes! Set the build command to <code>yarn build</code>, output directory to <code>public/</code>, and Node.js version environment variable to <code>NODE_VERSION=18</code>.
 </details>
 
+<details>
+<summary><b>How does web font preloading work for performance?</b></summary>
+Primary font files are linked with <code>rel="preload" as="font" type="font/woff2" crossorigin</code> in the HTML header to eliminate text flashes and lower CLS.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
