@@ -218,6 +218,7 @@ portfolio/
 - **`TableOfContents`**: Sticky in-page navigation outline highlighting active sections as the user scrolls.
 - **`CodeTabs`**: Accessible tabbed container allowing visitors to toggle between alternative language snippets (e.g. JS / TS / Python).
 - **`NewsletterSignup`**: Clean, accessible newsletter subscription form with client-side email verification and instant state feedback.
+- **`SocialShare`**: Lightweight floating social sharing bar supporting Twitter/X, LinkedIn, Hacker News, and native Web Share API.
 - **`StatCard`**: Highlight card presenting numerical metrics, GitHub stats, or project download counts with animated counters.
 - **`Header`**: Sticky navigation bar with mobile hamburger drawer and interactive theme switch.
 - **`Footer`**: Responsive footer containing social links, copyright notice, and live status badge.
