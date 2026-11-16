@@ -1348,6 +1348,11 @@ The <code>meta[name="theme-color"]</code> tag updates dynamically with the activ
 The service worker routes uncached requests to a custom offline fallback page explaining network unavailability with a retry action.
 </details>
 
+<details>
+<summary><b>How does the build eliminate unused CSS rules?</b></summary>
+PostCSS and CSS Modules tree-shake unreferenced rules during production builds, keeping stylesheet payloads under 15 kB.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
