@@ -1443,6 +1443,11 @@ Yes! Each post renders a <code>BreadcrumbList</code> JSON-LD snippet, allowing s
 The head embeds an <code>opensearch.xml</code> link, letting browsers offer direct keyword search for the portfolio from their URL address bar.
 </details>
 
+<details>
+<summary><b>How does the portfolio look when printed to PDF or paper?</b></summary>
+Dedicated <code>@media print</code> rules hide navigation bars, dark backgrounds, and interactive widgets to produce clean, ink-friendly resume sheets.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
