@@ -1333,6 +1333,11 @@ The portfolio sets <code>Referrer-Policy: strict-origin-when-cross-origin</code>
 Unneeded device sensors like camera, microphone, and geolocation are explicitly disabled using the <code>Permissions-Policy</code> header.
 </details>
 
+<details>
+<summary><b>How are modern vector and multi-size favicons handled?</b></summary>
+A modern vector <code>favicon.svg</code> is served alongside raster 32x32, 192x192, and apple-touch-icon fallbacks for full device compatibility.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
