@@ -1458,6 +1458,11 @@ Yes! A compliant security file is served at <code>/.well-known/security.txt</cod
 The web app manifest configures <code>display: standalone</code>, allowing the portfolio to launch in full-screen mode like a native app.
 </details>
 
+<details>
+<summary><b>How does the layout prevent Cumulative Layout Shift (CLS) on image load?</b></summary>
+All images define explicit <code>aspect-ratio</code> CSS and dimension attributes, reserving exact layout space before byte downloads begin.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
