@@ -1373,6 +1373,11 @@ High-contrast <code>:focus-visible</code> outline styling ensures clear indicato
 Yes! A hidden skip link at the top of the DOM becomes visible on first tab focus, allowing screen reader and keyboard users to bypass navigation.
 </details>
 
+<details>
+<summary><b>How are page sections marked with semantic landmark roles?</b></summary>
+Header, main, nav, section, and footer elements use semantic HTML5 elements alongside ARIA attributes for seamless assistive technology navigation.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
