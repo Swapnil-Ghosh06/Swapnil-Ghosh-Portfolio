@@ -1358,6 +1358,11 @@ PostCSS and CSS Modules tree-shake unreferenced rules during production builds, 
 Icons are minified and cleaned via SVGO to strip redundant metadata, editor attributes, and comments before rendering into JSX.
 </details>
 
+<details>
+<summary><b>How does in-page anchor navigation scroll smoothly?</b></summary>
+Native CSS <code>scroll-behavior: smooth</code> is utilized with an automated check ensuring compliance with user reduced-motion flags.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
