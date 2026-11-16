@@ -1328,6 +1328,11 @@ All static responses serve the <code>X-Content-Type-Options: nosniff</code> head
 The portfolio sets <code>Referrer-Policy: strict-origin-when-cross-origin</code> to prevent privacy leakage of full paths across non-HTTPS connections.
 </details>
 
+<details>
+<summary><b>How are unused browser APIs restricted via Permissions-Policy?</b></summary>
+Unneeded device sensors like camera, microphone, and geolocation are explicitly disabled using the <code>Permissions-Policy</code> header.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
