@@ -1313,6 +1313,11 @@ Yes! Run <code>ANALYZE_BUNDLE=true yarn build</code> to generate an interactive 
 Security headers configured in <code>netlify.toml</code> restrict scripts, styles, and iframe origins to thwart XSS and injection attacks.
 </details>
 
+<details>
+<summary><b>How does the site prevent clickjacking?</b></summary>
+The <code>X-Frame-Options: DENY</code> HTTP response header ensures the portfolio cannot be embedded in malicious iframes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
