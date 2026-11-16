@@ -1393,6 +1393,11 @@ A passive scroll event listener monitors window scroll position, fading in the b
 Yes! Prism diff language support highlights inserted lines in green and deleted lines in red when using the <code>```diff</code> code fence.
 </details>
 
+<details>
+<summary><b>Are images decoded asynchronously to reduce main thread blocking?</b></summary>
+All image tags specify <code>decoding="async"</code> and native <code>loading="lazy"</code> for below-the-fold content to avoid blocking the main UI thread.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
