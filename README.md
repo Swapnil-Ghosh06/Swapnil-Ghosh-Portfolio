@@ -1303,6 +1303,11 @@ Yes! Key origins such as analytics endpoints and CDN domains are configured with
 Early handshakes via <code>rel="preconnect"</code> are initiated for critical CDN and font assets during initial HTML parsing.
 </details>
 
+<details>
+<summary><b>Can I visually inspect JavaScript bundle composition?</b></summary>
+Yes! Run <code>ANALYZE_BUNDLE=true yarn build</code> to generate an interactive webpack bundle treemap report in <code>public/report.html</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
