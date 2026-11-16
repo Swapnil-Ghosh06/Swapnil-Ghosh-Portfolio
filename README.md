@@ -1423,6 +1423,11 @@ GitHub Actions caches <code>.cache/</code> and <code>public/</code> across build
 Yes! Specific CSS media queries for <code>forced-colors: active</code> guarantee clear borders and visible button boundaries in Windows High Contrast mode.
 </details>
 
+<details>
+<summary><b>Is production HTML minified automatically?</b></summary>
+Yes! Gatsby's HTML rendering pipeline compresses HTML files by stripping redundant whitespace and comments during the production build step.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
