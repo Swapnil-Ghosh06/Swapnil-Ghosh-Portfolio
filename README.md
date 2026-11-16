@@ -1403,6 +1403,11 @@ All image tags specify <code>decoding="async"</code> and native <code>loading="l
 Husky triggers pre-commit hooks that run lint-staged, verifying code formatting, ESLint rules, and type checks before any commit is finalized.
 </details>
 
+<details>
+<summary><b>Does lint-staged run on the whole repository or only changed files?</b></summary>
+Only staged git files are processed by <code>lint-staged</code>, ensuring blazing fast commit verification without scanning unchanged modules.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
