@@ -1323,6 +1323,11 @@ The <code>X-Frame-Options: DENY</code> HTTP response header ensures the portfoli
 All static responses serve the <code>X-Content-Type-Options: nosniff</code> header to protect visitors from drive-by script execution.
 </details>
 
+<details>
+<summary><b>What Referrer-Policy is used for external outbound links?</b></summary>
+The portfolio sets <code>Referrer-Policy: strict-origin-when-cross-origin</code> to prevent privacy leakage of full paths across non-HTTPS connections.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
