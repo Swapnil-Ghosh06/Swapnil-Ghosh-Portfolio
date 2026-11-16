@@ -1408,6 +1408,11 @@ Husky triggers pre-commit hooks that run lint-staged, verifying code formatting,
 Only staged git files are processed by <code>lint-staged</code>, ensuring blazing fast commit verification without scanning unchanged modules.
 </details>
 
+<details>
+<summary><b>How often does Dependabot check for dependency vulnerabilities?</b></summary>
+Dependabot scans npm packages weekly and submits automated pull requests for critical and high severity CVE patches.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
