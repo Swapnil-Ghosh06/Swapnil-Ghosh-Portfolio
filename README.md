@@ -1308,6 +1308,11 @@ Early handshakes via <code>rel="preconnect"</code> are initiated for critical CD
 Yes! Run <code>ANALYZE_BUNDLE=true yarn build</code> to generate an interactive webpack bundle treemap report in <code>public/report.html</code>.
 </details>
 
+<details>
+<summary><b>How is Content Security Policy (CSP) enforced?</b></summary>
+Security headers configured in <code>netlify.toml</code> restrict scripts, styles, and iframe origins to thwart XSS and injection attacks.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
