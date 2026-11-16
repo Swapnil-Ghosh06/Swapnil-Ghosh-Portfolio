@@ -1363,6 +1363,11 @@ Icons are minified and cleaned via SVGO to strip redundant metadata, editor attr
 Native CSS <code>scroll-behavior: smooth</code> is utilized with an automated check ensuring compliance with user reduced-motion flags.
 </details>
 
+<details>
+<summary><b>How are focus indicators designed for keyboard users?</b></summary>
+High-contrast <code>:focus-visible</code> outline styling ensures clear indicator rings for keyboard navigators while keeping mouse clicks clean.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
