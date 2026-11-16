@@ -1318,6 +1318,11 @@ Security headers configured in <code>netlify.toml</code> restrict scripts, style
 The <code>X-Frame-Options: DENY</code> HTTP response header ensures the portfolio cannot be embedded in malicious iframes.
 </details>
 
+<details>
+<summary><b>How is MIME-type sniffing blocked?</b></summary>
+All static responses serve the <code>X-Content-Type-Options: nosniff</code> header to protect visitors from drive-by script execution.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
