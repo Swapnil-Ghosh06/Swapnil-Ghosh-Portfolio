@@ -1378,6 +1378,11 @@ Yes! A hidden skip link at the top of the DOM becomes visible on first tab focus
 Header, main, nav, section, and footer elements use semantic HTML5 elements alongside ARIA attributes for seamless assistive technology navigation.
 </details>
 
+<details>
+<summary><b>Does the copyright year in the footer update automatically?</b></summary>
+Yes! The footer template computes the current year dynamically, preventing outdated copyright notices.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
