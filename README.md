@@ -1368,6 +1368,11 @@ Native CSS <code>scroll-behavior: smooth</code> is utilized with an automated ch
 High-contrast <code>:focus-visible</code> outline styling ensures clear indicator rings for keyboard navigators while keeping mouse clicks clean.
 </details>
 
+<details>
+<summary><b>Is there a skip-to-content link for accessibility?</b></summary>
+Yes! A hidden skip link at the top of the DOM becomes visible on first tab focus, allowing screen reader and keyboard users to bypass navigation.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
