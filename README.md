@@ -1438,6 +1438,11 @@ Netlify automatically serves static assets with Brotli compression when supporte
 Yes! Each post renders a <code>BreadcrumbList</code> JSON-LD snippet, allowing search engines to display rich breadcrumbs in search engine result pages.
 </details>
 
+<details>
+<summary><b>Can browsers auto-detect the portfolio search via OpenSearch?</b></summary>
+The head embeds an <code>opensearch.xml</code> link, letting browsers offer direct keyword search for the portfolio from their URL address bar.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
