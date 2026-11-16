@@ -1338,6 +1338,11 @@ Unneeded device sensors like camera, microphone, and geolocation are explicitly 
 A modern vector <code>favicon.svg</code> is served alongside raster 32x32, 192x192, and apple-touch-icon fallbacks for full device compatibility.
 </details>
 
+<details>
+<summary><b>How does theme-color adapt for mobile status bars?</b></summary>
+The <code>meta[name="theme-color"]</code> tag updates dynamically with the active theme state, matching the browser chrome to the page palette.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
