@@ -1463,6 +1463,11 @@ The web app manifest configures <code>display: standalone</code>, allowing the p
 All images define explicit <code>aspect-ratio</code> CSS and dimension attributes, reserving exact layout space before byte downloads begin.
 </details>
 
+<details>
+<summary><b>How does the app handle unexpected client runtime errors?</b></summary>
+A React Error Boundary catches unhandled exceptions in UI subtrees, rendering a graceful recovery card without crashing the entire page.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
