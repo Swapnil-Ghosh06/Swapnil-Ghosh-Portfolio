@@ -1468,6 +1468,11 @@ All images define explicit <code>aspect-ratio</code> CSS and dimension attribute
 A React Error Boundary catches unhandled exceptions in UI subtrees, rendering a graceful recovery card without crashing the entire page.
 </details>
 
+<details>
+<summary><b>How are search engine crawlers notified after deployment?</b></summary>
+A post-build deploy webhook pings Google and Bing sitemap endpoints to trigger rapid indexing of updated technical articles.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
