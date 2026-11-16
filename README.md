@@ -1298,6 +1298,11 @@ The SEO component injects <code>summary_large_image</code> cards with the post t
 Yes! Key origins such as analytics endpoints and CDN domains are configured with <code>&lt;link rel="dns-prefetch"&gt;</code> in <code>gatsby-ssr.js</code>.
 </details>
 
+<details>
+<summary><b>How does resource preconnecting improve loading speeds?</b></summary>
+Early handshakes via <code>rel="preconnect"</code> are initiated for critical CDN and font assets during initial HTML parsing.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
