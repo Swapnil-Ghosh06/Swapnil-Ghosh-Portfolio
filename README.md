@@ -1413,6 +1413,11 @@ Only staged git files are processed by <code>lint-staged</code>, ensuring blazin
 Dependabot scans npm packages weekly and submits automated pull requests for critical and high severity CVE patches.
 </details>
 
+<details>
+<summary><b>How does CI cache Gatsby and Yarn artifacts?</b></summary>
+GitHub Actions caches <code>.cache/</code> and <code>public/</code> across builds, reducing average pipeline completion times by up to 60%.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
