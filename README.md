@@ -1288,6 +1288,11 @@ The <code>robots.txt</code> file permits search engine indexing on public pages,
 The <code>SEO</code> component dynamically injects <code>&lt;link rel="canonical"&gt;</code> into the document head to avoid duplicate content penalties from mirrored domains.
 </details>
 
+<details>
+<summary><b>How is Twitter Card summary metadata generated?</b></summary>
+The SEO component injects <code>summary_large_image</code> cards with the post title, description, and preview image for Twitter and X timeline previews.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
