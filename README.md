@@ -1453,6 +1453,11 @@ Dedicated <code>@media print</code> rules hide navigation bars, dark backgrounds
 Yes! A compliant security file is served at <code>/.well-known/security.txt</code> listing security contact methods and encryption keys for disclosure.
 </details>
 
+<details>
+<summary><b>Can the site be installed on Android and iOS homescreens?</b></summary>
+The web app manifest configures <code>display: standalone</code>, allowing the portfolio to launch in full-screen mode like a native app.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
