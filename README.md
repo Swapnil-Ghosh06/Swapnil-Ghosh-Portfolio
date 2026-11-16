@@ -1433,6 +1433,11 @@ Yes! Gatsby's HTML rendering pipeline compresses HTML files by stripping redunda
 Netlify automatically serves static assets with Brotli compression when supported, falling back gracefully to Gzip for older clients.
 </details>
 
+<details>
+<summary><b>Does the blog emit Schema.org BreadcrumbList structured data?</b></summary>
+Yes! Each post renders a <code>BreadcrumbList</code> JSON-LD snippet, allowing search engines to display rich breadcrumbs in search engine result pages.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
