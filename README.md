@@ -1448,6 +1448,11 @@ The head embeds an <code>opensearch.xml</code> link, letting browsers offer dire
 Dedicated <code>@media print</code> rules hide navigation bars, dark backgrounds, and interactive widgets to produce clean, ink-friendly resume sheets.
 </details>
 
+<details>
+<summary><b>Does the site publish a RFC 9116 security.txt contact file?</b></summary>
+Yes! A compliant security file is served at <code>/.well-known/security.txt</code> listing security contact methods and encryption keys for disclosure.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
