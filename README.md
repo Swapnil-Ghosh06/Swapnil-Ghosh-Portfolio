@@ -1388,6 +1388,11 @@ Yes! The footer template computes the current year dynamically, preventing outda
 A passive scroll event listener monitors window scroll position, fading in the button when the page has scrolled past 400 pixels.
 </details>
 
+<details>
+<summary><b>Can code blocks highlight diff additions and deletions?</b></summary>
+Yes! Prism diff language support highlights inserted lines in green and deleted lines in red when using the <code>```diff</code> code fence.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
