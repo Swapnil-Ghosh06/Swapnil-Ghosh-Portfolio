@@ -1293,6 +1293,11 @@ The <code>SEO</code> component dynamically injects <code>&lt;link rel="canonical
 The SEO component injects <code>summary_large_image</code> cards with the post title, description, and preview image for Twitter and X timeline previews.
 </details>
 
+<details>
+<summary><b>Does the site use DNS prefetch for external resources?</b></summary>
+Yes! Key origins such as analytics endpoints and CDN domains are configured with <code>&lt;link rel="dns-prefetch"&gt;</code> in <code>gatsby-ssr.js</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
