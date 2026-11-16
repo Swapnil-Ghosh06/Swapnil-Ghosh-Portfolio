@@ -1383,6 +1383,11 @@ Header, main, nav, section, and footer elements use semantic HTML5 elements alon
 Yes! The footer template computes the current year dynamically, preventing outdated copyright notices.
 </details>
 
+<details>
+<summary><b>How does the floating back-to-top button trigger?</b></summary>
+A passive scroll event listener monitors window scroll position, fading in the button when the page has scrolled past 400 pixels.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
