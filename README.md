@@ -1353,6 +1353,11 @@ The service worker routes uncached requests to a custom offline fallback page ex
 PostCSS and CSS Modules tree-shake unreferenced rules during production builds, keeping stylesheet payloads under 15 kB.
 </details>
 
+<details>
+<summary><b>How are inline SVG icons optimized for performance?</b></summary>
+Icons are minified and cleaned via SVGO to strip redundant metadata, editor attributes, and comments before rendering into JSX.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
