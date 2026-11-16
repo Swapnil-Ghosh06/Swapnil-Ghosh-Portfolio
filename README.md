@@ -1283,6 +1283,11 @@ CSS animations and smooth scrolling respect <code>@media (prefers-reduced-motion
 The <code>robots.txt</code> file permits search engine indexing on public pages, references <code>/sitemap.xml</code>, and excludes build cache and preview artifacts.
 </details>
 
+<details>
+<summary><b>How are canonical URL tags configured across pages?</b></summary>
+The <code>SEO</code> component dynamically injects <code>&lt;link rel="canonical"&gt;</code> into the document head to avoid duplicate content penalties from mirrored domains.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
