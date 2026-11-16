@@ -1428,6 +1428,11 @@ Yes! Specific CSS media queries for <code>forced-colors: active</code> guarantee
 Yes! Gatsby's HTML rendering pipeline compresses HTML files by stripping redundant whitespace and comments during the production build step.
 </details>
 
+<details>
+<summary><b>Are static production assets compressed with Brotli?</b></summary>
+Netlify automatically serves static assets with Brotli compression when supported, falling back gracefully to Gzip for older clients.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
