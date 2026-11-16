@@ -1398,6 +1398,11 @@ Yes! Prism diff language support highlights inserted lines in green and deleted 
 All image tags specify <code>decoding="async"</code> and native <code>loading="lazy"</code> for below-the-fold content to avoid blocking the main UI thread.
 </details>
 
+<details>
+<summary><b>How does Husky enforce commit quality?</b></summary>
+Husky triggers pre-commit hooks that run lint-staged, verifying code formatting, ESLint rules, and type checks before any commit is finalized.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
