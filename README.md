@@ -1343,6 +1343,11 @@ A modern vector <code>favicon.svg</code> is served alongside raster 32x32, 192x1
 The <code>meta[name="theme-color"]</code> tag updates dynamically with the active theme state, matching the browser chrome to the page palette.
 </details>
 
+<details>
+<summary><b>What happens when an offline user visits an unvisited route?</b></summary>
+The service worker routes uncached requests to a custom offline fallback page explaining network unavailability with a retry action.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
