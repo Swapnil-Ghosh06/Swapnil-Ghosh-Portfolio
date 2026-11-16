@@ -1418,6 +1418,11 @@ Dependabot scans npm packages weekly and submits automated pull requests for cri
 GitHub Actions caches <code>.cache/</code> and <code>public/</code> across builds, reducing average pipeline completion times by up to 60%.
 </details>
 
+<details>
+<summary><b>Does the color theme support forced high-contrast mode?</b></summary>
+Yes! Specific CSS media queries for <code>forced-colors: active</code> guarantee clear borders and visible button boundaries in Windows High Contrast mode.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
