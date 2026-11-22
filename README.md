@@ -1603,6 +1603,11 @@ Every input utilizes explicit <code>&lt;label for="..."&gt;</code> associations 
 Head metadata generates ISO-8601 formatted <code>article:published_time</code> and <code>article:modified_time</code> tags for rich social feeds.
 </details>
 
+<details>
+<summary><b>Does the homepage include Schema.org Person metadata?</b></summary>
+The home page renders a detailed <code>Person</code> JSON-LD schema with name, jobTitle, sameAs links, and avatar image for Google Knowledge Graph.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
