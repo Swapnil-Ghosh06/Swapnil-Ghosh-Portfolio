@@ -1618,6 +1618,11 @@ The <code>WebSite</code> schema specifies a <code>potentialAction</code> with a 
 Paginated archive pages include <code>rel="prev"</code> and <code>rel="next"</code> link headers, helping web crawlers understand page series continuity.
 </details>
 
+<details>
+<summary><b>Can specific draft previews disable search engine caching?</b></summary>
+Preview builds conditionally inject <code>&lt;meta name="robots" content="noindex, nofollow, noarchive"&gt;</code> to prevent indexation.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
