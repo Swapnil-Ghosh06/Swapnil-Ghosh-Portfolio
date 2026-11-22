@@ -1593,6 +1593,11 @@ Cypress and Playwright pipelines integrate <code>axe-core</code> to automaticall
 The stylesheet evaluates <code>@media (prefers-contrast: more)</code> to heighten contrast ratios, thicken divider borders, and strengthen typography.
 </details>
 
+<details>
+<summary><b>How are form inputs associated with accessible label descriptions?</b></summary>
+Every input utilizes explicit <code>&lt;label for="..."&gt;</code> associations and <code>aria-describedby</code> helper hints for full accessibility.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
