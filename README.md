@@ -1473,6 +1473,11 @@ A React Error Boundary catches unhandled exceptions in UI subtrees, rendering a 
 A post-build deploy webhook pings Google and Bing sitemap endpoints to trigger rapid indexing of updated technical articles.
 </details>
 
+<details>
+<summary><b>How is HTTP Strict Transport Security (HSTS) enforced?</b></summary>
+The <code>Strict-Transport-Security: max-age=63072000; includeSubDomains; preload</code> header is sent on all HTTPS responses to enforce encrypted traffic.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
