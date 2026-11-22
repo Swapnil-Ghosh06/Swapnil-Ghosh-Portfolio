@@ -1578,6 +1578,11 @@ Page Lifecycle listeners pause active timers and tear down observers when a tab 
 ARIA <code>aria-live="polite"</code> regions announce asynchronous events like theme toggles, search result counts, and form validation messages.
 </details>
 
+<details>
+<summary><b>How do modal overlays manage keyboard focus trapping?</b></summary>
+Accessible dialogs cycle Tab focus strictly within modal bounds while open and restore focus to the triggering element upon closing with Esc.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
