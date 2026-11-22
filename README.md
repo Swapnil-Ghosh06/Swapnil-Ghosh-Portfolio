@@ -1563,6 +1563,11 @@ Above-the-fold hero images include <code>fetchpriority="high"</code>, instructin
 Client-side full-text fuzzy search tokenization is offloaded to a Web Worker, preventing search typing lags on lower-powered devices.
 </details>
 
+<details>
+<summary><b>How are saved bookmark lists stored offline?</b></summary>
+User reading bookmarks and reading progress percentages are synchronized to local browser <code>IndexedDB</code> storage for persistent access.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
