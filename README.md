@@ -1623,6 +1623,11 @@ Paginated archive pages include <code>rel="prev"</code> and <code>rel="next"</co
 Preview builds conditionally inject <code>&lt;meta name="robots" content="noindex, nofollow, noarchive"&gt;</code> to prevent indexation.
 </details>
 
+<details>
+<summary><b>How do pull request deploy previews work?</b></summary>
+Every pull request generates an isolated Netlify Deploy Preview URL posted back to GitHub PR checks for instant visual code review.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
