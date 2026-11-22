@@ -1518,6 +1518,11 @@ CodeQL scans JavaScript and TypeScript files on every main branch commit to iden
 GitHub Secret Scanning and Git pre-commit hooks check staged files against patterns for API keys, bearer tokens, and private certificates.
 </details>
 
+<details>
+<summary><b>Are debug console logs removed in production builds?</b></summary>
+Babel plugins strip <code>console.log</code> and <code>console.debug</code> statements during production webpack bundling to keep runtime consoles pristine.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
