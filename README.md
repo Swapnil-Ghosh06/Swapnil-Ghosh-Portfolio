@@ -1548,6 +1548,11 @@ Babel differential transpilation outputs clean modern syntax for modern browsers
 Heavy operations yield to the main thread using <code>requestAnimationFrame</code> or <code>scheduler.postTask</code>, keeping input delays below 50ms.
 </details>
 
+<details>
+<summary><b>How does content-visibility improve long article render times?</b></summary>
+Below-the-fold markdown article sections utilize CSS <code>content-visibility: auto</code>, skipping off-screen layout and paint calculations.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
