@@ -1588,6 +1588,11 @@ Accessible dialogs cycle Tab focus strictly within modal bounds while open and r
 Cypress and Playwright pipelines integrate <code>axe-core</code> to automatically fail pull requests that introduce WCAG 2.1 accessibility violations.
 </details>
 
+<details>
+<summary><b>Does the portfolio adapt to user prefers-contrast settings?</b></summary>
+The stylesheet evaluates <code>@media (prefers-contrast: more)</code> to heighten contrast ratios, thicken divider borders, and strengthen typography.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
