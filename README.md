@@ -1503,6 +1503,11 @@ Critical third-party stylesheets and scripts include cryptographic <code>integri
 Automated <code>npm audit --audit-level=moderate</code> runs on every push and pull request, blocking builds containing known CVE vulnerabilities.
 </details>
 
+<details>
+<summary><b>How does Renovate manage dependency version pins?</b></summary>
+Renovate opens scoped, grouped pull requests with release notes and changelogs, maintaining exact lockfile reproducibility.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
