@@ -1538,6 +1538,11 @@ ESM-based static import analysis enables Webpack tree-shaking, dropping unused h
 Heavy interactive widgets (like syntax highlighters and charts) utilize <code>React.lazy()</code> and dynamic <code>import()</code> to load only when rendered.
 </details>
 
+<details>
+<summary><b>Does the build target modern ES2020+ JavaScript engines?</b></summary>
+Babel differential transpilation outputs clean modern syntax for modern browsers, saving bundle weight by avoiding legacy polyfill bloat.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
