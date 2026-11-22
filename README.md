@@ -1608,6 +1608,11 @@ Head metadata generates ISO-8601 formatted <code>article:published_time</code> a
 The home page renders a detailed <code>Person</code> JSON-LD schema with name, jobTitle, sameAs links, and avatar image for Google Knowledge Graph.
 </details>
 
+<details>
+<summary><b>How is Google Sitelinks Searchbox configured?</b></summary>
+The <code>WebSite</code> schema specifies a <code>potentialAction</code> with a <code>SearchAction</code> target query URL, enabling sitelinks search in Google.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
