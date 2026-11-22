@@ -1523,6 +1523,11 @@ GitHub Secret Scanning and Git pre-commit hooks check staged files against patte
 Babel plugins strip <code>console.log</code> and <code>console.debug</code> statements during production webpack bundling to keep runtime consoles pristine.
 </details>
 
+<details>
+<summary><b>Are source maps hidden from public production visitors?</b></summary>
+Webpack generates hidden source maps uploaded strictly to internal error-monitoring dashboards, preventing raw source exposure to public users.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
