@@ -1543,6 +1543,11 @@ Heavy interactive widgets (like syntax highlighters and charts) utilize <code>Re
 Babel differential transpilation outputs clean modern syntax for modern browsers, saving bundle weight by avoiding legacy polyfill bloat.
 </details>
 
+<details>
+<summary><b>How is Interaction to Next Paint (INP) optimized?</b></summary>
+Heavy operations yield to the main thread using <code>requestAnimationFrame</code> or <code>scheduler.postTask</code>, keeping input delays below 50ms.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
