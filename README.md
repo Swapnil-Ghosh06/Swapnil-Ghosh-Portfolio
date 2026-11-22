@@ -1493,6 +1493,11 @@ The hosting edge requires TLS 1.2 and modern TLS 1.3 with forward secrecy cipher
 DNSSEC cryptographic signatures protect against DNS spoofing and cache poisoning, ensuring visitors connect to genuine nameservers.
 </details>
 
+<details>
+<summary><b>How does Subresource Integrity (SRI) protect external assets?</b></summary>
+Critical third-party stylesheets and scripts include cryptographic <code>integrity</code> hashes to guarantee files have not been tampered with.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
