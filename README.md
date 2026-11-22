@@ -1553,6 +1553,11 @@ Heavy operations yield to the main thread using <code>requestAnimationFrame</cod
 Below-the-fold markdown article sections utilize CSS <code>content-visibility: auto</code>, skipping off-screen layout and paint calculations.
 </details>
 
+<details>
+<summary><b>How does fetchpriority boost Largest Contentful Paint (LCP)?</b></summary>
+Above-the-fold hero images include <code>fetchpriority="high"</code>, instructing browser networking engines to schedule image downloads immediately.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
