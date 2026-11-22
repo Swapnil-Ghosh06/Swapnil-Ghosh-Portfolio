@@ -1498,6 +1498,11 @@ DNSSEC cryptographic signatures protect against DNS spoofing and cache poisoning
 Critical third-party stylesheets and scripts include cryptographic <code>integrity</code> hashes to guarantee files have not been tampered with.
 </details>
 
+<details>
+<summary><b>Are npm dependencies scanned during GitHub Actions CI?</b></summary>
+Automated <code>npm audit --audit-level=moderate</code> runs on every push and pull request, blocking builds containing known CVE vulnerabilities.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
