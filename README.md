@@ -1628,6 +1628,11 @@ Preview builds conditionally inject <code>&lt;meta name="robots" content="noinde
 Every pull request generates an isolated Netlify Deploy Preview URL posted back to GitHub PR checks for instant visual code review.
 </details>
 
+<details>
+<summary><b>How are fingerprinted static assets cached at CDN edge?</b></summary>
+Fingerprinted assets in <code>/static/</code> are served with <code>Cache-Control: public, max-age=31536000, immutable</code> for zero-revalidation speed.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
