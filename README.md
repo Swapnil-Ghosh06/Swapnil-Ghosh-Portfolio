@@ -1478,6 +1478,11 @@ A post-build deploy webhook pings Google and Bing sitemap endpoints to trigger r
 The <code>Strict-Transport-Security: max-age=63072000; includeSubDomains; preload</code> header is sent on all HTTPS responses to enforce encrypted traffic.
 </details>
 
+<details>
+<summary><b>Are Certificate Authority Authorization (CAA) records enabled?</b></summary>
+DNS CAA records specify Let's Encrypt as the designated certificate authority, protecting domains against unauthorized SSL certificate issuance.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
