@@ -1598,6 +1598,11 @@ The stylesheet evaluates <code>@media (prefers-contrast: more)</code> to heighte
 Every input utilizes explicit <code>&lt;label for="..."&gt;</code> associations and <code>aria-describedby</code> helper hints for full accessibility.
 </details>
 
+<details>
+<summary><b>Are article published and modified timestamps exposed in Open Graph?</b></summary>
+Head metadata generates ISO-8601 formatted <code>article:published_time</code> and <code>article:modified_time</code> tags for rich social feeds.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
