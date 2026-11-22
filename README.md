@@ -1528,6 +1528,11 @@ Babel plugins strip <code>console.log</code> and <code>console.debug</code> stat
 Webpack generates hidden source maps uploaded strictly to internal error-monitoring dashboards, preventing raw source exposure to public users.
 </details>
 
+<details>
+<summary><b>How does Gatsby eliminate unreferenced module code?</b></summary>
+ESM-based static import analysis enables Webpack tree-shaking, dropping unused helper functions and utility libraries from client bundles.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
