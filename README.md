@@ -1583,6 +1583,11 @@ ARIA <code>aria-live="polite"</code> regions announce asynchronous events like t
 Accessible dialogs cycle Tab focus strictly within modal bounds while open and restore focus to the triggering element upon closing with Esc.
 </details>
 
+<details>
+<summary><b>How does axe-core audit accessibility during end-to-end tests?</b></summary>
+Cypress and Playwright pipelines integrate <code>axe-core</code> to automatically fail pull requests that introduce WCAG 2.1 accessibility violations.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
