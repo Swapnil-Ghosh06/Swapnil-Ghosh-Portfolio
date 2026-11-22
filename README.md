@@ -1508,6 +1508,11 @@ Automated <code>npm audit --audit-level=moderate</code> runs on every push and p
 Renovate opens scoped, grouped pull requests with release notes and changelogs, maintaining exact lockfile reproducibility.
 </details>
 
+<details>
+<summary><b>How does CodeQL analyze codebase security?</b></summary>
+CodeQL scans JavaScript and TypeScript files on every main branch commit to identify cross-site scripting (XSS) and injection vectors.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
