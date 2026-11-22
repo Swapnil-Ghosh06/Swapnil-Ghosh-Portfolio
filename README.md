@@ -1513,6 +1513,11 @@ Renovate opens scoped, grouped pull requests with release notes and changelogs, 
 CodeQL scans JavaScript and TypeScript files on every main branch commit to identify cross-site scripting (XSS) and injection vectors.
 </details>
 
+<details>
+<summary><b>How does the repository prevent accidental credential leaks?</b></summary>
+GitHub Secret Scanning and Git pre-commit hooks check staged files against patterns for API keys, bearer tokens, and private certificates.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
