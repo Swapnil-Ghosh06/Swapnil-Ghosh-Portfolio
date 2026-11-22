@@ -1533,6 +1533,11 @@ Webpack generates hidden source maps uploaded strictly to internal error-monitor
 ESM-based static import analysis enables Webpack tree-shaking, dropping unused helper functions and utility libraries from client bundles.
 </details>
 
+<details>
+<summary><b>How are heavy interactive components split and loaded on demand?</b></summary>
+Heavy interactive widgets (like syntax highlighters and charts) utilize <code>React.lazy()</code> and dynamic <code>import()</code> to load only when rendered.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
