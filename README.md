@@ -1488,6 +1488,11 @@ DNS CAA records specify Let's Encrypt as the designated certificate authority, p
 The hosting edge requires TLS 1.2 and modern TLS 1.3 with forward secrecy ciphers, dropping obsolete SSLv3 and TLS 1.0/1.1 handshakes.
 </details>
 
+<details>
+<summary><b>Does the domain enforce DNSSEC validation?</b></summary>
+DNSSEC cryptographic signatures protect against DNS spoofing and cache poisoning, ensuring visitors connect to genuine nameservers.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
