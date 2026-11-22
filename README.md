@@ -1573,6 +1573,11 @@ User reading bookmarks and reading progress percentages are synchronized to loca
 Page Lifecycle listeners pause active timers and tear down observers when a tab enters frozen/hidden state, saving device battery.
 </details>
 
+<details>
+<summary><b>How are dynamic UI updates announced to screen readers?</b></summary>
+ARIA <code>aria-live="polite"</code> regions announce asynchronous events like theme toggles, search result counts, and form validation messages.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
