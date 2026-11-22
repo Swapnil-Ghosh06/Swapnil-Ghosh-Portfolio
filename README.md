@@ -1568,6 +1568,11 @@ Client-side full-text fuzzy search tokenization is offloaded to a Web Worker, pr
 User reading bookmarks and reading progress percentages are synchronized to local browser <code>IndexedDB</code> storage for persistent access.
 </details>
 
+<details>
+<summary><b>How does the app respond to Page Lifecycle tab discard events?</b></summary>
+Page Lifecycle listeners pause active timers and tear down observers when a tab enters frozen/hidden state, saving device battery.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
