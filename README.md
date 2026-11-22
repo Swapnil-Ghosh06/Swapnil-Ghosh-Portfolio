@@ -1483,6 +1483,11 @@ The <code>Strict-Transport-Security: max-age=63072000; includeSubDomains; preloa
 DNS CAA records specify Let's Encrypt as the designated certificate authority, protecting domains against unauthorized SSL certificate issuance.
 </details>
 
+<details>
+<summary><b>Which TLS protocols are accepted by the hosting CDN?</b></summary>
+The hosting edge requires TLS 1.2 and modern TLS 1.3 with forward secrecy ciphers, dropping obsolete SSLv3 and TLS 1.0/1.1 handshakes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
