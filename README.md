@@ -1633,6 +1633,11 @@ Every pull request generates an isolated Netlify Deploy Preview URL posted back 
 Fingerprinted assets in <code>/static/</code> are served with <code>Cache-Control: public, max-age=31536000, immutable</code> for zero-revalidation speed.
 </details>
 
+<details>
+<summary><b>How does the CDN ensure HTML pages reflect instant updates?</b></summary>
+HTML files are served with <code>Cache-Control: public, max-age=0, must-revalidate</code>, ensuring visitors always see the freshest deployment.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
