@@ -1558,6 +1558,11 @@ Below-the-fold markdown article sections utilize CSS <code>content-visibility: a
 Above-the-fold hero images include <code>fetchpriority="high"</code>, instructing browser networking engines to schedule image downloads immediately.
 </details>
 
+<details>
+<summary><b>Can intensive search indexing run in a background Web Worker?</b></summary>
+Client-side full-text fuzzy search tokenization is offloaded to a Web Worker, preventing search typing lags on lower-powered devices.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
