@@ -1613,6 +1613,11 @@ The home page renders a detailed <code>Person</code> JSON-LD schema with name, j
 The <code>WebSite</code> schema specifies a <code>potentialAction</code> with a <code>SearchAction</code> target query URL, enabling sitelinks search in Google.
 </details>
 
+<details>
+<summary><b>How are multi-page blog archives linked for search crawlers?</b></summary>
+Paginated archive pages include <code>rel="prev"</code> and <code>rel="next"</code> link headers, helping web crawlers understand page series continuity.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
