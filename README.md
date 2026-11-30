@@ -1728,6 +1728,11 @@ PostCSS runs Autoprefixer against the project <code>browserslist</code> config, 
 Styles use <code>margin-inline</code>, <code>padding-block</code>, and logical positioning properties to support seamless adaptation to right-to-left (RTL) reading modes.
 </details>
 
+<details>
+<summary><b>How is WCAG 2.1 AA/AAA color contrast verified?</b></summary>
+Theme tokens are calibrated with automated contrast ratio calculators, guaranteeing a minimum of 4.5:1 for body copy and 3:1 for large display headings.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
