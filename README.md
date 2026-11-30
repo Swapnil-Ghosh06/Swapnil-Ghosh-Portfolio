@@ -1733,6 +1733,11 @@ Styles use <code>margin-inline</code>, <code>padding-block</code>, and logical p
 Theme tokens are calibrated with automated contrast ratio calculators, guaranteeing a minimum of 4.5:1 for body copy and 3:1 for large display headings.
 </details>
 
+<details>
+<summary><b>How do screen readers jump between sections?</b></summary>
+Pages structure content using standard HTML5 landmarks (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) with descriptive labels.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
