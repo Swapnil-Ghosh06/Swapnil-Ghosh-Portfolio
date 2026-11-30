@@ -1748,6 +1748,11 @@ The skip link is placed as the very first focusable child of <code>&lt;body&gt;<
 Mobile menu disclosure triggers update <code>aria-expanded="true|false"</code> and <code>aria-controls</code> dynamically on interaction.
 </details>
 
+<details>
+<summary><b>How are non-production staging environments shielded from crawlers?</b></summary>
+Staging and deploy preview builds automatically emit <code>&lt;meta name="robots" content="noindex, nofollow"&gt;</code> to block staging crawl leakage.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
