@@ -1723,6 +1723,11 @@ Class names compile to deterministic BEM-style hashed identifiers, preventing ac
 PostCSS runs Autoprefixer against the project <code>browserslist</code> config, automatically inserting vendor prefixes for target web browsers.
 </details>
 
+<details>
+<summary><b>Does the styling use CSS logical properties?</b></summary>
+Styles use <code>margin-inline</code>, <code>padding-block</code>, and logical positioning properties to support seamless adaptation to right-to-left (RTL) reading modes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
