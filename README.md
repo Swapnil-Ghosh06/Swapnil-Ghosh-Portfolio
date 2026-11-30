@@ -1713,6 +1713,11 @@ Native <code>IntersectionObserver</code> triggers scroll animations and lazy emb
 Webpack magic comments like <code>/* webpackChunkName: "widget" */</code> organize lazy bundles into human-readable filenames for straightforward bundle tracking.
 </details>
 
+<details>
+<summary><b>How do CSS Modules eliminate global namespace collisions?</b></summary>
+Class names compile to deterministic BEM-style hashed identifiers, preventing accidental style bleeding across distinct components.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
