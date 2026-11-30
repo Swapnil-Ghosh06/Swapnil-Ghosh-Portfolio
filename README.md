@@ -1673,6 +1673,11 @@ During static HTML generation, Gatsby extracts and inlines above-the-fold styles
 Gatsby uses IntersectionObserver to detect navigation links entering the viewport, automatically prefetching component code and data in idle time.
 </details>
 
+<details>
+<summary><b>How is font-display swap configured to prevent invisible text?</b></summary>
+All @font-face rules define <code>font-display: swap</code>, allowing fallback system fonts to render immediately while web fonts download.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
