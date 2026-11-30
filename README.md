@@ -1648,6 +1648,11 @@ Yes! The edge CDN sends 103 Early Hints with <code>Link: rel=preload</code> head
 Edge caching rules utilize <code>stale-while-revalidate=86400</code>, instantly serving cached responses to users while revalidating asynchronously in the background.
 </details>
 
+<details>
+<summary><b>How does the CDN negotiate optimal image formats?</b></summary>
+The edge inspects client <code>Accept</code> headers, transparently serving modern AVIF or WebP variants with zero runtime layout changes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
