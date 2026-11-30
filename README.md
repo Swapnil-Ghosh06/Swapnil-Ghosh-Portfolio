@@ -1643,6 +1643,11 @@ HTML files are served with <code>Cache-Control: public, max-age=0, must-revalida
 Yes! The edge CDN sends 103 Early Hints with <code>Link: rel=preload</code> headers to begin downloading critical CSS and fonts before the full HTML response completes.
 </details>
 
+<details>
+<summary><b>How does stale-while-revalidate work at the CDN layer?</b></summary>
+Edge caching rules utilize <code>stale-while-revalidate=86400</code>, instantly serving cached responses to users while revalidating asynchronously in the background.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
