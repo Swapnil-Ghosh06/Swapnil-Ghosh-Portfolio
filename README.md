@@ -1753,6 +1753,11 @@ Mobile menu disclosure triggers update <code>aria-expanded="true|false"</code> a
 Staging and deploy preview builds automatically emit <code>&lt;meta name="robots" content="noindex, nofollow"&gt;</code> to block staging crawl leakage.
 </details>
 
+<details>
+<summary><b>Are explicit image dimensions declared in Open Graph tags?</b></summary>
+Head metadata specifies <code>og:image:width="1200"</code> and <code>og:image:height="630"</code> so social media platforms render previews immediately on first share.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
