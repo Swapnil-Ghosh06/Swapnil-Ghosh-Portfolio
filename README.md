@@ -1763,6 +1763,11 @@ Head metadata specifies <code>og:image:width="1200"</code> and <code>og:image:he
 Yes! The FAQ questions render valid <code>FAQPage</code> structured data, allowing Google to display rich expandable accordion snippets directly in search results.
 </details>
 
+<details>
+<summary><b>Is the RSS feed compliant with Atom link self standards?</b></summary>
+The generated <code>rss.xml</code> feed includes a valid <code>&lt;atom:link href="..." rel="self" type="application/rss+xml" /&gt;</code> declaration.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
