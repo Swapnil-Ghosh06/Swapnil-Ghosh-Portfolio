@@ -1743,6 +1743,11 @@ Pages structure content using standard HTML5 landmarks (<code>&lt;header&gt;</co
 The skip link is placed as the very first focusable child of <code>&lt;body&gt;</code>, jumping focus directly to the <code>#main-content</code> anchor.
 </details>
 
+<details>
+<summary><b>How do mobile menus convey expanded state to screen readers?</b></summary>
+Mobile menu disclosure triggers update <code>aria-expanded="true|false"</code> and <code>aria-controls</code> dynamically on interaction.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
