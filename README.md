@@ -1653,6 +1653,11 @@ Edge caching rules utilize <code>stale-while-revalidate=86400</code>, instantly 
 The edge inspects client <code>Accept</code> headers, transparently serving modern AVIF or WebP variants with zero runtime layout changes.
 </details>
 
+<details>
+<summary><b>What compression level is used for pre-built static text assets?</b></summary>
+Production JavaScript, CSS, and HTML files are pre-compressed using Brotli level 11, delivering maximum compression ratios for fast delivery.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
