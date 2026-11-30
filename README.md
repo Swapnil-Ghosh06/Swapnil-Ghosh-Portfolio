@@ -1718,6 +1718,11 @@ Webpack magic comments like <code>/* webpackChunkName: "widget" */</code> organi
 Class names compile to deterministic BEM-style hashed identifiers, preventing accidental style bleeding across distinct components.
 </details>
 
+<details>
+<summary><b>How does Autoprefixer ensure cross-browser CSS support?</b></summary>
+PostCSS runs Autoprefixer against the project <code>browserslist</code> config, automatically inserting vendor prefixes for target web browsers.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
