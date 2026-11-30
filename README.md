@@ -1703,6 +1703,11 @@ Scroll and touch event listeners pass <code>{ passive: true }</code>, ensuring b
 Resize handlers use animation-frame throttling or debouncing to prevent excessive layout recalculations during active viewport changes.
 </details>
 
+<details>
+<summary><b>How does IntersectionObserver power performant element reveal animations?</b></summary>
+Native <code>IntersectionObserver</code> triggers scroll animations and lazy embeds only as elements approach the viewport, keeping idle CPU usage at zero.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
