@@ -1738,6 +1738,11 @@ Theme tokens are calibrated with automated contrast ratio calculators, guarantee
 Pages structure content using standard HTML5 landmarks (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) with descriptive labels.
 </details>
 
+<details>
+<summary><b>Where is the accessible skip link positioned?</b></summary>
+The skip link is placed as the very first focusable child of <code>&lt;body&gt;</code>, jumping focus directly to the <code>#main-content</code> anchor.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
