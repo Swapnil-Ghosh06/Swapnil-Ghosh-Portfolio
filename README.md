@@ -1708,6 +1708,11 @@ Resize handlers use animation-frame throttling or debouncing to prevent excessiv
 Native <code>IntersectionObserver</code> triggers scroll animations and lazy embeds only as elements approach the viewport, keeping idle CPU usage at zero.
 </details>
 
+<details>
+<summary><b>How are dynamic import webpack chunks named for debugging?</b></summary>
+Webpack magic comments like <code>/* webpackChunkName: "widget" */</code> organize lazy bundles into human-readable filenames for straightforward bundle tracking.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
