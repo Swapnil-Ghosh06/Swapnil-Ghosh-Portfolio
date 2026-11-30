@@ -1758,6 +1758,11 @@ Staging and deploy preview builds automatically emit <code>&lt;meta name="robots
 Head metadata specifies <code>og:image:width="1200"</code> and <code>og:image:height="630"</code> so social media platforms render previews immediately on first share.
 </details>
 
+<details>
+<summary><b>Does the documentation output FAQPage JSON-LD schema?</b></summary>
+Yes! The FAQ questions render valid <code>FAQPage</code> structured data, allowing Google to display rich expandable accordion snippets directly in search results.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
