@@ -1688,6 +1688,11 @@ Variable font files bundle multiple weights and slants into a single highly-opti
 Gatsby image components output responsive <code>srcset</code> arrays with calibrated <code>sizes</code> queries, preventing oversized downloads on mobile displays.
 </details>
 
+<details>
+<summary><b>What image loading placeholder strategy is used?</b></summary>
+Images employ lightweight inline SVG trace or micro-base64 blurred placeholders, maintaining visual continuity and eliminating layout jump.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
