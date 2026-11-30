@@ -1668,6 +1668,11 @@ Webpack computes 20-character cryptographic content hashes appended to bundle fi
 During static HTML generation, Gatsby extracts and inlines above-the-fold styles directly into <code>&lt;style&gt;</code> blocks, preventing render-blocking CSS delays.
 </details>
 
+<details>
+<summary><b>How does Gatsby prefetch linked pages ahead of navigation?</b></summary>
+Gatsby uses IntersectionObserver to detect navigation links entering the viewport, automatically prefetching component code and data in idle time.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
