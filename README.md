@@ -1658,6 +1658,11 @@ The edge inspects client <code>Accept</code> headers, transparently serving mode
 Production JavaScript, CSS, and HTML files are pre-compressed using Brotli level 11, delivering maximum compression ratios for fast delivery.
 </details>
 
+<details>
+<summary><b>How do content hashes guarantee cache invalidation?</b></summary>
+Webpack computes 20-character cryptographic content hashes appended to bundle filenames, guaranteeing that modified code is immediately recognized.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
