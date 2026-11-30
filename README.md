@@ -1683,6 +1683,11 @@ All @font-face rules define <code>font-display: swap</code>, allowing fallback s
 Variable font files bundle multiple weights and slants into a single highly-optimized WOFF2 binary, replacing multiple individual font requests.
 </details>
 
+<details>
+<summary><b>How do srcset and sizes ensure accurate image resolutions?</b></summary>
+Gatsby image components output responsive <code>srcset</code> arrays with calibrated <code>sizes</code> queries, preventing oversized downloads on mobile displays.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
