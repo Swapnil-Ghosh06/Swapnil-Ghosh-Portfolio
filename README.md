@@ -1638,6 +1638,11 @@ Fingerprinted assets in <code>/static/</code> are served with <code>Cache-Contro
 HTML files are served with <code>Cache-Control: public, max-age=0, must-revalidate</code>, ensuring visitors always see the freshest deployment.
 </details>
 
+<details>
+<summary><b>Does the CDN support HTTP 103 Early Hints?</b></summary>
+Yes! The edge CDN sends 103 Early Hints with <code>Link: rel=preload</code> headers to begin downloading critical CSS and fonts before the full HTML response completes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
