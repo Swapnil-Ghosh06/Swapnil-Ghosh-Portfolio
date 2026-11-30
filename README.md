@@ -1678,6 +1678,11 @@ Gatsby uses IntersectionObserver to detect navigation links entering the viewpor
 All @font-face rules define <code>font-display: swap</code>, allowing fallback system fonts to render immediately while web fonts download.
 </details>
 
+<details>
+<summary><b>Are variable fonts used to minimize network requests?</b></summary>
+Variable font files bundle multiple weights and slants into a single highly-optimized WOFF2 binary, replacing multiple individual font requests.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
