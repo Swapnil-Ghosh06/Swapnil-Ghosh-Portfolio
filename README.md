@@ -1698,6 +1698,11 @@ Images employ lightweight inline SVG trace or micro-base64 blurred placeholders,
 Scroll and touch event listeners pass <code>{ passive: true }</code>, ensuring browser compositor threads can scroll smoothly without waiting on JavaScript execution.
 </details>
 
+<details>
+<summary><b>How are window resize events throttled?</b></summary>
+Resize handlers use animation-frame throttling or debouncing to prevent excessive layout recalculations during active viewport changes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
