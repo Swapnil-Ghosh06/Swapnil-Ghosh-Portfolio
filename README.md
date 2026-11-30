@@ -1693,6 +1693,11 @@ Gatsby image components output responsive <code>srcset</code> arrays with calibr
 Images employ lightweight inline SVG trace or micro-base64 blurred placeholders, maintaining visual continuity and eliminating layout jump.
 </details>
 
+<details>
+<summary><b>How do passive event listeners prevent scroll stutter?</b></summary>
+Scroll and touch event listeners pass <code>{ passive: true }</code>, ensuring browser compositor threads can scroll smoothly without waiting on JavaScript execution.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
