@@ -1823,6 +1823,11 @@ A remark plugin automatically appends <code>target="_blank" rel="noopener norefe
 Yes! <code>gatsby-remark-autolink-headers</code> injects accessible anchor icons next to H2–H4 headings for easy deep-linking.
 </details>
 
+<details>
+<summary><b>How does the article Table of Contents highlight active sections?</b></summary>
+An <code>IntersectionObserver</code> tracks heading visibility as the reader scrolls, highlighting the active section in the sticky sidebar.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
