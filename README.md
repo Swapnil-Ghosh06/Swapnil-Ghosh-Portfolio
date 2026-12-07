@@ -1818,6 +1818,11 @@ Yes! Each fenced code block renders a subtle language badge (e.g., <code>TSX</co
 A remark plugin automatically appends <code>target="_blank" rel="noopener noreferrer"</code> to all outbound external links.
 </details>
 
+<details>
+<summary><b>Do article headings include clickable anchor links?</b></summary>
+Yes! <code>gatsby-remark-autolink-headers</code> injects accessible anchor icons next to H2–H4 headings for easy deep-linking.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
