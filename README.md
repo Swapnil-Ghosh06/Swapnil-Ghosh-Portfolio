@@ -1878,6 +1878,11 @@ The project grid uses <code>grid-template-columns: repeat(auto-fit, minmax(300px
 All buttons, nav links, and icon toggles enforce a minimum <code>48x48px</code> interactive hit area to meet mobile usability guidelines.
 </details>
 
+<details>
+<summary><b>How is background page scrolling prevented when a modal is open?</b></summary>
+Modals apply <code>overscroll-behavior: contain</code> and lock body scroll cleanly without causing horizontal layout shift.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
