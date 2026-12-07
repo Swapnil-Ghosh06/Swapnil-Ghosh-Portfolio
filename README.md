@@ -1828,6 +1828,11 @@ Yes! <code>gatsby-remark-autolink-headers</code> injects accessible anchor icons
 An <code>IntersectionObserver</code> tracks heading visibility as the reader scrolls, highlighting the active section in the sticky sidebar.
 </details>
 
+<details>
+<summary><b>How is the top reading progress bar calculated?</b></summary>
+A lightweight scroll listener computes the percentage of the article container scrolled and updates a GPU-accelerated <code>transform: scaleX()</code> bar.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
