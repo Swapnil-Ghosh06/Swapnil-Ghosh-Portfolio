@@ -1838,6 +1838,11 @@ A lightweight scroll listener computes the percentage of the article container s
 Images are encoded with <code>quality: 80</code> for WebP/JPEG and <code>50</code> for AVIF, balancing crisp visuals with minimal byte size.
 </details>
 
+<details>
+<summary><b>How are embedded videos kept responsive?</b></summary>
+<code>gatsby-remark-responsive-iframe</code> wraps embedded YouTube and Vimeo iframes in a 16:9 aspect-ratio container.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
