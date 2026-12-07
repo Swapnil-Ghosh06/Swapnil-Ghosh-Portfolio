@@ -1853,6 +1853,11 @@ Yes! PrismJS token colors are mapped to CSS custom properties that switch seamle
 Core layout and color variables specify sensible fallback values (e.g., <code>var(--text-primary, #1a202c)</code>) for maximum resilience.
 </details>
 
+<details>
+<summary><b>What fallback fonts are used while web fonts load?</b></summary>
+The font stack falls back to <code>-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif</code> to match native OS typography.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
