@@ -1808,6 +1808,11 @@ Yes! The custom 404 page displays links to the homepage, recent articles, and th
 Gatsby Remark extracts plain-text excerpts truncated at 160 characters unless a custom <code>description</code> is provided in frontmatter.
 </details>
 
+<details>
+<summary><b>Do code blocks display the programming language label?</b></summary>
+Yes! Each fenced code block renders a subtle language badge (e.g., <code>TSX</code>, <code>BASH</code>, <code>JSON</code>) in the top corner.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
