@@ -1868,6 +1868,11 @@ Code blocks use <code>JetBrains Mono</code> with fallbacks to <code>Fira Code</c
 Headings use CSS <code>clamp()</code> functions to scale smoothly between mobile and desktop viewports without abrupt media-query jumps.
 </details>
 
+<details>
+<summary><b>How is the project showcase grid laid out?</b></summary>
+The project grid uses <code>grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))</code> for responsive wrapping without extra breakpoints.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
