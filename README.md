@@ -1908,6 +1908,11 @@ A <code>.nvmrc</code> file at the repository root pins the target Node.js LTS ve
 <code>.editorconfig</code> enforces 2-space indentation, UTF-8 encoding, and LF line endings across all contributors' editors.
 </details>
 
+<details>
+<summary><b>Do ESLint and Prettier conflict on formatting rules?</b></summary>
+No. <code>eslint-config-prettier</code> disables any ESLint stylistic rules that overlap with Prettier formatting.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
