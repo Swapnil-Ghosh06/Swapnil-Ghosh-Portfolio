@@ -1913,6 +1913,11 @@ A <code>.nvmrc</code> file at the repository root pins the target Node.js LTS ve
 No. <code>eslint-config-prettier</code> disables any ESLint stylistic rules that overlap with Prettier formatting.
 </details>
 
+<details>
+<summary><b>How are UI components unit tested?</b></summary>
+Components are tested with Jest and React Testing Library, verifying rendered output, user interactions, and accessible roles.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
