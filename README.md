@@ -1968,6 +1968,11 @@ Yes! Vercel auto-detects Gatsby, runs <code>yarn build</code>, and serves the <c
 Set <code>pathPrefix: "/repo-name"</code> in <code>gatsby-config.js</code> and build with <code>yarn build --prefix-paths</code>.
 </details>
 
+<details>
+<summary><b>Where should a custom domain CNAME file be placed?</b></summary>
+Place your <code>CNAME</code> file inside <code>static/</code> so Gatsby copies it directly into the root of <code>public/</code> during build.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
