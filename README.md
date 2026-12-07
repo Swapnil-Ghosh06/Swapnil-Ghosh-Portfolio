@@ -1883,6 +1883,11 @@ All buttons, nav links, and icon toggles enforce a minimum <code>48x48px</code> 
 Modals apply <code>overscroll-behavior: contain</code> and lock body scroll cleanly without causing horizontal layout shift.
 </details>
 
+<details>
+<summary><b>Does the site update if the OS theme changes while open?</b></summary>
+Yes! If no manual override is saved, a <code>matchMedia</code> change listener updates the site theme in real time when the OS switches.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
