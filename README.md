@@ -1943,6 +1943,11 @@ A multi-stage build compiles the Gatsby static site in a Node stage and copies o
 Yes! The included <code>nginx.conf</code> enables gzip compression, immutable asset caching, and SPA/404 fallback routing.
 </details>
 
+<details>
+<summary><b>Is there a healthcheck endpoint for Docker deployments?</b></summary>
+Yes! Nginx serves a lightweight <code>200 OK</code> response at <code>/healthz</code> for Kubernetes and Docker Compose readiness probes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
