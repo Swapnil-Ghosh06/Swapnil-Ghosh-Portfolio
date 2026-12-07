@@ -1843,6 +1843,11 @@ Images are encoded with <code>quality: 80</code> for WebP/JPEG and <code>50</cod
 <code>gatsby-remark-responsive-iframe</code> wraps embedded YouTube and Vimeo iframes in a 16:9 aspect-ratio container.
 </details>
 
+<details>
+<summary><b>Do code blocks adapt to light and dark themes?</b></summary>
+Yes! PrismJS token colors are mapped to CSS custom properties that switch seamlessly between light and dark palettes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
