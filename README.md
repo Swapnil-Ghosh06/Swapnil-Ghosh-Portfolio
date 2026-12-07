@@ -1978,6 +1978,11 @@ Place your <code>CNAME</code> file inside <code>static/</code> so Gatsby copies 
 Only post titles, tags, slugs, and short excerpts are indexed, keeping the serialized search JSON payload small and fast to parse.
 </details>
 
+<details>
+<summary><b>Are there keyboard shortcuts for quick navigation?</b></summary>
+Pressing <code>/</code> focuses the blog search input, and pressing <code>Esc</code> clears or closes the active search overlay.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
