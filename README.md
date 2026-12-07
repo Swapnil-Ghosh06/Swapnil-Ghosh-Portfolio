@@ -1803,6 +1803,11 @@ Yes! The custom 404 page displays links to the homepage, recent articles, and th
 <code>gatsby-node.js</code> uses <code>createSchemaCustomization</code> to define explicit GraphQL types, preventing build errors when optional fields are omitted.
 </details>
 
+<details>
+<summary><b>How are blog post excerpts generated for index cards?</b></summary>
+Gatsby Remark extracts plain-text excerpts truncated at 160 characters unless a custom <code>description</code> is provided in frontmatter.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
