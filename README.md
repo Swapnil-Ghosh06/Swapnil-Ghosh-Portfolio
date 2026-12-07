@@ -1773,6 +1773,11 @@ The generated <code>rss.xml</code> feed includes a valid <code>&lt;atom:link hre
 Each item in <code>rss.xml</code> uses RFC 822 date strings generated at build time for broad compatibility with legacy and modern feed readers.
 </details>
 
+<details>
+<summary><b>Does the blog also provide a JSON Feed?</b></summary>
+Yes! Alongside XML RSS, a compliant JSON Feed 1.1 document is emitted at <code>/feed.json</code> for modern feed aggregators.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
