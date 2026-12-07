@@ -2003,6 +2003,11 @@ Add <code>draft: true</code> to the post's YAML frontmatter. Drafts are visible 
 Posts with a <code>date</code> in the future are filtered out during production builds until the next scheduled rebuild after that date.
 </details>
 
+<details>
+<summary><b>How are scheduled posts published automatically?</b></summary>
+A GitHub Actions cron workflow triggers a daily rebuild webhook so newly dated posts go live without manual intervention.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
