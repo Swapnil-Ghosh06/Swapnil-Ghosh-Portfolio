@@ -1903,6 +1903,11 @@ Manual light/dark selections are persisted under the <code>theme</code> key in <
 A <code>.nvmrc</code> file at the repository root pins the target Node.js LTS version for local <code>nvm use</code> and CI runners.
 </details>
 
+<details>
+<summary><b>How are indentation and line endings kept consistent?</b></summary>
+<code>.editorconfig</code> enforces 2-space indentation, UTF-8 encoding, and LF line endings across all contributors' editors.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
