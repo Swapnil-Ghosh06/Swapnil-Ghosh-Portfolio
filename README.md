@@ -1953,6 +1953,11 @@ Yes! Nginx serves a lightweight <code>200 OK</code> response at <code>/healthz</
 <code>gatsby-config.js</code> validates critical environment variables at startup and logs clear warnings or falls back to safe defaults.
 </details>
 
+<details>
+<summary><b>How are Netlify build times kept fast?</b></summary>
+<code>netlify-plugin-gatsby-cache</code> persists Gatsby's <code>.cache/</code> and <code>public/</code> directories between Netlify deployments.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
