@@ -2013,6 +2013,11 @@ A GitHub Actions cron workflow triggers a daily rebuild webhook so newly dated p
 Yes! The inline <code>&lt;style&gt;</code> inside <code>favicon.svg</code> uses <code>@media (prefers-color-scheme: dark)</code> to invert colors cleanly.
 </details>
 
+<details>
+<summary><b>Does the blog include IndieWeb microformats2 classes?</b></summary>
+Article templates include <code>h-entry</code>, <code>p-name</code>, <code>dt-published</code>, and <code>e-content</code> classes for IndieWeb compatibility.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
