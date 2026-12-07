@@ -1788,6 +1788,11 @@ Top-level landing pages receive a priority of <code>1.0</code>, recent blog post
 Permanent redirects are declared in <code>netlify.toml</code> and <code>_redirects</code>, preserving SEO link equity when article slugs are renamed.
 </details>
 
+<details>
+<summary><b>How are trailing slashes normalized across routes?</b></summary>
+Gatsby's <code>trailingSlash: "always"</code> option ensures consistent canonical URLs and prevents duplicate-content indexing.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
