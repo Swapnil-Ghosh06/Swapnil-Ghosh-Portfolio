@@ -1958,6 +1958,11 @@ Yes! Nginx serves a lightweight <code>200 OK</code> response at <code>/healthz</
 <code>netlify-plugin-gatsby-cache</code> persists Gatsby's <code>.cache/</code> and <code>public/</code> directories between Netlify deployments.
 </details>
 
+<details>
+<summary><b>Can this portfolio be deployed on Vercel?</b></summary>
+Yes! Vercel auto-detects Gatsby, runs <code>yarn build</code>, and serves the <code>public/</code> directory with global edge caching.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
