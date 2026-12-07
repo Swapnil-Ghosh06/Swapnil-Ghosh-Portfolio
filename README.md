@@ -1768,6 +1768,11 @@ Yes! The FAQ questions render valid <code>FAQPage</code> structured data, allowi
 The generated <code>rss.xml</code> feed includes a valid <code>&lt;atom:link href="..." rel="self" type="application/rss+xml" /&gt;</code> declaration.
 </details>
 
+<details>
+<summary><b>How are RSS feed publication dates formatted?</b></summary>
+Each item in <code>rss.xml</code> uses RFC 822 date strings generated at build time for broad compatibility with legacy and modern feed readers.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
