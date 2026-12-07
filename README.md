@@ -1833,6 +1833,11 @@ An <code>IntersectionObserver</code> tracks heading visibility as the reader scr
 A lightweight scroll listener computes the percentage of the article container scrolled and updates a GPU-accelerated <code>transform: scaleX()</code> bar.
 </details>
 
+<details>
+<summary><b>What quality settings are used for Sharp image compression?</b></summary>
+Images are encoded with <code>quality: 80</code> for WebP/JPEG and <code>50</code> for AVIF, balancing crisp visuals with minimal byte size.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
