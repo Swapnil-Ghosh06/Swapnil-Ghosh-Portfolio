@@ -1778,6 +1778,11 @@ Each item in <code>rss.xml</code> uses RFC 822 date strings generated at build t
 Yes! Alongside XML RSS, a compliant JSON Feed 1.1 document is emitted at <code>/feed.json</code> for modern feed aggregators.
 </details>
 
+<details>
+<summary><b>How are sitemap.xml priority values assigned?</b></summary>
+Top-level landing pages receive a priority of <code>1.0</code>, recent blog posts receive <code>0.8</code>, and archive/tag pages receive <code>0.5</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
