@@ -1948,6 +1948,11 @@ Yes! The included <code>nginx.conf</code> enables gzip compression, immutable as
 Yes! Nginx serves a lightweight <code>200 OK</code> response at <code>/healthz</code> for Kubernetes and Docker Compose readiness probes.
 </details>
 
+<details>
+<summary><b>What happens if a required environment variable is missing?</b></summary>
+<code>gatsby-config.js</code> validates critical environment variables at startup and logs clear warnings or falls back to safe defaults.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
