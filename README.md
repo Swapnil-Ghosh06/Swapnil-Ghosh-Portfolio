@@ -1793,6 +1793,11 @@ Permanent redirects are declared in <code>netlify.toml</code> and <code>_redirec
 Gatsby's <code>trailingSlash: "always"</code> option ensures consistent canonical URLs and prevents duplicate-content indexing.
 </details>
 
+<details>
+<summary><b>Does the 404 page suggest alternative content?</b></summary>
+Yes! The custom 404 page displays links to the homepage, recent articles, and the site search bar to help visitors recover.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
