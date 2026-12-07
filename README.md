@@ -1938,6 +1938,11 @@ CI compares gzipped bundle sizes against a configured threshold, alerting on une
 A multi-stage build compiles the Gatsby static site in a Node stage and copies only <code>public/</code> into a minimal <code>nginx:alpine</code> image.
 </details>
 
+<details>
+<summary><b>Does the Docker Nginx config include caching and compression?</b></summary>
+Yes! The included <code>nginx.conf</code> enables gzip compression, immutable asset caching, and SPA/404 fallback routing.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
