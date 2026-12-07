@@ -2008,6 +2008,11 @@ Posts with a <code>date</code> in the future are filtered out during production 
 A GitHub Actions cron workflow triggers a daily rebuild webhook so newly dated posts go live without manual intervention.
 </details>
 
+<details>
+<summary><b>Does the SVG favicon adapt to browser dark mode?</b></summary>
+Yes! The inline <code>&lt;style&gt;</code> inside <code>favicon.svg</code> uses <code>@media (prefers-color-scheme: dark)</code> to invert colors cleanly.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
