@@ -1858,6 +1858,11 @@ Core layout and color variables specify sensible fallback values (e.g., <code>va
 The font stack falls back to <code>-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif</code> to match native OS typography.
 </details>
 
+<details>
+<summary><b>Which monospace font is used for code snippets?</b></summary>
+Code blocks use <code>JetBrains Mono</code> with fallbacks to <code>Fira Code</code>, <code>SFMono-Regular</code>, and <code>Consolas</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
