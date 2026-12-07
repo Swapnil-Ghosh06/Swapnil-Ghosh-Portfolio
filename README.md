@@ -1848,6 +1848,11 @@ Images are encoded with <code>quality: 80</code> for WebP/JPEG and <code>50</cod
 Yes! PrismJS token colors are mapped to CSS custom properties that switch seamlessly between light and dark palettes.
 </details>
 
+<details>
+<summary><b>Do CSS variables include fallback values?</b></summary>
+Core layout and color variables specify sensible fallback values (e.g., <code>var(--text-primary, #1a202c)</code>) for maximum resilience.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
