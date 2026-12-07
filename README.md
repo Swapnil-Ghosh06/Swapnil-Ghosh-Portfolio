@@ -1918,6 +1918,11 @@ No. <code>eslint-config-prettier</code> disables any ESLint stylistic rules that
 Components are tested with Jest and React Testing Library, verifying rendered output, user interactions, and accessible roles.
 </details>
 
+<details>
+<summary><b>How are Gatsby static queries mocked during unit tests?</b></summary>
+<code>__mocks__/gatsby.js</code> stubs <code>graphql</code>, <code>Link</code>, and <code>useStaticQuery</code> so components render cleanly in Jest.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
