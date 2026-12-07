@@ -1928,6 +1928,11 @@ Components are tested with Jest and React Testing Library, verifying rendered ou
 Yes! Lighthouse CI runs on build artifacts and fails if Performance, Accessibility, Best Practices, or SEO drops below 95.
 </details>
 
+<details>
+<summary><b>How are JavaScript bundle size regressions caught?</b></summary>
+CI compares gzipped bundle sizes against a configured threshold, alerting on unexpected dependency bloat in pull requests.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
