@@ -1888,6 +1888,11 @@ Modals apply <code>overscroll-behavior: contain</code> and lock body scroll clea
 Yes! If no manual override is saved, a <code>matchMedia</code> change listener updates the site theme in real time when the OS switches.
 </details>
 
+<details>
+<summary><b>Where is the user's manual theme choice stored?</b></summary>
+Manual light/dark selections are persisted under the <code>theme</code> key in <code>localStorage</code> and read synchronously before first paint.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
