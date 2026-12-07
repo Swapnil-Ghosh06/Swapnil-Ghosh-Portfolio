@@ -1933,6 +1933,11 @@ Yes! Lighthouse CI runs on build artifacts and fails if Performance, Accessibili
 CI compares gzipped bundle sizes against a configured threshold, alerting on unexpected dependency bloat in pull requests.
 </details>
 
+<details>
+<summary><b>How does the Dockerfile optimize production image size?</b></summary>
+A multi-stage build compiles the Gatsby static site in a Node stage and copies only <code>public/</code> into a minimal <code>nginx:alpine</code> image.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
