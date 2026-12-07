@@ -1813,6 +1813,11 @@ Gatsby Remark extracts plain-text excerpts truncated at 160 characters unless a 
 Yes! Each fenced code block renders a subtle language badge (e.g., <code>TSX</code>, <code>BASH</code>, <code>JSON</code>) in the top corner.
 </details>
 
+<details>
+<summary><b>How are external links inside markdown articles secured?</b></summary>
+A remark plugin automatically appends <code>target="_blank" rel="noopener noreferrer"</code> to all outbound external links.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
