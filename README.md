@@ -1998,6 +1998,11 @@ Related posts are matched by shared frontmatter tags and sorted by recency, excl
 Add <code>draft: true</code> to the post's YAML frontmatter. Drafts are visible in <code>yarn develop</code> but excluded from production builds.
 </details>
 
+<details>
+<summary><b>Can I schedule blog posts with a future date?</b></summary>
+Posts with a <code>date</code> in the future are filtered out during production builds until the next scheduled rebuild after that date.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
