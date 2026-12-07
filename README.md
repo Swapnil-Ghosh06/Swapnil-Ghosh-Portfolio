@@ -1963,6 +1963,11 @@ Yes! Nginx serves a lightweight <code>200 OK</code> response at <code>/healthz</
 Yes! Vercel auto-detects Gatsby, runs <code>yarn build</code>, and serves the <code>public/</code> directory with global edge caching.
 </details>
 
+<details>
+<summary><b>How do I deploy to a GitHub Pages project subpath?</b></summary>
+Set <code>pathPrefix: "/repo-name"</code> in <code>gatsby-config.js</code> and build with <code>yarn build --prefix-paths</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
