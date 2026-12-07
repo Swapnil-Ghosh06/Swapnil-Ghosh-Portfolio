@@ -1898,6 +1898,11 @@ Manual light/dark selections are persisted under the <code>theme</code> key in <
 <code>yarn.lock</code> pins exact transitive dependency versions so local development and CI/CD builds produce identical node_modules trees.
 </details>
 
+<details>
+<summary><b>How is the required Node.js version specified?</b></summary>
+A <code>.nvmrc</code> file at the repository root pins the target Node.js LTS version for local <code>nvm use</code> and CI runners.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
