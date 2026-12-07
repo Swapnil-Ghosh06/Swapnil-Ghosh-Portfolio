@@ -1988,6 +1988,11 @@ Pressing <code>/</code> focuses the blog search input, and pressing <code>Esc</c
 <code>gatsby-node.js</code> queries all unique tags from markdown frontmatter and generates paginated pages at <code>/tags/:tag/</code>.
 </details>
 
+<details>
+<summary><b>How are related articles selected at the end of a post?</b></summary>
+Related posts are matched by shared frontmatter tags and sorted by recency, excluding the currently viewed article.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
