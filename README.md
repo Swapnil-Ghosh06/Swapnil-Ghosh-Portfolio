@@ -1983,6 +1983,11 @@ Only post titles, tags, slugs, and short excerpts are indexed, keeping the seria
 Pressing <code>/</code> focuses the blog search input, and pressing <code>Esc</code> clears or closes the active search overlay.
 </details>
 
+<details>
+<summary><b>How are individual tag archive pages created?</b></summary>
+<code>gatsby-node.js</code> queries all unique tags from markdown frontmatter and generates paginated pages at <code>/tags/:tag/</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
