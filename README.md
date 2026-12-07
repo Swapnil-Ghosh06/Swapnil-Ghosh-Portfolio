@@ -1873,6 +1873,11 @@ Headings use CSS <code>clamp()</code> functions to scale smoothly between mobile
 The project grid uses <code>grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))</code> for responsive wrapping without extra breakpoints.
 </details>
 
+<details>
+<summary><b>Are interactive buttons sized for mobile touch targets?</b></summary>
+All buttons, nav links, and icon toggles enforce a minimum <code>48x48px</code> interactive hit area to meet mobile usability guidelines.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
