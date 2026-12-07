@@ -1993,6 +1993,11 @@ Pressing <code>/</code> focuses the blog search input, and pressing <code>Esc</c
 Related posts are matched by shared frontmatter tags and sorted by recency, excluding the currently viewed article.
 </details>
 
+<details>
+<summary><b>How do I hide unfinished draft posts from production?</b></summary>
+Add <code>draft: true</code> to the post's YAML frontmatter. Drafts are visible in <code>yarn develop</code> but excluded from production builds.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
