@@ -1893,6 +1893,11 @@ Yes! If no manual override is saved, a <code>matchMedia</code> change listener u
 Manual light/dark selections are persisted under the <code>theme</code> key in <code>localStorage</code> and read synchronously before first paint.
 </details>
 
+<details>
+<summary><b>Why does the project use yarn.lock?</b></summary>
+<code>yarn.lock</code> pins exact transitive dependency versions so local development and CI/CD builds produce identical node_modules trees.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
