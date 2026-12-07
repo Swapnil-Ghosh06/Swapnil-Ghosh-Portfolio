@@ -1923,6 +1923,11 @@ Components are tested with Jest and React Testing Library, verifying rendered ou
 <code>__mocks__/gatsby.js</code> stubs <code>graphql</code>, <code>Link</code>, and <code>useStaticQuery</code> so components render cleanly in Jest.
 </details>
 
+<details>
+<summary><b>Does CI enforce Lighthouse performance budgets?</b></summary>
+Yes! Lighthouse CI runs on build artifacts and fails if Performance, Accessibility, Best Practices, or SEO drops below 95.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
