@@ -1783,6 +1783,11 @@ Yes! Alongside XML RSS, a compliant JSON Feed 1.1 document is emitted at <code>/
 Top-level landing pages receive a priority of <code>1.0</code>, recent blog posts receive <code>0.8</code>, and archive/tag pages receive <code>0.5</code>.
 </details>
 
+<details>
+<summary><b>How are legacy URL 301 redirects managed?</b></summary>
+Permanent redirects are declared in <code>netlify.toml</code> and <code>_redirects</code>, preserving SEO link equity when article slugs are renamed.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
