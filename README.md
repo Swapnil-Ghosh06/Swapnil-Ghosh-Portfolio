@@ -1863,6 +1863,11 @@ The font stack falls back to <code>-apple-system, BlinkMacSystemFont, "Segoe UI"
 Code blocks use <code>JetBrains Mono</code> with fallbacks to <code>Fira Code</code>, <code>SFMono-Regular</code>, and <code>Consolas</code>.
 </details>
 
+<details>
+<summary><b>How does typography scale across mobile and desktop screens?</b></summary>
+Headings use CSS <code>clamp()</code> functions to scale smoothly between mobile and desktop viewports without abrupt media-query jumps.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
