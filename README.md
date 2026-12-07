@@ -2018,6 +2018,11 @@ Yes! The inline <code>&lt;style&gt;</code> inside <code>favicon.svg</code> uses 
 Article templates include <code>h-entry</code>, <code>p-name</code>, <code>dt-published</code>, and <code>e-content</code> classes for IndieWeb compatibility.
 </details>
 
+<details>
+<summary><b>What are the requirements for reusing this template under MIT?</b></summary>
+You are free to use, modify, and distribute the code commercially or personally, provided the original MIT copyright notice is retained.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
