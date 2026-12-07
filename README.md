@@ -1973,6 +1973,11 @@ Set <code>pathPrefix: "/repo-name"</code> in <code>gatsby-config.js</code> and b
 Place your <code>CNAME</code> file inside <code>static/</code> so Gatsby copies it directly into the root of <code>public/</code> during build.
 </details>
 
+<details>
+<summary><b>How is the client-side search index kept lightweight?</b></summary>
+Only post titles, tags, slugs, and short excerpts are indexed, keeping the serialized search JSON payload small and fast to parse.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
