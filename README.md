@@ -1798,6 +1798,11 @@ Gatsby's <code>trailingSlash: "always"</code> option ensures consistent canonica
 Yes! The custom 404 page displays links to the homepage, recent articles, and the site search bar to help visitors recover.
 </details>
 
+<details>
+<summary><b>How are optional frontmatter fields typed in GraphQL?</b></summary>
+<code>gatsby-node.js</code> uses <code>createSchemaCustomization</code> to define explicit GraphQL types, preventing build errors when optional fields are omitted.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
