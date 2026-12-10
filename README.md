@@ -2068,6 +2068,11 @@ Yes! Gatsby 5 executes GraphQL page queries across worker threads, significantly
 Pages export Gatsby's built-in <code>Head</code> component, eliminating extra runtime dependencies and improving SSR hydration.
 </details>
 
+<details>
+<summary><b>How does the Gatsby Slice API speed up incremental builds?</b></summary>
+Shared components like Header and Footer are isolated as Gatsby Slices, so updating them rebuilds only the slice rather than every page.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
