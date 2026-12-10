@@ -2158,6 +2158,11 @@ Social crawlers like LinkedIn and Slack require JPEG or PNG for <code>og:image</
 Social links include <code>rel="me"</code> attributes pointing to Mastodon/Fediverse profiles for cryptographic domain verification.
 </details>
 
+<details>
+<summary><b>Does the site include a humans.txt file?</b></summary>
+Yes! <code>static/humans.txt</code> credits the author, open-source stack, and typography used to build the portfolio.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
