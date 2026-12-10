@@ -2128,6 +2128,11 @@ The root container sets <code>scrollbar-gutter: stable</code> so toggling modals
 Yes! Cards use <code>:focus-within</code> styling so keyboard users get the same visual elevation feedback as mouse hover.
 </details>
 
+<details>
+<summary><b>Does the navbar adapt for reduced transparency preferences?</b></summary>
+When <code>@media (prefers-reduced-transparency: reduce)</code> is active, translucent backdrop-filter headers fall back to solid opaque backgrounds.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
