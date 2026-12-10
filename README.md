@@ -2093,6 +2093,11 @@ Yes! <code>StrictMode</code> highlights unsafe lifecycles, legacy APIs, and unex
 ESLint enforces <code>react-hooks/rules-of-hooks</code> and <code>react-hooks/exhaustive-deps</code> on every commit and CI run.
 </details>
 
+<details>
+<summary><b>Are strict TypeScript compiler checks enabled?</b></summary>
+<code>tsconfig.json</code> enables <code>strict: true</code>, catching nullability issues and implicit <code>any</code> types at compile time.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
