@@ -2143,6 +2143,11 @@ On supported browsers, clicking Share invokes <code>navigator.share()</code>, fa
 The copy helper gracefully falls back to a temporary off-screen <code>textarea</code> selection when Clipboard API permissions are restricted.
 </details>
 
+<details>
+<summary><b>How are users notified when a new site version is ready?</b></summary>
+<code>gatsby-plugin-offline</code> detects waiting service workers and can prompt or refresh cleanly on the next navigation.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
