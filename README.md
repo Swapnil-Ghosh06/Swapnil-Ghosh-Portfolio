@@ -2173,6 +2173,11 @@ No. The portfolio is 100% ad-free with zero third-party ad networks, tracking pi
 No personal IP addresses or precise geolocation data are stored or logged by the static site or analytics integration.
 </details>
 
+<details>
+<summary><b>Can I run the local Gatsby dev server over HTTPS?</b></summary>
+Yes! Run <code>yarn develop --https</code> with local certificates (such as <code>mkcert</code>) to test PWA and Clipboard APIs locally.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
