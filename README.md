@@ -2123,6 +2123,11 @@ Article titles and section headings apply <code>text-wrap: balance</code> to dis
 The root container sets <code>scrollbar-gutter: stable</code> so toggling modals or short pages never shifts centered content.
 </details>
 
+<details>
+<summary><b>Do project cards highlight when a nested link is focused?</b></summary>
+Yes! Cards use <code>:focus-within</code> styling so keyboard users get the same visual elevation feedback as mouse hover.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
