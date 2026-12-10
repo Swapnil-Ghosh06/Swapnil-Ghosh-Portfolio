@@ -2088,6 +2088,11 @@ Interactive form components use React's <code>useId()</code> hook to generate de
 Yes! <code>StrictMode</code> highlights unsafe lifecycles, legacy APIs, and unexpected side effects during local <code>yarn develop</code> sessions.
 </details>
 
+<details>
+<summary><b>How are stale closures in React hooks prevented?</b></summary>
+ESLint enforces <code>react-hooks/rules-of-hooks</code> and <code>react-hooks/exhaustive-deps</code> on every commit and CI run.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
