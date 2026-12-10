@@ -2163,6 +2163,11 @@ Social links include <code>rel="me"</code> attributes pointing to Mastodon/Fediv
 Yes! <code>static/humans.txt</code> credits the author, open-source stack, and typography used to build the portfolio.
 </details>
 
+<details>
+<summary><b>Are third-party ad trackers or scripts ever loaded?</b></summary>
+No. The portfolio is 100% ad-free with zero third-party ad networks, tracking pixels, or retargeting scripts.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
