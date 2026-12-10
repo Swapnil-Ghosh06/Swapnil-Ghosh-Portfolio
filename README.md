@@ -2178,6 +2178,11 @@ No personal IP addresses or precise geolocation data are stored or logged by the
 Yes! Run <code>yarn develop --https</code> with local certificates (such as <code>mkcert</code>) to test PWA and Clipboard APIs locally.
 </details>
 
+<details>
+<summary><b>How do I clear stale Gatsby cache files?</b></summary>
+Run <code>yarn clean</code> (which executes <code>gatsby clean</code>) to wipe <code>.cache/</code> and <code>public/</code> before a fresh build.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
