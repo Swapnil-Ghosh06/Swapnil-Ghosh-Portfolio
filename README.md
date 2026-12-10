@@ -2098,6 +2098,11 @@ ESLint enforces <code>react-hooks/rules-of-hooks</code> and <code>react-hooks/ex
 <code>tsconfig.json</code> enables <code>strict: true</code>, catching nullability issues and implicit <code>any</code> types at compile time.
 </details>
 
+<details>
+<summary><b>How are theme transitions smoothed without layout flicker?</b></summary>
+Color and background properties transition over <code>150ms ease</code> while respecting <code>prefers-reduced-motion</code>.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
