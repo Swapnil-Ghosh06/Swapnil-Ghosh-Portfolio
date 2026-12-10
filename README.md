@@ -2153,6 +2153,11 @@ The copy helper gracefully falls back to a temporary off-screen <code>textarea</
 Social crawlers like LinkedIn and Slack require JPEG or PNG for <code>og:image</code>, so social cards are always emitted as PNG/JPEG.
 </details>
 
+<details>
+<summary><b>How is Mastodon profile verification configured?</b></summary>
+Social links include <code>rel="me"</code> attributes pointing to Mastodon/Fediverse profiles for cryptographic domain verification.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
