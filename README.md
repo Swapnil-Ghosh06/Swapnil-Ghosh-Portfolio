@@ -2113,6 +2113,11 @@ Print stylesheets apply <code>print-color-adjust: exact</code> selectively to ba
 Dates, reading times, and metric counters use <code>font-variant-numeric: tabular-nums</code> for clean vertical alignment.
 </details>
 
+<details>
+<summary><b>How are awkward orphan words in headings prevented?</b></summary>
+Article titles and section headings apply <code>text-wrap: balance</code> to distribute line lengths evenly across multi-line titles.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
