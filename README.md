@@ -2053,6 +2053,11 @@ Yes! Opening a pull request pre-populates <code>.github/PULL_REQUEST_TEMPLATE.md
 A GitHub Actions workflow can automatically approve and merge Dependabot patch PRs once all CI checks pass.
 </details>
 
+<details>
+<summary><b>How is Gatsby CLI telemetry disabled in CI?</b></summary>
+CI workflows set <code>GATSBY_TELEMETRY_DISABLED=1</code> in the environment to keep build logs clean and respect privacy.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
