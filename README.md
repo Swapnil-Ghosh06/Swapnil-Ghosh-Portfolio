@@ -2063,6 +2063,11 @@ CI workflows set <code>GATSBY_TELEMETRY_DISABLED=1</code> in the environment to 
 Yes! Gatsby 5 executes GraphQL page queries across worker threads, significantly reducing total static site generation time.
 </details>
 
+<details>
+<summary><b>How are document head tags managed without react-helmet?</b></summary>
+Pages export Gatsby's built-in <code>Head</code> component, eliminating extra runtime dependencies and improving SSR hydration.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
