@@ -2048,6 +2048,11 @@ Yes! <code>.github/ISSUE_TEMPLATE/</code> includes structured forms for bug repo
 Yes! Opening a pull request pre-populates <code>.github/PULL_REQUEST_TEMPLATE.md</code> with lint, build, and accessibility verification checkboxes.
 </details>
 
+<details>
+<summary><b>Can Dependabot patch updates be auto-merged?</b></summary>
+A GitHub Actions workflow can automatically approve and merge Dependabot patch PRs once all CI checks pass.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
