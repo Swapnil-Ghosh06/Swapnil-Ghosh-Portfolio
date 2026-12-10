@@ -2033,6 +2033,11 @@ The project adopts the Contributor Covenant v2.1, ensuring a welcoming and haras
 Automated release tooling parses Conventional Commit prefixes (<code>feat</code>, <code>fix</code>, <code>docs</code>) to compile structured <code>CHANGELOG.md</code> notes.
 </details>
 
+<details>
+<summary><b>How are releases versioned?</b></summary>
+Releases follow Semantic Versioning 2.0.0 (<code>MAJOR.MINOR.PATCH</code>), with Git tags created automatically on release merges.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
