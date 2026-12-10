@@ -2028,6 +2028,11 @@ You are free to use, modify, and distribute the code commercially or personally,
 The project adopts the Contributor Covenant v2.1, ensuring a welcoming and harassment-free environment for all contributors.
 </details>
 
+<details>
+<summary><b>How are release changelogs generated?</b></summary>
+Automated release tooling parses Conventional Commit prefixes (<code>feat</code>, <code>fix</code>, <code>docs</code>) to compile structured <code>CHANGELOG.md</code> notes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
