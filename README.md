@@ -2103,6 +2103,11 @@ ESLint enforces <code>react-hooks/rules-of-hooks</code> and <code>react-hooks/ex
 Color and background properties transition over <code>150ms ease</code> while respecting <code>prefers-reduced-motion</code>.
 </details>
 
+<details>
+<summary><b>Are accent colors preserved when printing?</b></summary>
+Print stylesheets apply <code>print-color-adjust: exact</code> selectively to badges and dividers for crisp PDF exports.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
