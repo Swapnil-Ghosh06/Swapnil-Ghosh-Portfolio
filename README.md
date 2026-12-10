@@ -2118,6 +2118,11 @@ Dates, reading times, and metric counters use <code>font-variant-numeric: tabula
 Article titles and section headings apply <code>text-wrap: balance</code> to distribute line lengths evenly across multi-line titles.
 </details>
 
+<details>
+<summary><b>How is horizontal jump prevented when scrollbars appear?</b></summary>
+The root container sets <code>scrollbar-gutter: stable</code> so toggling modals or short pages never shifts centered content.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
