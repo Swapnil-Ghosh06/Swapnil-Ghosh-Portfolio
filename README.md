@@ -2148,6 +2148,11 @@ The copy helper gracefully falls back to a temporary off-screen <code>textarea</
 <code>gatsby-plugin-offline</code> detects waiting service workers and can prompt or refresh cleanly on the next navigation.
 </details>
 
+<details>
+<summary><b>Why are Open Graph images served as PNG or JPEG instead of WebP?</b></summary>
+Social crawlers like LinkedIn and Slack require JPEG or PNG for <code>og:image</code>, so social cards are always emitted as PNG/JPEG.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
