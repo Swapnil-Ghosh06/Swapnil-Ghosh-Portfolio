@@ -2073,6 +2073,11 @@ Pages export Gatsby's built-in <code>Head</code> component, eliminating extra ru
 Shared components like Header and Footer are isolated as Gatsby Slices, so updating them rebuilds only the slice rather than every page.
 </details>
 
+<details>
+<summary><b>Does the app benefit from React 18 automatic batching?</b></summary>
+Yes! State updates inside promises, timeouts, and native event handlers are automatically batched to minimize unnecessary re-renders.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
