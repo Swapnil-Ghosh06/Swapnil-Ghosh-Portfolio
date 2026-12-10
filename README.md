@@ -2078,6 +2078,11 @@ Shared components like Header and Footer are isolated as Gatsby Slices, so updat
 Yes! State updates inside promises, timeouts, and native event handlers are automatically batched to minimize unnecessary re-renders.
 </details>
 
+<details>
+<summary><b>How are unique form element IDs generated for accessibility?</b></summary>
+Interactive form components use React's <code>useId()</code> hook to generate deterministic, hydration-safe IDs for label associations.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
