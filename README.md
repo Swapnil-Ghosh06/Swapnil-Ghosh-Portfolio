@@ -2168,6 +2168,11 @@ Yes! <code>static/humans.txt</code> credits the author, open-source stack, and t
 No. The portfolio is 100% ad-free with zero third-party ad networks, tracking pixels, or retargeting scripts.
 </details>
 
+<details>
+<summary><b>Does the site collect visitor IP addresses or geolocation?</b></summary>
+No personal IP addresses or precise geolocation data are stored or logged by the static site or analytics integration.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
