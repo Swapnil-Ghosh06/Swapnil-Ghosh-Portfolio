@@ -2108,6 +2108,11 @@ Color and background properties transition over <code>150ms ease</code> while re
 Print stylesheets apply <code>print-color-adjust: exact</code> selectively to badges and dividers for crisp PDF exports.
 </details>
 
+<details>
+<summary><b>How are numeric stats and dates aligned in lists?</b></summary>
+Dates, reading times, and metric counters use <code>font-variant-numeric: tabular-nums</code> for clean vertical alignment.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
