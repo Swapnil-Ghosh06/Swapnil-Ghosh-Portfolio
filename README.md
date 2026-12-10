@@ -2043,6 +2043,11 @@ Releases follow Semantic Versioning 2.0.0 (<code>MAJOR.MINOR.PATCH</code>), with
 Yes! <code>.github/ISSUE_TEMPLATE/</code> includes structured forms for bug reports and feature requests to gather reproduction steps.
 </details>
 
+<details>
+<summary><b>Is there a pull request template?</b></summary>
+Yes! Opening a pull request pre-populates <code>.github/PULL_REQUEST_TEMPLATE.md</code> with lint, build, and accessibility verification checkboxes.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
