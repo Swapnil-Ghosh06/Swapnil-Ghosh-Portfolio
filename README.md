@@ -2138,6 +2138,11 @@ When <code>@media (prefers-reduced-transparency: reduce)</code> is active, trans
 On supported browsers, clicking Share invokes <code>navigator.share()</code>, falling back to social links and clipboard copy on desktop.
 </details>
 
+<details>
+<summary><b>What happens if navigator.clipboard is unavailable?</b></summary>
+The copy helper gracefully falls back to a temporary off-screen <code>textarea</code> selection when Clipboard API permissions are restricted.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
