@@ -2038,6 +2038,11 @@ Automated release tooling parses Conventional Commit prefixes (<code>feat</code>
 Releases follow Semantic Versioning 2.0.0 (<code>MAJOR.MINOR.PATCH</code>), with Git tags created automatically on release merges.
 </details>
 
+<details>
+<summary><b>Are issue templates provided for bug reports?</b></summary>
+Yes! <code>.github/ISSUE_TEMPLATE/</code> includes structured forms for bug reports and feature requests to gather reproduction steps.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
