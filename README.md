@@ -2023,6 +2023,11 @@ Article templates include <code>h-entry</code>, <code>p-name</code>, <code>dt-pu
 You are free to use, modify, and distribute the code commercially or personally, provided the original MIT copyright notice is retained.
 </details>
 
+<details>
+<summary><b>Which Code of Conduct standard does this repository follow?</b></summary>
+The project adopts the Contributor Covenant v2.1, ensuring a welcoming and harassment-free environment for all contributors.
+</details>
+
 ## ⭐ Support
 
 If you find this portfolio template helpful, please consider giving it a star on GitHub!
