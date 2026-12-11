@@ -723,6 +723,10 @@ a.now__item:hover, button.now__item:hover { translate: 0 -2px; }
   .asks__hd { display: none; }
   .asks { transition: opacity 0.25s, translate 0.25s; }
   .asks--away { animation: none; opacity: 0; translate: 0 12px; pointer-events: none; }
+  .mo-mover { transition: translate 0.25s; }
+  html[data-desk-scrolled] .mo-root[data-phase="idle"] .mo-mover { translate: 0 37px; }
+  .bip { transition: translate 0.25s; }
+  html[data-desk-scrolled] .bip:not(.bip--side) { translate: 0 37px; }
   .mo-field, .mo-follow { font-size: 16px; } /* under 16px iOS zooms the page on focus */
   .mo-send { width: 30px; height: 30px; }
   /* The page scrolls under the chat bar on phones: a near-solid stone so text behind it doesn't show through. */

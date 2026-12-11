@@ -147,9 +147,14 @@ export function Desk({ contributions }: { contributions: ContributionDay[] }) {
   useEffect(() => {
     const el = document.querySelector<HTMLElement>(".desk");
     if (!el) return;
-    const on = () => setScrolled(el.scrollTop > 60);
+    const on = () => {
+      const away = el.scrollTop > 60;
+      setScrolled(away);
+      // The chat bar (rendered outside the desk) drops into the chips' spot while they're away.
+      document.documentElement.toggleAttribute("data-desk-scrolled", away);
+    };
     el.addEventListener("scroll", on, { passive: true });
-    return () => el.removeEventListener("scroll", on);
+    return () => (el.removeEventListener("scroll", on), document.documentElement.removeAttribute("data-desk-scrolled"));
   }, []);
   const rested = useRef(0);
   const say = (answer: string, sig: string) => {
