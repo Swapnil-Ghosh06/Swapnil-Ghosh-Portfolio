@@ -42,8 +42,8 @@ const cardW = () => Math.min(420, window.innerWidth - 32);
 // only past what the screen can hold (leaving room for the question above and the dock below) does it scroll.
 const cardH = (text: string, cw: number) =>
   Math.round(Math.min(window.innerHeight * 0.92 - 200, Math.max(CARD_H, 68 + Math.ceil((text.length * 7.4) / (cw - 40)) * 22)));
-// pill centre sits 124px above the viewport bottom, clear of the dock (150px on phones, leaving room for the preset chips under it); stage centre is at top:46%
-const homeDy = () => window.innerHeight * 0.54 - (window.innerWidth <= 760 ? 150 : 124);
+// pill centre sits 124px above the viewport bottom, clear of the dock (130px on phones: just enough room for the preset chips between it and the dock); stage centre is at top:46%
+const homeDy = () => window.innerHeight * 0.54 - (window.innerWidth <= 760 ? 130 : 124);
 
 /* ───────────────────────── math + easing ───────────────────────── */
 type Ease = (t: number) => number;
