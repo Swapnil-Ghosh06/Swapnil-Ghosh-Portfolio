@@ -271,7 +271,9 @@ export function StickerTrail({ stickers, size = 1, life = 1.1, density = 1, auto
     addEventListener("scroll", wake, { passive: true });
     addEventListener("resize", wake);
     const tick = (now: number) => {
-      if (!onScreen || (reduced && now > quiet)) {
+      // Without the autopilot nothing moves once the last sticker is gone, so the loop sleeps until the next touch.
+      const still = reduced || phone || !settings.current.autopilot;
+      if (!onScreen || (still && now > quiet && !pool.some((b) => b.live))) {
         running = false;
         return;
       }

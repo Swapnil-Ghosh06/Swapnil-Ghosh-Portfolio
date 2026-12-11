@@ -241,7 +241,7 @@ function build(T: Three, Room: typeof import("three/examples/jsm/environments/Ro
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   // A small mascot: ask for the integrated GPU, it's plenty and spares laptop batteries.
   const renderer = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "low-power" });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, innerWidth <= 760 ? 1.5 : 2));
   renderer.toneMapping = T.NeutralToneMapping;
   const canvas = renderer.domElement;
   el.appendChild(canvas);
@@ -620,9 +620,14 @@ function build(T: Three, Room: typeof import("three/examples/jsm/environments/Ro
   // Draw only while on screen and the tab is visible.
   let raf = 0;
   let seen = false;
+  // Phones draw at 30 fps: the fox is small there and the GPU is shared with scrolling.
+  const phone = matchMedia("(max-width: 760px)").matches;
+  let drawn = 0;
   const loop = (now: number) => {
-    frame(now);
     raf = requestAnimationFrame(loop);
+    if (phone && now - drawn < 30) return;
+    drawn = now;
+    frame(now);
   };
   const sync = () => {
     cancelAnimationFrame(raf);
