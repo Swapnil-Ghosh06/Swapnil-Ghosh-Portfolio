@@ -122,7 +122,9 @@ export function Bip({
       setTyped(n);
       if (n >= line.text.length) clearInterval(id);
     }, TYPE_MS);
-    const hold = setTimeout(next, line.text.length * (TYPE_MS + 22) + 2200);
+    // Phones: the bubble covers the page, so it leaves soon after it finishes typing.
+    const phone = innerWidth <= 760;
+    const hold = setTimeout(next, line.text.length * (phone ? TYPE_MS : TYPE_MS + 22) + (phone ? 1600 : 2200));
     return () => (clearInterval(id), clearTimeout(hold), setTyped(0));
   }, [line, next]);
 
@@ -144,9 +146,11 @@ export function Bip({
       seen = !!sessionStorage.getItem(TOUR_KEY);
       sessionStorage.setItem(TOUR_KEY, "1");
     } catch {}
-    const t = seen ? 0 : window.setTimeout(() => speak(TOUR), 1400);
+    // Phones get only the greeting and no idle quips: the screen is too small for a running commentary.
+    const phone = innerWidth <= 760;
+    const t = seen ? 0 : window.setTimeout(() => speak(phone ? TOUR.slice(0, 1) : TOUR), 1400);
     const id = window.setInterval(() => {
-      if (document.hidden || chats.current >= 3 || box.current?.dataset.busy !== undefined) return;
+      if (phone || document.hidden || chats.current >= 3 || box.current?.dataset.busy !== undefined) return;
       chats.current++;
       speak([QUIPS[Math.floor(Math.random() * 4)]]);
     }, 45_000);

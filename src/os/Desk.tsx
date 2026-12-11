@@ -142,6 +142,15 @@ export function Desk({ contributions }: { contributions: ContributionDay[] }) {
   };
   // Bip's mouth moves while he speaks; without voice, for about as long as the answer takes to read.
   const [alert, setAlert] = useState(0);
+  // Phones: the desk scrolls under the floating chips, so they step aside once the visitor scrolls down.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const el = document.querySelector<HTMLElement>(".desk");
+    if (!el) return;
+    const on = () => setScrolled(el.scrollTop > 60);
+    el.addEventListener("scroll", on, { passive: true });
+    return () => el.removeEventListener("scroll", on);
+  }, []);
   const rested = useRef(0);
   const say = (answer: string, sig: string) => {
     setMood("talk");
@@ -296,7 +305,7 @@ export function Desk({ contributions }: { contributions: ContributionDay[] }) {
                 }
               />
               {!busy && (
-                <div className="asks" role="group" aria-label="Questions to ask Bip" data-trail-ignore="">
+                <div className={scrolled ? "asks asks--away" : "asks"} role="group" aria-label="Questions to ask Bip" data-trail-ignore="">
                   <p className="asks__hd" aria-hidden="true">
                     <img src="/bip-face.png" alt="" width={22} height={22} /> Try asking Bip
                   </p>
