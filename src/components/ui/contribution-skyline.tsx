@@ -965,6 +965,7 @@ export default function ContributionSkyline({
       canvas.style.cursor = cfg.current.orbit && target === 1 ? "grab" : i >= 0 ? "pointer" : "default"
     }
 
+    let lastTap = 0
     const onUp = (ev: PointerEvent) => {
       if (!drag || ev.pointerId !== drag.id) return
       const wasMoved = drag.moved
@@ -972,6 +973,11 @@ export default function ContributionSkyline({
       if (canvas.hasPointerCapture(ev.pointerId)) canvas.releasePointerCapture(ev.pointerId)
       canvas.style.cursor = cfg.current.orbit && target === 1 ? "grab" : "default"
       if (wasMoved) return
+      // Touch screens: a second tap within 300 ms resets the view, like double-click does with a mouse.
+      if (ev.pointerType !== "mouse") {
+        if (ev.timeStamp - lastTap < 300) return (lastTap = 0), onDbl()
+        lastTap = ev.timeStamp
+      }
       const [x, y] = local(ev)
       const i = hit(x, y)
       pinned = i === pinned ? -1 : i
@@ -1179,7 +1185,11 @@ export default function ContributionSkyline({
   const ease = "cubic-bezier(0.65, 0, 0.35, 1)"
   const levelNames = ["No " + plural, "Light", "Moderate", "Heavy", "Heaviest"]
 
-  const hints = ["Hover a day for details · arrow keys to explore", "Drag to orbit · double-click to reset"]
+  const [touch, setTouch] = React.useState(false)
+  React.useEffect(() => setTouch(matchMedia("(pointer: coarse)").matches), [])
+  const hints = touch
+    ? ["Tap a day for details", "Drag to orbit · double-tap to reset"]
+    : ["Hover a day for details · arrow keys to explore", "Drag to orbit · double-click to reset"]
   const hint = hints[is3d && orbit ? 1 : 0]
 
   return (
