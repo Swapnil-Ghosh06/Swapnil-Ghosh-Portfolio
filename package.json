@@ -1,64 +1,28 @@
 {
-  "name": "curiositywen2021",
+  "name": "swapnil-ghosh-portfolio",
+  "version": "2.0.0",
   "private": true,
-  "description": "CuriosityWen‘s 2021 latest personal website",
-  "version": "0.1.0",
-  "author": "Wenhaoqi <wenhaoqi@@126.com>",
-  "dependencies": {
-    "@lottiefiles/react-lottie-player": "^3.1.2",
-    "classnames": "^2.2.6",
-    "gatsby": "^3.3.0",
-    "gatsby-image": "^3.3.0",
-    "gatsby-plugin-manifest": "^3.3.0",
-    "gatsby-plugin-netlify-cms": "^5.3.0",
-    "gatsby-plugin-offline": "^4.3.0",
-    "gatsby-plugin-react-helmet": "^4.3.0",
-    "gatsby-plugin-sharp": "^3.3.0",
-    "gatsby-remark-autolink-headers": "^4.0.0",
-    "gatsby-remark-prismjs": "^5.0.0",
-    "gatsby-source-airtable": "^2.1.1",
-    "gatsby-source-filesystem": "^3.3.0",
-    "gatsby-theme-firebase": "^1.0.10",
-    "gatsby-transformer-remark": "^4.0.0",
-    "gatsby-transformer-sharp": "^3.3.0",
-    "netlify-cms-app": "^2.14.45",
-    "prismjs": "^1.23.0",
-    "prop-types": "^15.7.2",
-    "react": "^17.0.2",
-    "react-clipboard.js": "^2.0.16",
-    "react-dom": "^17.0.2",
-    "react-draggable": "^4.4.3",
-    "react-helmet": "^6.1.0",
-    "react-parallax-tilt": "^1.4.86",
-    "react-rellax-wrapper": "^1.0.6",
-    "react-scroll-up": "^1.3.7",
-    "sharp": "^0.35.3"
+  "scripts": {
+    "dev": "NODE_EXTRA_CA_CERTS=${NODE_EXTRA_CA_CERTS:-/etc/ssl/cert.pem} next dev -p 3000",
+    "build": "next build",
+    "start": "NODE_EXTRA_CA_CERTS=${NODE_EXTRA_CA_CERTS:-/etc/ssl/cert.pem} next start -p 3000",
+    "test": "node --test \"src/**/*.test.mjs\"",
+    "postbuild": "node scripts/check-secrets.mjs"
   },
-  "engines": {
-    "npm": "12.20.0"
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "next": "^16.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "prettier": "2.2.1"
-  },
-  "keywords": [
-    "gatsby"
-  ],
-  "license": "0BSD",
-  "scripts": {
-    "build": "gatsby build",
-    "develop": "gatsby develop",
-    "start": "npm run develop",
-    "serve": "gatsby serve",
-    "clean": "gatsby clean"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/gatsbyjs/gatsby-starter-default"
-  },
-  "bugs": {
-    "url": "https://github.com/gatsbyjs/gatsby/issues"
-  },
-  "overrides": {
-    "source-map": "0.7.4"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.0"
   }
 }

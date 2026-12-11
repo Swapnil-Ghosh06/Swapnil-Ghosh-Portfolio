@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Swapnil Ghosh Portfolio Footer">
+  <defs>
+    <linearGradient id="foot-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f251d" />
+      <stop offset="50%" stop-color="#193e30" />
+      <stop offset="100%" stop-color="#0e221a" />
+    </linearGradient>
+    <pattern id="foot-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <linearGradient id="foot-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffd54a" />
+      <stop offset="50%" stop-color="#ff5b36" />
+      <stop offset="100%" stop-color="#4fc58a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="210" rx="20" fill="url(#foot-bg)" />
+  <rect width="1200" height="210" rx="20" fill="url(#foot-grid)" />
+  <rect x="1" y="1" width="1198" height="208" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+  <rect x="48" y="24" width="1104" height="3" rx="1.5" fill="url(#foot-line)" />
+
+  <text x="600" y="76" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#f4f1ea" letter-spacing="-0.5">“The model proposes. The code decides.”</text>
+  <text x="600" y="106" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="500" fill="#cbe0d5">Crafted in Bengaluru by <tspan fill="#ffd54a" font-weight="700">Swapnil Ghosh</tspan> · B.Tech CSE (AI &amp; ML), Jain University · GDG on Campus President</text>
+
+  <!-- Tech chips -->
+  <g transform="translate(270, 128)">
+    <rect x="0" y="0" width="124" height="28" rx="14" fill="#102920" stroke="#ffffff" stroke-opacity="0.18" />
+    <text x="62" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d9f3ee">Next.js 16</text>
+
+    <rect x="136" y="0" width="112" height="28" rx="14" fill="#102920" stroke="#ffffff" stroke-opacity="0.18" />
+    <text x="192" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d9f3ee">React 19</text>
+
+    <rect x="260" y="0" width="124" height="28" rx="14" fill="#102920" stroke="#ffffff" stroke-opacity="0.18" />
+    <text x="322" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#ffd54a">Three.js WebGL</text>
+
+    <rect x="396" y="0" width="126" height="28" rx="14" fill="#102920" stroke="#ffffff" stroke-opacity="0.18" />
+    <text x="459" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#ff8467">Gemini API</text>
+
+    <rect x="534" y="0" width="126" height="28" rx="14" fill="#102920" stroke="#ffffff" stroke-opacity="0.18" />
+    <text x="597" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4fc58a">Tailwind CSS 4</text>
+  </g>
+
+  <text x="600" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8fb3a3" letter-spacing="1">SWAPOS 5 · OPEN TO AI/ML &amp; FULL-STACK INTERNSHIPS · SWAAPNIL.GHOSH@GMAIL.COM</text>
+</svg>

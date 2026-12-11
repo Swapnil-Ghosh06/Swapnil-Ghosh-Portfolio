@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Swapnil Ghosh — SwapOS 5 Interactive AI/ML Portfolio Header">
+  <defs>
+    <linearGradient id="mat-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#143528" />
+      <stop offset="55%" stop-color="#1f4d3c" />
+      <stop offset="100%" stop-color="#122d22" />
+    </linearGradient>
+    <linearGradient id="pill-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5b36" />
+      <stop offset="100%" stop-color="#ffd54a" />
+    </linearGradient>
+    <pattern id="grid-sm" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <pattern id="grid-lg" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#grid-sm)" />
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.2" />
+    </pattern>
+    <filter id="card-shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#06140f" flood-opacity="0.45" />
+    </filter>
+    <filter id="note-shadow" x="-15%" y="-15%" width="135%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#06140f" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer rounded cutting-mat frame -->
+  <rect width="1200" height="340" rx="22" fill="url(#mat-bg)" />
+  <rect width="1200" height="340" rx="22" fill="url(#grid-lg)" />
+  <rect x="1" y="1" width="1198" height="338" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+
+  <!-- Top OS Menu Bar strip -->
+  <rect x="1" y="1" width="1198" height="36" rx="21" fill="#0b1f17" fill-opacity="0.82" />
+  <rect x="1" y="20" width="1198" height="18" fill="#0b1f17" fill-opacity="0.82" />
+  <line x1="0" y1="38" x2="1200" y2="38" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+
+  <!-- Traffic / Window dots + Menu labels -->
+  <circle cx="28" cy="19" r="5" fill="#ff5b36" />
+  <circle cx="46" cy="19" r="5" fill="#ffd54a" />
+  <circle cx="64" cy="19" r="5" fill="#4fc58a" />
+  <text x="90" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#f4f1ea" letter-spacing="0.3">Swapnil Ghosh</text>
+  <text x="195" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#b7cfc3">Work</text>
+  <text x="242" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#b7cfc3">About</text>
+  <text x="294" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#b7cfc3">Terminal</text>
+  <text x="362" y="23" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#b7cfc3">Say hi</text>
+
+  <!-- Right Menu Bar items -->
+  <rect x="920" y="10" width="138" height="19" rx="9.5" fill="#183a2d" stroke="#ffffff" stroke-opacity="0.14" />
+  <circle cx="933" cy="19.5" r="3.5" fill="#ffd54a" />
+  <text x="943" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#f4f1ea">Swapnil FM · Live</text>
+  <rect x="1068" y="10" width="44" height="19" rx="6" fill="#183a2d" stroke="#ffffff" stroke-opacity="0.16" />
+  <text x="1090" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#d7e6de">⌘K</text>
+  <text x="1126" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#d7e6de">BLR · IST</text>
+
+  <!-- Top & Left Cutting-Mat Ruler Ticks -->
+  <g stroke="#ffffff" stroke-opacity="0.32" stroke-width="1">
+    <line x1="40" y1="38" x2="40" y2="48" />
+    <line x1="120" y1="38" x2="120" y2="52" />
+    <line x1="200" y1="38" x2="200" y2="46" />
+    <line x1="280" y1="38" x2="280" y2="52" />
+    <line x1="360" y1="38" x2="360" y2="46" />
+    <line x1="440" y1="38" x2="440" y2="52" />
+    <line x1="520" y1="38" x2="520" y2="46" />
+    <line x1="600" y1="38" x2="600" y2="52" />
+    <line x1="680" y1="38" x2="680" y2="46" />
+    <line x1="760" y1="38" x2="760" y2="52" />
+    <line x1="840" y1="38" x2="840" y2="46" />
+    <line x1="920" y1="38" x2="920" y2="52" />
+    <line x1="1000" y1="38" x2="1000" y2="46" />
+    <line x1="1080" y1="38" x2="1080" y2="52" />
+    <line x1="1160" y1="38" x2="1160" y2="46" />
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#ffffff" fill-opacity="0.45">
+    <text x="124" y="51">1</text>
+    <text x="284" y="51">2</text>
+    <text x="444" y="51">3</text>
+    <text x="604" y="51">4</text>
+    <text x="764" y="51">5</text>
+    <text x="924" y="51">6</text>
+    <text x="1084" y="51">7</text>
+  </g>
+
+  <!-- Main Title Column (Left) -->
+  <g transform="translate(64, 92)">
+    <!-- Status Badge -->
+    <rect x="0" y="0" width="292" height="26" rx="13" fill="#0d261c" fill-opacity="0.9" stroke="#4fc58a" stroke-opacity="0.45" />
+    <circle cx="15" cy="13" r="4" fill="#4fc58a" />
+    <text x="28" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#d9f3ee" letter-spacing="0.4">SWAPOS 5 · NEXT.JS 16 + THREE.JS</text>
+
+    <!-- Display Name -->
+    <text x="0" y="90" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="68" font-weight="800" fill="#f4f1ea" letter-spacing="-2.5">Swapnil Ghosh</text>
+
+    <!-- Manifesto Tagline (2 clean lines with plenty of margin from right cards) -->
+    <text x="2" y="124" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#d7e6de">AI/ML engineer in training. I build systems where</text>
+    <text x="2" y="148" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#d7e6de"><tspan fill="#ffd54a" font-weight="700">the model proposes</tspan> and <tspan fill="#ff8467" font-weight="700">the code decides</tspan>.</text>
+
+    <!-- Highlight Pills -->
+    <g transform="translate(0, 170)">
+      <rect x="0" y="0" width="142" height="32" rx="16" fill="#ff5b36" />
+      <text x="71" y="20.5" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">6 Case Studies</text>
+
+      <rect x="152" y="0" width="160" height="32" rx="16" fill="#133327" stroke="#ffffff" stroke-opacity="0.22" />
+      <text x="232" y="20.5" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#f4f1ea">18 Workbench Builds</text>
+
+      <rect x="322" y="0" width="150" height="32" rx="16" fill="#133327" stroke="#ffffff" stroke-opacity="0.22" />
+      <text x="397" y="20.5" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#ffd54a">3D Bip Assistant</text>
+
+      <rect x="482" y="0" width="146" height="32" rx="16" fill="#133327" stroke="#ffffff" stroke-opacity="0.22" />
+      <text x="555" y="20.5" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#d9f3ee">3 Mat Themes</text>
+    </g>
+  </g>
+
+  <!-- Right Side Tactile Desk Cards -->
+  <!-- Folder Card -->
+  <g transform="translate(815, 76) rotate(-3)" filter="url(#card-shadow)">
+    <rect x="0" y="16" width="210" height="140" rx="16" fill="#0f251d" stroke="#ffffff" stroke-opacity="0.22" />
+    <path d="M 16 16 L 82 16 Q 94 16 102 28 L 210 28 L 210 140 Q 210 156 194 156 L 16 156 Q 0 156 0 140 L 0 32 Q 0 16 16 16 Z" fill="#183b2e" />
+    <rect x="8" y="42" width="194" height="106" rx="12" fill="#f4f1ea" fill-opacity="0.95" />
+    <rect x="22" y="56" width="60" height="8" rx="4" fill="#ff5b36" />
+    <text x="22" y="92" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#16211c">Projects</text>
+    <text x="22" y="112" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#52615b">CrowdShield · Zigard</text>
+    <text x="22" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#52615b">DRISHTI · CareBridge · PRISM</text>
+  </g>
+
+  <!-- Yellow Sticky Note -->
+  <g transform="translate(972, 168) rotate(5)" filter="url(#note-shadow)">
+    <rect x="0" y="0" width="166" height="104" rx="10" fill="#ffd54a" />
+    <rect x="58" y="-6" width="50" height="13" rx="3" fill="#ffe899" fill-opacity="0.8" />
+    <text x="16" y="30" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1b1a17">SwapOS Features</text>
+    <text x="16" y="50" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#2c2920">• Fling letters &amp; toys</text>
+    <text x="16" y="67" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#2c2920">• 3D GitHub skyline</text>
+    <text x="16" y="84" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#2c2920">• Built-in zsh terminal</text>
+  </g>
+
+  <!-- Accent Stripe along bottom -->
+  <rect x="64" y="306" width="1072" height="4" rx="2" fill="url(#pill-accent)" fill-opacity="0.85" />
+</svg>
