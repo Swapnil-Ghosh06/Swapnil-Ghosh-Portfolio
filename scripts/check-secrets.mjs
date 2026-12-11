@@ -12,7 +12,8 @@ if (existsSync(".env.local"))
 
 const needles = [
   ...Object.entries(env)
-    .filter(([k, v]) => /KEY|SECRET|TOKEN/.test(k) && v && v.length >= 16)
+    // Host-set vars (Vercel, Turbo) hold public values like "NEXT_PUBLIC_VERCEL_", not secrets.
+    .filter(([k, v]) => /KEY|SECRET|TOKEN/.test(k) && !/^(VERCEL|TURBO|NX)_/.test(k) && v && v.length >= 16)
     .map(([k, v]) => [v, `the value of ${k}`]),
   // The Cloudinary setting holds its API secret between ":" and "@"; check the whole line and the secret alone.
   ...(env.CLOUDINARY_URL ? [[env.CLOUDINARY_URL, "the value of CLOUDINARY_URL"], [/:([^:@]+)@/.exec(env.CLOUDINARY_URL)?.[1] ?? env.CLOUDINARY_URL, "the Cloudinary API secret"]] : []),
