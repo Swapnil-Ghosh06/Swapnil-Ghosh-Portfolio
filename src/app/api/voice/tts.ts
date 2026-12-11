@@ -1,4 +1,5 @@
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
+import { quotaWait } from "../ask/pool.ts";
 
 /**
  * Bip's voice: Gemini text-to-speech (the Puck voice).
@@ -6,7 +7,9 @@ import { createHash, createHmac, timingSafeEqual } from "node:crypto";
  * No Next imports, so scripts/build-voice.mjs uses the same text and ids.
  */
 
+// Each model has its own daily quota per key, so both are used; both speak as Puck.
 export const TTS_MODELS = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"];
+// Bip's voice. Never change it: every stored clip and every live answer must sound like the same fox.
 const VOICE = "Puck";
 
 /** The part of an answer Bip says aloud: whole sentences up to about 700 characters, so long answers stay short to hear. */
@@ -36,8 +39,11 @@ export function verify(text: string, sig: unknown, secret: string): boolean {
   return a.length === b.length && timingSafeEqual(a, b);
 }
 
-/** One speech call. Returns the audio bytes and their type, or the HTTP status that failed (0: timeout or network). */
-export async function tts(text: string, key: string, model: string, signal: AbortSignal): Promise<{ audio: ArrayBuffer; type: string } | number> {
+/**
+ * One speech call. Returns the audio bytes and their type, or the HTTP status that failed (0: timeout or network) with
+ * how long Google said to wait.
+ */
+export async function tts(text: string, key: string, model: string, signal: AbortSignal): Promise<{ audio: ArrayBuffer; type: string } | { status: number; wait: number }> {
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": key },
@@ -51,9 +57,9 @@ export async function tts(text: string, key: string, model: string, signal: Abor
     signal,
     cache: "no-store",
   }).catch(() => null);
-  if (!res?.ok) return res?.status ?? 0;
+  if (!res?.ok) return { status: res?.status ?? 0, wait: res?.status === 429 ? quotaWait(await res.json().catch(() => null)) : 0 };
   const part = (await res.json().catch(() => null))?.candidates?.[0]?.content?.parts?.find((p: { inlineData?: unknown }) => p.inlineData)?.inlineData;
-  if (typeof part?.data !== "string") return 0;
+  if (typeof part?.data !== "string") return { status: 0, wait: 0 };
   const bytes = Buffer.from(part.data, "base64");
   // Older models send bare 24 kHz 16-bit PCM; give it a WAV header so browsers can play it.
   if (!String(part.mimeType).includes("wav")) return { audio: wav(bytes).buffer as ArrayBuffer, type: "audio/wav" };

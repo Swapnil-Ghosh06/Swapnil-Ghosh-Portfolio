@@ -13,5 +13,7 @@ test("CLOUDINARY_URL parsing and clip links", () => {
   assert.deepEqual(c, { key: "123", secret: "s3cr-et", name: "my-cloud" });
   assert.equal(clipUrl(c, "abc"), "https://res.cloudinary.com/my-cloud/video/upload/br_32k/bip/abc.mp3");
   assert.equal(cloud({}), null);
+  assert.equal(cloud({ CLOUDINARY_URL: "cloudinary://1:PASTE_SECRET_HERE@x" }), null);
+  assert.equal(cloud({ CLOUDINARY_URL: "cloudinary://<your_api_key>:<your_api_secret>@x" }), null);
   assert.equal(cloud({ CLOUDINARY_URL: "https://nope" }), null);
 });

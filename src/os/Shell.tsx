@@ -16,6 +16,8 @@ export const PAGES = [
   { href: "/", label: "Desk", icon: "desk" },
   { href: "/work", label: "Work", icon: "projects" },
   { href: "/about", label: "About", icon: "about" },
+  { href: "/updates", label: "Updates", icon: "updates" },
+  { href: "/blog", label: "Blog", icon: "blog" },
   { href: "/resume", label: "Résumé", icon: "resume" },
   { href: "/terminal", label: "Terminal", icon: "terminal" },
   { href: "/hi", label: "Say hi", icon: "contact" },
@@ -189,7 +191,7 @@ function MenuBar({ onSearch, path }: { onSearch: () => void; path: string }) {
         Swapnil Ghosh
       </Go>
       <nav className="bar__menu" aria-label="Main">
-        {PAGES.filter((p) => ["/work", "/about", "/hi"].includes(p.href)).map((p) => (
+        {PAGES.filter((p) => ["/work", "/about", "/updates", "/blog", "/hi"].includes(p.href)).map((p) => (
           <Go key={p.href} href={p.href} current={here(p.href)}>
             {p.label}
           </Go>

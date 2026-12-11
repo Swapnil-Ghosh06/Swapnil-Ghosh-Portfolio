@@ -246,7 +246,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     role: "AI Engine Lead · KSP Datathon 2026",
     summary:
       "An agentic assistant for Karnataka State Police: officers ask about crime data, FIRs and suspect networks by voice, in Kannada, Hindi or English.",
-    statusLabel: "Shortlisted",
+    statusLabel: "Grand finale",
     statusDate: "2026",
     setting: "Karnataka State Police Datathon · Hack2Skill",
     atAGlance: {
@@ -274,7 +274,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     ],
     technologies: "Gemini 2.5 Flash (function calling), Groq Llama 3.3 70B, QuickML RAG, Next.js, Zoho Catalyst, Web Speech API, Zia Translation",
     roleIntro: [
-      "I led the AI engine for our KSP Datathon 2026 entry, which was shortlisted.",
+      "I led the AI engine for our KSP Datathon 2026 entry, which made the grand finale.",
     ],
     contributions: [
       "Built the engine's structured response contract (response_text, visualization, emotion, urgency, follow-ups, language) that the UI, voice orb and text-to-speech all read from.",
@@ -741,13 +741,62 @@ export const SKILLS = [
 ];
 
 export const RECOGNITIONS = [
-  { event: "TechNova 2026 · Unstop × ESSPL", result: "3rd place, Championship Finals", project: "CrowdShield · Backend & AI Lead" },
-  { event: "Odoo Hackathon 2K26", result: "National-level finalist", project: "EcoSphere · Frontend Lead" },
-  { event: "Karnataka State Police Datathon 2026", result: "Shortlisted team", project: "DRISHTI · AI Engine Lead" },
+  { event: "TechNova 2026 · Unstop × ESSPL", result: "3rd place, national Championship Finals", project: "CrowdShield · Team Lead, Backend & AI" },
+  { event: "Pitch: Zero to One · CRCE, FET Jain", result: "1st place", project: "CareBridge · Team Lead" },
+  { event: "Odoo Hackathon 2K26", result: "National-level finalist, top 1% of 20,000+", project: "EcoSphere · Frontend Lead" },
+  { event: "Karnataka State Police Datathon 2026", result: "National grand finale", project: "DRISHTI · AI Engine Lead" },
   { event: "LOLgorithm 2026", result: "2nd place, cash prize", project: "Team AKATSUKI" },
   { event: "Vibeathon 2026 · Cognito Club", result: "4 deployed projects in 24 hours", project: "Team Defraud" },
+  { event: "Yugaantar Hackathon · Scaler School of Technology", result: "Zero-shot DOOM agent, 51.9% of unseen maps cleared", project: "Deep RL · team of 4" },
   { event: "Smart India Hackathon", result: "Selected participant", project: "THERMA (DRDO PS 26051) · UI/UX Lead" },
-  { event: "Manipal Hackathon 2026", result: "Participant", project: "PRISM, RippleGuard · Frontend Lead" },
+  { event: "Manipal Hackathon 2026", result: "Two builds shipped", project: "PRISM, RippleGuard · Frontend Lead" },
+];
+
+export type Post = {
+  /** The LinkedIn activity id: the post's link is built from it. */
+  id: string;
+  /** "YYYY-MM", when it was posted. */
+  on: string;
+  title: string;
+  what: string;
+  /** The result, when there was one: shown as a ribbon. */
+  tag?: string;
+  /** Photo links (all on Cloudinary, except a project screenshot from public/work). */
+  pics: string[];
+  /** Link to the post, for posts added from the site (built-in posts link by id). */
+  url?: string;
+  github?: string;
+};
+
+// Post photos live on Cloudinary (posts/static/<name>), not in the site's own files, so the repo doesn't grow with them.
+// Cloudinary sends each one at most 1200 px wide, in the lightest format the browser takes. The cloud name is public.
+const photo = (name: string) => `https://res.cloudinary.com/mnf9vihu/image/upload/c_limit,w_1200,q_auto,f_auto/posts/static/${name}`;
+const pics = (name: string, n: number) => Array.from({ length: n }, (_, i) => photo(`${name}-${i + 1}`));
+
+/** His 2026 run, from his own LinkedIn posts, newest first. Results here are the ones his posts and résumé state. */
+export const POSTS: Post[] = [
+  { id: "7534860116161048576", on: "2026-12", title: "Zigard: catching cloned voices", what: "His research preview for spotting AI-cloned voices on Hindi and Indian phone calls, from an XLS-R 300M speech model with a detection head he trained himself.", pics: ["/work/zigard.jpg"] },
+  { id: "7533015272182611968", on: "2026-11", title: "On the floor at WeAreDevelopers India", what: "Two days at BIEC with the industry's builders, a hands-on IBM Bob session, and a reunion with people he first met at the KSP Datathon finals.", pics: [photo("wad-0"), ...pics("wad", 3)] },
+  { id: "7531943150978826240", on: "2026-11", title: "An AI that plays DOOM on maps it's never seen", what: "Deep reinforcement learning at Yugaantar: an agent that navigates, fights and unlocks doors zero-shot, clearing 51.9% of 27 unseen maps at about 2–3 ms a step on one CPU thread.", tag: "51.9% zero-shot", pics: [photo("doom-0"), ...pics("doom", 4)] },
+  { id: "7530134950180782080", on: "2026-11", title: "Selected for Social Winter of Code, Season 7", what: "Open-source contributor for winter 2026–27, shipping into codebases that real communities depend on.", pics: pics("swoc", 1) },
+  { id: "7519768684291190785", on: "2026-10", title: "All 10 Google Cloud skill badges", what: "The full Learn with Communities track: Vertex AI Gemini, Vision and Speech APIs, IAM and deployment.", pics: pics("gcloud", 3) },
+  { id: "7516733419368751105", on: "2026-10", title: "Running the Turing Club auditions", what: "On the panel that picked the club's next generation, across tech and creative.", pics: pics("turing", 2) },
+  { id: "7516328355114369024", on: "2026-10", title: "1st place at CRCE's Pitch: Zero to One", what: "He led CareBridge, an explainable chronic-care triage platform, and the team took the top spot after defending it in front of the jury.", tag: "1st place", pics: pics("crce", 3) },
+  { id: "7515973485345681408", on: "2026-10", title: "Two builds at Manipal Hackathon", what: "Frontend lead on PRISM, a six-agent swarm that stress-tests startup ideas (229 passing backend tests), and on RippleGuard, a supply-chain blast-radius simulator.", pics: pics("manipal", 3) },
+  { id: "7506185397367119872", on: "2026-09", title: "Lead of GDG on Campus, FET Jain", what: "From member to lead in a few months, now running the campus developer community.", pics: pics("gdg", 1) },
+  { id: "7505815318028718080", on: "2026-09", title: "TechNova 2026 Championship Finals", what: "He led CrowdShield, an AI early-warning system for crowd crush with a live digital twin, all the way to the national finals in Bhubaneswar.", tag: "3rd place", pics: pics("technova", 4) },
+  { id: "7503594772582834176", on: "2026-09", title: "Odoo Hackathon national finals", what: "From 20,000+ registrations to the 24-hour finale at Odoo India HQ, shipping an ERP with an AI CFO copilot, GST compliance and a 3D showroom.", tag: "National finalist", pics: pics("odoo", 3) },
+  { id: "7496042274234228736", on: "2026-08", title: "DRISHTI at the KSP Datathon grand finale", what: "One of the final teams for the Karnataka State Police: bilingual Kannada–English voice AI and RAG over crime data, with Swapnil as the AI engineer.", tag: "Grand finale", pics: pics("ksp", 2) },
+  { id: "7490602488748957697", on: "2026-08", title: "Bengaluru India Nano 2026", what: "Where AI meets nanotech, semiconductors and deep-tech policy.", pics: pics("nano", 2) },
+  { id: "7488972476207603713", on: "2026-07", title: "Top 1% of 20,000+ at the Odoo qualifier", what: "8 hours, three people: EcoSphere, a real-time ESG platform with carbon tracking and a live leaderboard, earned the ticket to the finals.", tag: "Top 1%", pics: pics("odooq", 3) },
+  { id: "7485166680348712960", on: "2026-07", title: "GSoC meetup at Google Ananta", what: "An afternoon with Google Summer of Code contributors, hosted by GDG Bangalore.", pics: pics("gsoc", 3) },
+  { id: "7480645602226102272", on: "2026-06", title: "Launched RepoLens", what: "His solo browser extension for chatting with any GitHub repo, every answer cited to file and line. He used it to debug a real open-source repo days later.", pics: pics("repolens", 2) },
+  { id: "7473702243758813184", on: "2026-06", title: "Built PersonaNet", what: "Runs a policy question past 50 AI personas, maps the echo chambers they form, then drafts a full policy brief.", pics: [] },
+  { id: "7461233531860463616", on: "2026-05", title: "Full-stack workshop, shipped", what: "Three months of React, Node and MongoDB at FOSS Club, finished by deploying BrokeBoy end to end.", pics: pics("foss", 3) },
+  { id: "7451979279942254592", on: "2026-04", title: "A smarter traffic signal", what: "Logic-driven signals that cut average waiting by about 51% and ambulance delay by about 82% in simulation.", pics: pics("traffic", 2) },
+  { id: "7430854393270296576", on: "2026-02", title: "2nd place at LOLgorithm", what: "Anova Club's logic contest at Jain University, with a cash prize.", tag: "2nd place", pics: pics("lol", 3) },
+  { id: "7411817786059964416", on: "2025-12", title: "First internship, done", what: "Marketing research at LISTARIA.", pics: pics("listaria", 1) },
+  { id: "7374454747593965568", on: "2025-09", title: "On stage at Smart India Hackathon 2025", what: "Pitched his team's solution to the mentors and judges, in his first semester.", pics: pics("sih", 3) },
 ];
 
 export type Role = {

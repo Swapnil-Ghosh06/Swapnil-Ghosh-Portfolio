@@ -147,6 +147,30 @@ const APP: Record<string, React.ReactNode> = {
       <path d="m33 30 2.2 4.3 4.7.7-3.4 3.3.8 4.7-4.3-2.2-4.3 2.2.8-4.7-3.4-3.3 4.7-.7z" fill="#ff5b36" stroke="#fff" strokeWidth="1.6" strokeLinejoin="round" />
     </>
   ),
+  updates: (
+    <>
+      <rect width="48" height="48" rx="12" fill="#1f8f86" />
+      <g transform="rotate(-6 24 24)">
+        <rect x="9" y="11" width="22" height="25" rx="1.5" fill="#fff" />
+        <rect x="11.5" y="13.5" width="17" height="14" fill="#2b3440" />
+        <path d="M11.5 27.5 17 21l4 4 3-3 4.5 5.5z" fill="#f2eee6" />
+      </g>
+      <circle cx="33" cy="28" r="7.5" fill="#ffd54a" stroke="#fff" strokeWidth="1.8" />
+      <path d="M33 24.2v7.6M30.6 26.2l2.4-2" stroke="#7a5a00" strokeWidth="2" strokeLinecap="round" />
+      <path d="m29 34.5-1.8 6 3.2-1.4 1.8 2.8 1.2-6M37 34.5l1.8 6-3.2-1.4-1.8 2.8-1.2-6" fill="#ff5b36" />
+    </>
+  ),
+  blog: (
+    <>
+      <rect width="48" height="48" rx="12" fill="#3d4a5c" />
+      <g transform="rotate(-4 24 24)">
+        <rect x="10" y="9" width="24" height="30" rx="2" fill="#f7f3ea" />
+        <path d="M14.5 16h15M14.5 21h15M14.5 26h10" stroke="#9aa3ae" strokeWidth="2" strokeLinecap="round" />
+      </g>
+      <path d="m27 37 11-11 3.5 3.5-11 11L26 41z" fill="#ffd54a" stroke="#fff" strokeWidth="1.6" strokeLinejoin="round" />
+      <path d="m26 41 1-4 3 3z" fill="#2b3440" />
+    </>
+  ),
   terminal: (
     <>
       <rect width="48" height="48" rx="12" fill="#16191c" />

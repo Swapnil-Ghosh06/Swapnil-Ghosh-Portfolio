@@ -5,7 +5,8 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 /* ───────────────────────────── copy ───────────────────────────── */
 const COPY = {
-  placeholder: "Ask Bip anything about Swapnil…",
+  // Shorter on phones, where the bar is narrower (the bar only renders in the browser, so this can read the width).
+  placeholder: typeof window !== "undefined" && window.innerWidth <= 760 ? "Ask Bip about Swapnil…" : "Ask Bip anything about Swapnil…",
   labels: ["Bip is thinking", "Sniffing around", "Reading his notes", "Checking his projects", "Double-checking", "Almost there"],
   done: "Done",
   answerTitle: "Bip",
@@ -30,10 +31,12 @@ export interface MorphOrbProps {
 }
 
 /* ─────────────────────────── geometry ─────────────────────────── */
-const PILL_H = 46, BALL_SMALL = 46, ORB_D = 132, ORB_R = 66, CANVAS = 220;
+// Phones get a slimmer, narrower pill so it doesn't swallow the small screen. Read once: the bar is client-only.
+const PHONE = typeof window !== "undefined" && window.innerWidth <= 760;
+const PILL_H = PHONE ? 40 : 46, BALL_SMALL = PILL_H, ORB_D = 132, ORB_R = 66, CANVAS = 220;
 const CARD_H = 108;
 const FLY_D = 138;
-const pillW = () => Math.min(360, window.innerWidth - 48); // narrow enough to sit between the desktop widgets
+const pillW = () => (window.innerWidth <= 760 ? Math.min(300, window.innerWidth - 96) : Math.min(360, window.innerWidth - 48)); // between the desktop widgets; slimmer on phones
 const cardW = () => Math.min(420, window.innerWidth - 32);
 // Grows with the answer (14.5px text, 22px lines) under a one-line header, so the whole answer shows without scrolling;
 // only past what the screen can hold (leaving room for the question above and the dock below) does it scroll.

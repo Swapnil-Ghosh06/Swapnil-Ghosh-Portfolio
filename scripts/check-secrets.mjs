@@ -14,6 +14,8 @@ const needles = [
   ...Object.entries(env)
     .filter(([k, v]) => /KEY|SECRET|TOKEN/.test(k) && v && v.length >= 16)
     .map(([k, v]) => [v, `the value of ${k}`]),
+  // The Cloudinary setting holds its API secret between ":" and "@"; check the whole line and the secret alone.
+  ...(env.CLOUDINARY_URL ? [[env.CLOUDINARY_URL, "the value of CLOUDINARY_URL"], [/:([^:@]+)@/.exec(env.CLOUDINARY_URL)?.[1] ?? env.CLOUDINARY_URL, "the Cloudinary API secret"]] : []),
   ["GEMINI_API_KEY", "a Gemini key name"],
   ["generativelanguage.googleapis.com", "the Gemini endpoint"],
   ["[only if asked]", "the assistant's knowledge text"],

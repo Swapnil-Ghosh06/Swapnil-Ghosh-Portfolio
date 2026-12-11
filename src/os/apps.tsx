@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { ViewTransition, useState, useSyncExternalStore } from "react";
+import { ViewTransition, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import {
   CASE_STUDIES,
   EXPERIENCE,
   OTHER_WORK,
+  POSTS,
   PROFILE,
   RECOGNITIONS,
   SKILLS,
@@ -27,6 +28,9 @@ import { Terminal } from "./Terminal";
 import { Timeline } from "./Timeline";
 import { Postcard } from "./Postcard";
 import { FACES } from "./faces";
+import { monthLabel } from "./months";
+import { BLOG, readMinutes, type BlogPost } from "@/data/blog";
+import type { MediumItem } from "@/app/api/blog/medium";
 
 export const useMusic = () =>
   useSyncExternalStore(music.subscribe, music.getState, music.getState);
@@ -176,7 +180,7 @@ export function AboutPage({
 
         <div className="about__cols">
           <section>
-            <h2 className="h2">Rooms I&rsquo;ve competed in</h2>
+            <h2 className="h2">The 2026 run</h2>
             <ul className="list">
               {RECOGNITIONS.map((r) => (
                 <li key={r.event}>
@@ -202,6 +206,30 @@ export function AboutPage({
             </dl>
           </section>
         </div>
+
+        <section className="hl">
+          <div className="hl__head">
+            <h2 className="h2">Highlights of 2026</h2>
+            <Go href="/updates" className="hl__all">
+              Every update, with photos
+            </Go>
+          </div>
+          <ul className="hl__row">
+            {POSTS.filter((p) => p.tag && p.pics.length).slice(0, 6).map((p, i) => (
+              <li key={p.id} style={{ "--r": `${[-2, 1.5, -1, 2, -1.5, 1][i]}deg` } as React.CSSProperties}>
+                <Go href="/updates" className="hl__card">
+                  <span className="hl__pic">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={p.pics[0]} alt="" loading="lazy" />
+                    <span className="ribbon">{p.tag}</span>
+                  </span>
+                  <strong>{p.title}</strong>
+                  <small>{monthLabel(p.on)}</small>
+                </Go>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </Sheet>
   );
@@ -647,6 +675,535 @@ export function HiPage() {
           <Postcard />
         </div>
       </StickerTrail>
+    </Sheet>
+  );
+}
+
+const TILT = [-1.6, 1.2, -0.8, 1.8, -1.2, 0.9, -2, 1.4];
+type AnyPost = (typeof POSTS)[number];
+const postLink = (p: AnyPost) => p.url ?? (/^\d+$/.test(p.id) ? `https://www.linkedin.com/feed/update/urn:li:activity:${p.id}/` : undefined);
+
+/** One post pinned to the mat: tap the photo for the next one. */
+function PostCard({ p, i, onDelete }: { p: AnyPost; i: number; onDelete?: () => void }) {
+  const [n, setN] = useState(0);
+  const many = p.pics.length > 1;
+  const link = postLink(p);
+  return (
+    <li className={`pin${p.tag ? " pin--win" : ""}`} style={{ "--r": `${TILT[i % TILT.length]}deg` } as React.CSSProperties}>
+      {p.pics.length ? (
+        <button
+          type="button"
+          className="pin__pic"
+          onClick={() => setN((n + 1) % p.pics.length)}
+          disabled={!many}
+          aria-label={many ? `Photo ${n + 1} of ${p.pics.length}. Show the next photo` : undefined}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img key={p.pics[n]} src={p.pics[n]} alt={`From the post: ${p.title}`} loading={i < 3 ? "eager" : "lazy"} />
+          {p.tag && <span className="ribbon">{p.tag}</span>}
+          {many && (
+            <span className="pin__count" aria-hidden="true">
+              {n + 1}/{p.pics.length}
+            </span>
+          )}
+        </button>
+      ) : (
+        <div className="pin__poster" aria-hidden="true">
+          {p.title}
+        </div>
+      )}
+      <div className="pin__text">
+        <time dateTime={p.on}>{monthLabel(p.on)}</time>
+        <strong>{p.title}</strong>
+        {p.what && <p>{p.what}</p>}
+        <span className="pin__links">
+          {link && (
+            <a href={link} target="_blank" rel="noopener noreferrer">
+              Read the post
+            </a>
+          )}
+          {p.github && (
+            <a href={p.github} target="_blank" rel="noopener noreferrer">
+              See the code
+            </a>
+          )}
+          {onDelete && (
+            <button type="button" className="pin__del" onClick={onDelete}>
+              Delete
+            </button>
+          )}
+        </span>
+      </div>
+    </li>
+  );
+}
+
+const SCORE = [
+  { big: "1st", small: "CRCE Pitch: Zero to One" },
+  { big: "2nd", small: "LOLgorithm" },
+  { big: "3rd", small: "TechNova Championship Finals" },
+  { big: "Top 1%", small: "of 20,000+ at Odoo Hackathon" },
+  { big: "3", small: "national finals in one year" },
+];
+
+/** Shrinks a photo to 1600 px on its longest side as a JPEG: small enough to upload, and the location data is gone. */
+async function shrink(file: File): Promise<Blob> {
+  const bmp = await createImageBitmap(file);
+  const s = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+  const cv = document.createElement("canvas");
+  cv.width = Math.round(bmp.width * s);
+  cv.height = Math.round(bmp.height * s);
+  cv.getContext("2d")!.drawImage(bmp, 0, 0, cv.width, cv.height);
+  return new Promise((ok, no) => cv.toBlob((b) => (b ? ok(b) : no(new Error("shrink"))), "image/jpeg", 0.85));
+}
+
+/** The owner's "new post" form: photos, a title, a line about it, an optional result, and LinkedIn / GitHub links. */
+function Composer({ onClose, onPosted }: { onClose: () => void; onPosted: (p: AnyPost) => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  const [files, setFiles] = useState<{ blob: Blob; url: string }[]>([]);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  useEffect(() => {
+    ref.current?.showModal();
+  }, []);
+  useEffect(() => () => files.forEach((f) => URL.revokeObjectURL(f.url)), [files]);
+
+  const pick = async (list: FileList | null) => {
+    setErr("");
+    try {
+      const picked = await Promise.all([...(list ?? [])].slice(0, 4 - files.length).map(shrink));
+      setFiles([...files, ...picked.map((blob) => ({ blob, url: URL.createObjectURL(blob) }))]);
+    } catch {
+      setErr("That photo couldn't be read. Try a JPEG or PNG.");
+    }
+  };
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setBusy(true);
+    setErr("");
+    const form = new FormData(e.currentTarget);
+    form.delete("pick");
+    files.forEach((f, i) => form.append("photo", f.blob, `photo-${i}.jpg`));
+    const res = await fetch("/api/posts", { method: "POST", body: form }).catch(() => null);
+    const body = await res?.json().catch(() => null);
+    setBusy(false);
+    if (res?.ok && body?.post) onPosted(body.post);
+    else setErr(body?.error ?? "Couldn't post. Check your connection.");
+  };
+
+  return (
+    <dialog ref={ref} className="compose" onClose={onClose} aria-labelledby="compose-title">
+      <form onSubmit={submit}>
+        <h2 id="compose-title">New post</h2>
+        <div className="compose__pics">
+          {files.map((f, i) => (
+            <span key={f.url} className="compose__thumb">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={f.url} alt={`Photo ${i + 1}`} />
+              <button type="button" onClick={() => setFiles(files.filter((x) => x !== f))} aria-label={`Remove photo ${i + 1}`}>
+                ×
+              </button>
+            </span>
+          ))}
+          {files.length < 4 && (
+            <label className="compose__add">
+              <input name="pick" type="file" accept="image/jpeg,image/png,image/webp" multiple onChange={(e) => pick(e.target.files)} />
+              <span>+ Photos</span>
+            </label>
+          )}
+        </div>
+        <label>
+          Title
+          <input name="title" required maxLength={90} placeholder="1st place at …" />
+        </label>
+        <label>
+          What happened
+          <textarea name="what" maxLength={320} rows={3} placeholder="One or two lines about it" />
+        </label>
+        <label>
+          Result ribbon <small>optional</small>
+          <input name="tag" maxLength={24} placeholder="Finalist, 1st place …" />
+        </label>
+        <label>
+          LinkedIn post link <small>optional</small>
+          <input name="url" type="url" placeholder="https://www.linkedin.com/posts/…" />
+        </label>
+        <label>
+          GitHub link <small>optional</small>
+          <input name="github" type="url" placeholder="https://github.com/…" />
+        </label>
+        {err && (
+          <p className="compose__err" role="alert">
+            {err}
+          </p>
+        )}
+        <div className="row">
+          <button type="button" className="btn btn--ghost" onClick={() => ref.current?.close()}>
+            Cancel
+          </button>
+          <button className="btn" disabled={busy}>
+            {busy ? "Posting…" : "Post"}
+          </button>
+        </div>
+      </form>
+    </dialog>
+  );
+}
+
+export function UpdatesPage() {
+  const { toast } = useOS();
+  const [mine, setMine] = useState<AnyPost[]>([]);
+  const [owner, setOwner] = useState(false);
+  const [composing, setComposing] = useState(false);
+  useEffect(() => {
+    fetch("/api/posts", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((b) => {
+        if (Array.isArray(b?.posts)) setMine(b.posts);
+        setOwner(b?.owner === true);
+      })
+      .catch(() => {});
+  }, []);
+  // Newest month first; within a month, the posts added from the site come first.
+  const all = [...mine, ...POSTS].sort((a, b) => b.on.localeCompare(a.on));
+  const remove = async (id: string) => {
+    if (!confirm("Delete this post?")) return;
+    const res = await fetch("/api/posts", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id }) }).catch(() => null);
+    if (res?.ok) setMine((m) => m.filter((p) => p.id !== id)), toast("Post deleted.");
+    else toast("Couldn't delete it. Try again.");
+  };
+  const signOut = async () => {
+    await fetch("/api/owner", { method: "DELETE" }).catch(() => null);
+    setOwner(false);
+  };
+  return (
+    <Sheet title="Updates">
+      <div className="upd">
+        <header className="upd__top">
+          <h1 className="about__name">One room after another.</h1>
+          <p className="lede">
+            2026 so far: three national finals, a podium in every colour, and something new shipped almost every month.
+            Straight from my LinkedIn, newest first. There&rsquo;s more on the way.
+          </p>
+          <ul className="score" aria-label="2026 results">
+            {SCORE.map((s) => (
+              <li key={s.small}>
+                <strong>{s.big}</strong>
+                <span>{s.small}</span>
+              </li>
+            ))}
+          </ul>
+        </header>
+        <ol className="wall">
+          {all.map((p, i) => (
+            <PostCard key={p.id} p={p} i={i} onDelete={owner && mine.includes(p) ? () => remove(p.id) : undefined} />
+          ))}
+        </ol>
+        <p className="upd__more">
+          <a className="btn btn--ghost" href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer">
+            Follow along on LinkedIn
+          </a>
+          {owner && (
+            <button type="button" className="btn btn--ghost" onClick={signOut}>
+              Sign out
+            </button>
+          )}
+        </p>
+      </div>
+      {owner && (
+        <button type="button" className="upd__add" onClick={() => setComposing(true)} aria-label="Add a post">
+          +
+        </button>
+      )}
+      {composing && (
+        <Composer
+          onClose={() => setComposing(false)}
+          onPosted={(p) => {
+            setMine((m) => [p, ...m]);
+            setComposing(false);
+            toast("Posted!");
+          }}
+        />
+      )}
+    </Sheet>
+  );
+}
+
+const dayLabel = (on: string) =>
+  new Date(`${on}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+
+/** A post body as plain React text: "## " blocks are headings, blocks of "- " lines are lists. Never parsed as HTML. */
+function Prose({ body }: { body: string[] }) {
+  return (
+    <>
+      {body.map((b, i) =>
+        b.startsWith("## ") ? (
+          <h2 key={i}>{b.slice(3)}</h2>
+        ) : b.split("\n").every((l) => l.startsWith("- ")) ? (
+          <ul key={i}>
+            {b.split("\n").map((l, j) => (
+              <li key={j}>{l.slice(2)}</li>
+            ))}
+          </ul>
+        ) : (
+          <p key={i}>{b}</p>
+        ),
+      )}
+    </>
+  );
+}
+
+/** The owner's "new blog post" form. Paragraphs are separated by a blank line; "## " starts a heading, "- " a list item. */
+function BlogComposer({ onClose, onPosted }: { onClose: () => void; onPosted: (p: BlogPost) => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  const [cover, setCover] = useState<{ blob: Blob; url: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  useEffect(() => {
+    ref.current?.showModal();
+  }, []);
+  useEffect(() => () => void (cover && URL.revokeObjectURL(cover.url)), [cover]);
+  const pick = async (f: File | undefined) => {
+    if (!f) return;
+    try {
+      const blob = await shrink(f);
+      setCover({ blob, url: URL.createObjectURL(blob) });
+    } catch {
+      setErr("That photo couldn't be read. Try a JPEG or PNG.");
+    }
+  };
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setBusy(true);
+    setErr("");
+    const form = new FormData(e.currentTarget);
+    form.delete("pick");
+    if (cover) form.append("cover", cover.blob, "cover.jpg");
+    const res = await fetch("/api/blog", { method: "POST", body: form }).catch(() => null);
+    const body = await res?.json().catch(() => null);
+    setBusy(false);
+    if (res?.ok && body?.post) onPosted(body.post);
+    else setErr(body?.error ?? "Couldn't publish. Check your connection.");
+  };
+  return (
+    <dialog ref={ref} className="compose" onClose={onClose} aria-labelledby="blog-compose-title">
+      <form onSubmit={submit}>
+        <h2 id="blog-compose-title">New blog post</h2>
+        <div className="compose__pics">
+          {cover ? (
+            <span className="compose__thumb">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={cover.url} alt="Cover" />
+              <button type="button" onClick={() => setCover(null)} aria-label="Remove cover">
+                ×
+              </button>
+            </span>
+          ) : (
+            <label className="compose__add">
+              <input name="pick" type="file" accept="image/jpeg,image/png,image/webp" onChange={(e) => pick(e.target.files?.[0])} />
+              <span>+ Cover</span>
+            </label>
+          )}
+        </div>
+        <label>
+          Title
+          <input name="title" required maxLength={120} />
+        </label>
+        <label>
+          Summary <small>optional, one or two lines</small>
+          <input name="summary" maxLength={300} />
+        </label>
+        <label>
+          Tags <small>optional, comma separated</small>
+          <input name="tags" maxLength={120} placeholder="Hackathons, AI" />
+        </label>
+        <label>
+          Post <small>blank line between paragraphs, “## ” for a heading, “- ” for a list</small>
+          <textarea name="body" required maxLength={20000} rows={12} />
+        </label>
+        {err && (
+          <p className="compose__err" role="alert">
+            {err}
+          </p>
+        )}
+        <div className="row">
+          <button type="button" className="btn btn--ghost" onClick={() => ref.current?.close()}>
+            Cancel
+          </button>
+          <button className="btn" disabled={busy}>
+            {busy ? "Publishing…" : "Publish"}
+          </button>
+        </div>
+      </form>
+    </dialog>
+  );
+}
+
+/** /blog: posts written here (built in, plus ones the owner publishes from the site) and the latest from Medium. */
+export function BlogPage({ medium, mediumUrl }: { medium: MediumItem[]; mediumUrl?: string }) {
+  const { toast } = useOS();
+  const [mine, setMine] = useState<BlogPost[]>([]);
+  const [owner, setOwner] = useState(false);
+  const [composing, setComposing] = useState(false);
+  useEffect(() => {
+    fetch("/api/blog", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((b) => {
+        if (Array.isArray(b?.posts)) setMine(b.posts);
+        setOwner(b?.owner === true);
+      })
+      .catch(() => {});
+  }, []);
+  const all = [...mine, ...BLOG].sort((a, b) => b.on.localeCompare(a.on));
+  const remove = async (slug: string) => {
+    if (!confirm("Delete this post?")) return;
+    const res = await fetch("/api/blog", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ slug }) }).catch(() => null);
+    if (res?.ok) setMine((m) => m.filter((p) => p.slug !== slug)), toast("Post deleted.");
+    else toast("Couldn't delete it. Try again.");
+  };
+  return (
+    <Sheet title="Blog">
+      <div className="blog">
+        <header className="blog__top">
+          <h1 className="about__name">Notes from the build.</h1>
+          <p className="lede">What I learned shipping things in 2026: hackathon finals, AI systems that have to explain themselves, and the bugs in between.</p>
+        </header>
+        <ol className="blog__list">
+          {all.map((p) => (
+            <li key={p.slug} className="blog__item">
+              <Go href={`/blog/${p.slug}`} className="blog__link">
+                <span className="blog__meta">
+                  {dayLabel(p.on)} · {readMinutes(p.body)} min read
+                </span>
+                <strong>{p.title}</strong>
+                <span className="blog__sum">{p.summary}</span>
+                {p.tags.length > 0 && (
+                  <span className="blog__tags">
+                    {p.tags.map((t) => (
+                      <span key={t}>{t}</span>
+                    ))}
+                  </span>
+                )}
+              </Go>
+              {owner && mine.includes(p) && (
+                <button type="button" className="pin__del" onClick={() => remove(p.slug)}>
+                  Delete
+                </button>
+              )}
+            </li>
+          ))}
+        </ol>
+        {medium.length > 0 && (
+          <section className="blog__medium" aria-labelledby="medium-h">
+            <h2 id="medium-h" className="h2">
+              On Medium
+            </h2>
+            <ol className="blog__list">
+              {medium.map((m) => (
+                <li key={m.url} className="blog__item">
+                  <a className="blog__link" href={m.url} target="_blank" rel="noopener noreferrer">
+                    <span className="blog__meta">{m.on ? dayLabel(m.on) : "Medium"} · opens on Medium</span>
+                    <strong>{m.title}</strong>
+                    {m.summary && <span className="blog__sum">{m.summary}</span>}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+        {mediumUrl && (
+          <p className="upd__more">
+            <a className="btn btn--ghost" href={mediumUrl} target="_blank" rel="noopener noreferrer">
+              Follow on Medium
+            </a>
+          </p>
+        )}
+      </div>
+      {owner && (
+        <button type="button" className="upd__add" onClick={() => setComposing(true)} aria-label="Write a blog post">
+          +
+        </button>
+      )}
+      {composing && (
+        <BlogComposer
+          onClose={() => setComposing(false)}
+          onPosted={(p) => {
+            setMine((m) => [p, ...m]);
+            setComposing(false);
+            toast("Published!");
+          }}
+        />
+      )}
+    </Sheet>
+  );
+}
+
+/** One blog post, in a narrow reading column. */
+export function BlogArticle({ post }: { post: BlogPost }) {
+  return (
+    <Sheet title="Blog">
+      <article className="read">
+        <Go href="/blog" className="read__back">
+          All posts
+        </Go>
+        <p className="blog__meta">
+          {dayLabel(post.on)} · {readMinutes(post.body)} min read
+        </p>
+        <h1 className="read__title">{post.title}</h1>
+        <p className="lede">{post.summary}</p>
+        {post.cover && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className="read__cover" src={post.cover} alt="" />
+        )}
+        <Prose body={post.body} />
+        {post.tags.length > 0 && (
+          <p className="blog__tags">
+            {post.tags.map((t) => (
+              <span key={t}>{t}</span>
+            ))}
+          </p>
+        )}
+      </article>
+    </Sheet>
+  );
+}
+
+/** Owner sign-in (/owner, not linked anywhere). Visitors never see the + button on /updates. */
+export function OwnerPage() {
+  const { go } = useOS();
+  const [err, setErr] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [show, setShow] = useState(false);
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setBusy(true);
+    const password = new FormData(e.currentTarget).get("password");
+    const res = await fetch("/api/owner", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ password }) }).catch(() => null);
+    const body = await res?.json().catch(() => null);
+    setBusy(false);
+    if (res?.ok) go("/updates");
+    else setErr(body?.error ?? "Couldn't sign in.");
+  };
+  return (
+    <Sheet title="Owner">
+      <form className="owner" onSubmit={submit}>
+        <h1 className="h2">Sign in to post</h1>
+        <label htmlFor="owner-pw">Password</label>
+        <div className="owner__pw">
+          <input id="owner-pw" name="password" type={show ? "text" : "password"} autoComplete="current-password" required />
+          <button type="button" onClick={() => setShow(!show)} aria-pressed={show} aria-controls="owner-pw">
+            {show ? "Hide" : "Show"}
+          </button>
+        </div>
+        {err && (
+          <p className="compose__err" role="alert">
+            {err}
+          </p>
+        )}
+        <button className="btn" disabled={busy}>
+          {busy ? "Checking…" : "Sign in"}
+        </button>
+      </form>
     </Sheet>
   );
 }

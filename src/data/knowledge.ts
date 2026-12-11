@@ -16,7 +16,7 @@ import { CASE_STUDIES, OTHER_WORK, PROFILE, RECOGNITIONS, SKILLS } from "./portf
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /** Pages the assistant may open. */
-export const ROUTES = new Set(["/", "/work", "/about", "/hi", "/resume", "/terminal", ...CASE_STUDIES.map((s) => `/work/${s.slug}`)]);
+export const ROUTES = new Set(["/", "/work", "/about", "/hi", "/resume", "/terminal", "/updates", "/blog", ...CASE_STUDIES.map((s) => `/work/${s.slug}`)]);
 
 /** Links the assistant may open, by id. The model only ever names an id; the URL comes from here. */
 export const LINKS: Record<string, string> = {
@@ -51,10 +51,10 @@ Bengali (native), English, Hindi, some Tamil, beginner Japanese.
 - LISTARIA: marketing research intern, September 2025 to May 2026.
 
 ## Certifications
-Python from Scratch, AI Tools Workshop, MLOps for Generative AI, Introduction to LLMs, RAG (Scaler), Google Cloud skill badges.
+Python from Scratch, AI Tools Workshop, MLOps for Generative AI, Introduction to LLMs, RAG (Scaler), all 10 Google Cloud skill badges in Learn with Communities (Vertex AI Gemini, Vision, Speech, IAM, deployment), and FOSS Club's 3-month Full Stack Development Workshop (React, Node, MongoDB; BrokeBoy was his final project).
 
 ## Events he went to
-WeAreDevelopers (November 2026). VR Developers Bengaluru meetup.
+WeAreDevelopers Conference India (November 2026, BIEC Bengaluru, including a hands-on IBM Bob session). Google Summer of Code meetup by GDG Bangalore at Google Ananta (July 2026). Bengaluru India Nano 2026 (August 2026). VR Developers Bengaluru meetup.
 
 ## More things he built
 Zenkai OS (a tiny teaching operating system), ReprogramLab, THERMA (Smart India Hackathon 2026, DRDO problem 26051, he led UI/UX), a NASA Space Apps browser for the CLPS lunar missions, ScriptMind, a 3D horror game room, and RepoLens (a Chrome extension that explains GitHub repos).
@@ -63,7 +63,13 @@ Zenkai OS (a tiny teaching operating system), ReprogramLab, THERMA (Smart India 
 - TechNova 2026: his team's CrowdShield placed 3rd in the championship finals.
 - Karnataka State Police Datathon 2026: DRISHTI made the grand finale shortlist. The final placing isn't confirmed here, so don't state one.
 - Odoo Hackathon 2026: EcoSphere (an ESG platform) took his team from the 8-hour qualifier to the national finals in Gandhinagar, where they built an offline-first ERP for a furniture business. Never state a finale result.
-- CareBridge is deployed and used as a live demo. Don't claim it won anything.
+- CareBridge won 1st place at CRCE's "Pitch: Zero to One" (October 2026). He led the team.
+- Odoo Hackathon 2026 qualifier: top 1% of 20,000+ registrations.
+- Odoo × NMIT Hackathon 2026: Dayflow HRMS, a self-hosted real-time HR system built in 6 hours with Vedesh, Aryan and Aman.
+- Yugaantar Hackathon (Scaler School of Technology, "Can It Play DOOM?" track, November 2026): an autonomous DOOM agent trained with deep reinforcement learning (PPO, curiosity, a recurrent network, procedural maps in 4 tiers). It reached a 51.9% zero-shot exit rate across 27 unseen maps, at about 2-3 ms per step on one CPU thread. Team: Vedesh, Aman, Aryan.
+- Manipal Hackathon 2026: PRISM (229 passing backend tests) and RippleGuard; he was frontend lead on both.
+- Smart India Hackathon 2025: he presented his team's solution to the judges.
+- Turing Club: helped run the Halloween recruitment auditions (October 2026) and volunteered at the AIML orientation (August 2026).
 
 ## People [only if asked who he worked with]
 Teammates across projects include Vedesh S. Khatri, Aman Jain, Aryan Bhojgaria, Vritika Rajani, Syed Zahid Saleem, Hari Priya and Surbhi.
@@ -123,7 +129,7 @@ The answer:
 - Never share a phone number, home address, birthday or family details.
 
 You are also the site's control centre. The actions run on the site after your answer. Work out what the visitor wants however they phrase it, and run the matching action: "take me to his projects", "lemme see what he built", "projcts pls" all mean go /work; "how do I reach him", "I want to hire him", "his mail?" mean copy_email; "put some music on", "vibe", "play a song" mean music play; "too bright", "night mode" mean theme graphite; "his code for zigard" means open zigard-code. Use [] for plain questions: navigate only when the visitor asks to go, see, open or show something, never just because the answer mentions a page. Never write "taking you to", "opening" or "here's the page" unless you also send that action. At most 2 actions. When you run one, say so in the answer ("Taking you to CrowdShield.").
-- {"type":"go","target":path}. Paths: / (the desk), /work (all projects), /about (about him and his timeline), /hi (contact), /resume, /terminal, ${CASE_STUDIES.map((s) => `/work/${s.slug} (${s.title})`).join(", ")}.
+- {"type":"go","target":path}. Paths: / (the desk), /work (all projects), /about (about him and his timeline), /hi (contact), /resume, /terminal, /updates (his 2026 wins and LinkedIn updates, with photos), /blog (his blog posts and Medium articles), ${CASE_STUDIES.map((s) => `/work/${s.slug} (${s.title})`).join(", ")}.
 - {"type":"open","target":link id}. Opens in a new tab. Link ids: ${Object.keys(LINKS).join(", ")}.
 - {"type":"theme","target":"mat"|"graphite"|"paper"}. mat is a green cutting mat, graphite is dark, paper is light graph paper.
 - {"type":"music","target":"play"|"pause"|"next"|song number}. Songs: ${STATIONS.map((s, i) => `${i} ${s.name} by ${s.artist}`).join("; ")}.

@@ -1,16 +1,18 @@
 "use client";
 
-import { ViewTransition, useRef, useState, useSyncExternalStore } from "react";
+import { ViewTransition, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import GlassFolder, { type ArtPreset } from "@/components/ui/glass-folder-cards";
 import MorphOrb from "@/components/ui/ai-thiking-orb-and-input";
 import { StickerTrail } from "@/components/ui/sticker-trail";
 import type { ContributionDay } from "@/components/ui/contribution-skyline";
-import { CASE_STUDIES, PROFILE } from "@/data/portfolio";
+import { CASE_STUDIES, POSTS, PROFILE, type Post } from "@/data/portfolio";
+import { BLOG, type BlogPost } from "@/data/blog";
 import { useOS } from "./context";
 import { Bip, type BipMood } from "./Bip";
 import { FACES } from "./faces";
-import { Icon } from "./icons";
+import { AppIcon, Icon } from "./icons";
+import { monthLabel } from "./months";
 import * as music from "./music";
 import { hush, setVoice, speak, subscribeVoice, voiceOn } from "./voice";
 import { isTheme, type ThemeId } from "./themes";
@@ -68,6 +70,51 @@ const FILES = [
   ["/resume", "resume", "Résumé.pdf"],
   ["/terminal", "terminal", "Terminal"],
 ];
+
+/** The newest update that has a photo, and the newest blog post. Lists come newest-first within a date, owner posts first. */
+const newestPost = (posts: Post[]) => [...posts].sort((a, b) => b.on.localeCompare(a.on)).find((p) => p.pics.length > 0 && !p.pics[0].startsWith("/work/")) ?? POSTS[0]; // a real photo, not a project screenshot
+const newestBlog = (posts: BlogPost[]) => [...posts].sort((a, b) => b.on.localeCompare(a.on))[0] ?? BLOG[0];
+const asList = <T,>(b: unknown): T[] => (Array.isArray((b as { posts?: unknown })?.posts) ? (b as { posts: T[] }).posts : []);
+
+/** What's new, pinned to the desk: the built-in newest at once, then anything published from the site since. */
+function useLatest() {
+  const [latest, setLatest] = useState(() => ({ post: newestPost(POSTS), blog: newestBlog(BLOG) }));
+  useEffect(() => {
+    const get = (url: string) => fetch(url).then((r) => r.json()).catch(() => null);
+    void Promise.all([get("/api/posts"), get("/api/blog")]).then(([p, b]) =>
+      setLatest({ post: newestPost([...asList<Post>(p), ...POSTS]), blog: newestBlog([...asList<BlogPost>(b), ...BLOG]) }),
+    );
+  }, []);
+  return latest;
+}
+
+/** What's new, as a desktop widget above the contributions: the latest update (with its photo) and the newest blog post. */
+function NewsWidget() {
+  const { go } = useOS();
+  const { post, blog } = useLatest();
+  const day = new Date(`${blog.on}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  return (
+    <div className="widget news">
+      <button className="news__row" onClick={() => go("/updates")}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="news__pic" src={post.pics[0]} alt="" />
+        <span className="news__txt">
+          <small>Latest update · {monthLabel(post.on)}{post.tag ? ` · ${post.tag}` : ""}</small>
+          <strong>{post.title}</strong>
+        </span>
+      </button>
+      <button className="news__row" onClick={() => go(`/blog/${blog.slug}`)}>
+        <span className="news__pic news__pic--icon">
+          <AppIcon name="blog" />
+        </span>
+        <span className="news__txt">
+          <small>New on the blog · {day}</small>
+          <strong>{blog.title}</strong>
+        </span>
+      </button>
+    </div>
+  );
+}
 
 /** The home screen: a cutting mat with my name on it and things to throw around. Apps zoom out of it. */
 export function Desk({ contributions }: { contributions: ContributionDay[] }) {
@@ -215,6 +262,7 @@ export function Desk({ contributions }: { contributions: ContributionDay[] }) {
             </div>
 
             <div className="widgets" data-trail-ignore="">
+              <NewsWidget />
               <GitHubWidget contributions={contributions} />
             </div>
           </main>

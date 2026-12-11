@@ -30,6 +30,9 @@ const { PROJECTS, QUICK, BLOCKED, OFFLINE, summaryLine, shortVersion } = await a
 const { quick, knows } = await at("src/app/api/ask/quick.ts");
 const { TTS_MODELS, tts, voiceId } = await at("src/app/api/voice/tts.ts");
 const { cloud, stored, upload } = await at("src/app/api/voice/store.ts");
+const { createPool } = await at("src/app/api/ask/pool.ts");
+const { PERFORM_PROMPT, faithful } = await at("src/app/api/voice/perform.ts");
+const DRY = process.argv.includes("--dry"); // print the performed lines, record nothing
 
 const env = Object.fromEntries(
   readFileSync(new URL(".env.local", root), "utf8")
@@ -63,10 +66,39 @@ const answers = new Set([
 const dir = new URL("public/voice/", root);
 mkdirSync(dir, { recursive: true });
 const mp3 = (wav, out) => execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", wav, "-ac", "1", "-b:a", "32k", fileURLToPath(out)]);
-const ids = [];
-const retry = []; // voiced but not uploaded: kept locally so the next run uploads it without voicing again
-let k = 0;
+const ids = []; // clips in Cloudinary
+const local = []; // clips in public/voice // voiced but not uploaded: kept locally so the next run uploads it without voicing again
+// Every model+key pair has its own daily quota; a pair that runs out rests until the reset and isn't asked again.
+const pool = createPool();
+const pairs = TTS_MODELS.flatMap((m) => keys.map((key) => `${m} ${key}`));
 let voiced = 0;
+
+// The line as Bip performs it (see perform.ts). Up to 3 tries for a rewrite that keeps every fact; else the line itself.
+const textPool = createPool();
+const REACTIONS = ["none", "Ooh", "Oh!", "Hehe", "none", "Ta-da", "Psst", "Wow", "none", "Aha"];
+let nth = 0;
+async function perform(line) {
+  const hint = REACTIONS[nth++ % REACTIONS.length];
+  for (const tried = new Set(); tried.size < 3; ) {
+    const key = textPool.pick(keys, tried);
+    if (!key) break;
+    tried.add(key);
+    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify({ systemInstruction: { parts: [{ text: PERFORM_PROMPT }] }, contents: [{ parts: [{ text: `Suggested reaction: ${hint}\nLine: ${line}` }] }], generationConfig: { temperature: 0.9, maxOutputTokens: 400, thinkingConfig: { thinkingLevel: "minimal" } } }),
+      signal: AbortSignal.timeout(15_000),
+    }).catch(() => null);
+    if (!res?.ok) {
+      textPool.fail(key, res?.status ?? 0);
+      continue;
+    }
+    textPool.ok(key, 1);
+    const out = (await res.json()).candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("").trim().replace(/^"|"$/g, "");
+    if (faithful(line, out)) return out;
+  }
+  return line;
+}
 for (const text of answers) {
   const id = voiceId(text);
   const file = new URL(`${id}.mp3`, dir);
@@ -75,11 +107,22 @@ for (const text of answers) {
     continue;
   }
   if (!existsSync(file)) {
-    // Each key gets a turn; a refusal (quota, bad key) moves to the next one.
-    for (let tries = 0; tries < keys.length * TTS_MODELS.length && !existsSync(file); tries++, k++) {
-      const model = TTS_MODELS[tries % TTS_MODELS.length];
-      const r = await tts(text, keys[k % keys.length], model, AbortSignal.timeout(40_000));
-      if (typeof r === "number") continue;
+    const said = await perform(text);
+    if (DRY) {
+      console.log(`${said === text ? "SAME" : "LIVELY"}  ${said}`);
+      continue;
+    }
+    for (const tried = new Set(); !existsSync(file); ) {
+      const pair = pool.pick(pairs, tried);
+      if (!pair) break; // every pair is resting: no quota left today
+      tried.add(pair);
+      const [model, key] = pair.split(" ");
+      const r = await tts(said, key, model, AbortSignal.timeout(40_000));
+      if ("status" in r) {
+        pool.fail(pair, r.status, r.wait);
+        continue;
+      }
+      pool.ok(pair, 1);
       const wav = join(tmpdir(), `bip-${id}.wav`);
       writeFileSync(wav, Buffer.from(r.audio));
       mp3(wav, file);
@@ -91,18 +134,17 @@ for (const text of answers) {
       continue;
     }
   }
-  if (c) {
-    if (!(await upload(c, id, readFileSync(file), "audio/mpeg"))) {
-      console.log(`upload FAILED ${id}, kept locally for the next run`);
-      retry.push(id);
-      continue;
-    }
+  if (c && (await upload(c, id, readFileSync(file), "audio/mpeg"))) {
     rmSync(file);
+    ids.push(id);
+  } else {
+    if (c) console.log(`upload FAILED ${id}, kept in public/voice (the next run retries)`);
+    local.push(id);
   }
-  ids.push(id);
 }
 // Old clips of answers that changed or went away.
-const keep = new Set([...ids, ...retry].map((id) => `${id}.mp3`));
+const keep = new Set(local.map((id) => `${id}.mp3`));
 for (const f of readdirSync(dir)) if (f.endsWith(".mp3") && !keep.has(f)) rmSync(new URL(f, dir));
-writeFileSync(new URL("src/data/voice-index.json", root), JSON.stringify(ids) + "\n");
-console.log(`${ids.length}/${answers.size} answers have a voice (${voiced} newly voiced) ${c ? "in Cloudinary" : "in public/voice"}`);
+if (DRY) process.exit(0);
+writeFileSync(new URL("src/data/voice-index.json", root), JSON.stringify({ cloud: ids, local }) + "\n");
+console.log(`${ids.length + local.length}/${answers.size} answers have a voice (${voiced} newly voiced): ${ids.length} in Cloudinary, ${local.length} in public/voice`);

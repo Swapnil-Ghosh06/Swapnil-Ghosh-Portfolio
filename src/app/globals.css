@@ -144,6 +144,17 @@ code { font: 0.92em var(--mono); }
 .gh > section { padding: 12px 14px 0 !important; }
 .gh__more { display: block; margin: 2px 16px 0; font: 600 12px var(--ui); color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .gh__more:hover { color: var(--fg); }
+/* What's new: two compact rows above the contributions widget. */
+.news { width: clamp(300px, 23vw, 420px); display: grid; padding: 6px; }
+.news__row { display: flex; align-items: center; gap: 12px; padding: 7px 8px; border: 0; border-radius: 14px; background: none; color: inherit; text-align: left; cursor: pointer; transition: background 0.2s; }
+.news__row:hover, .news__row:focus-visible { background: var(--soft, rgba(127, 127, 127, 0.12)); }
+.news__pic { flex: none; width: 46px; height: 46px; border-radius: 10px; object-fit: cover; box-shadow: inset 0 0 0 1px var(--line); }
+.news__pic--icon .appicon { width: 100%; height: 100%; }
+.news__txt { min-width: 0; display: grid; gap: 2px; }
+.news__txt small { font: 600 11.5px var(--ui); color: var(--muted, currentColor); opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.news__txt strong { font: 700 14px/1.25 var(--display); letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Only where the mat has room above the contributions; the menu bar still has Updates and Blog. */
+@media (min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (max-height: 819px) { .news { display: none; } }
 .hero__np { margin-top: 26px; }
 .np { display: flex; align-items: center; gap: 9px; width: 350px; padding: 10px 12px 10px 10px; }
 .np__disc { position: relative; flex: none; width: 58px; height: 58px; border-radius: 50%; background: repeating-radial-gradient(circle, #1b1b1b 0 2px, #262626 2px 4px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35); animation: spin 2.2s linear infinite; animation-play-state: paused; }
@@ -276,7 +287,7 @@ code { font: 0.92em var(--mono); }
 .bip__body { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 28px; }
 .bip__body canvas { display: block; width: 100%; height: 100%; }
 /* "!" over his head when something catches his attention: a stone chip that pops in, wobbles and fades. */
-.bip__alert { position: absolute; left: 50%; top: -20px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #f2eee6; color: #18181b; font: 800 17px/1 var(--display); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); pointer-events: none; animation: bip-alert 1.4s var(--spring) both; }
+.bip__alert { position: absolute; left: 50%; top: -10px; z-index: 5; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #f2eee6; color: #18181b; font: 800 17px/1 var(--display); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); pointer-events: none; animation: bip-alert 1.4s var(--spring) both; }
 @keyframes bip-alert { 0% { opacity: 0; transform: translate(-50%, 10px) scale(0.3); } 18% { opacity: 1; transform: translate(-50%, 0) scale(1.15) rotate(-8deg); } 30% { transform: translate(-50%, 0) scale(1) rotate(6deg); } 42% { transform: translate(-50%, 0) rotate(0); } 80% { opacity: 1; transform: translate(-50%, -2px); } 100% { opacity: 0; transform: translate(-50%, -10px) scale(0.9); } }
 @media (prefers-reduced-motion: reduce) { .bip__alert { animation: none; opacity: 0.9; transform: translate(-50%, 0); } }
 .bip__body:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -406,6 +417,93 @@ a.now__item:hover, button.now__item:hover { translate: 0 -2px; }
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .list li, .list div { display: grid; gap: 1px; }
 .list dd { margin: 0; }
+/* A result ribbon, the same yellow as the tape that pins things to the mat. */
+.ribbon { position: absolute; left: 8px; top: 8px; padding: 4px 9px; border-radius: 3px; background: #ffd54a; color: #1a1204; font: 700 12px/1.2 var(--ui); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18); rotate: -2deg; }
+/* About: the year's best moments as small prints, each one leads to /updates. */
+.hl { margin-top: 8px; }
+.hl__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.hl__all { font: 600 14px var(--ui); color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.hl__row { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 26px 20px; }
+.hl__row li { rotate: var(--r); transition: rotate 0.4s var(--spring), translate 0.3s var(--spring); }
+.hl__row li:hover, .hl__row li:focus-within { rotate: 0deg; translate: 0 -4px; }
+.hl__card { display: grid; gap: 4px; padding: 7px 7px 10px; border-radius: 4px; background: #fbf8f2; color: #1d1b16; text-decoration: none; box-shadow: 0 10px 22px rgba(0, 0, 0, 0.13); }
+.hl__pic { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 2px; background: #e6e1d6; }
+.hl__pic img { width: 100%; height: 100%; object-fit: cover; }
+.hl__card strong { margin-top: 4px; font: 700 14px/1.25 var(--display); letter-spacing: -0.01em; }
+.hl__card small { font: 500 12px var(--ui); color: #6b665c; }
+/* /updates: posts pinned to the mat like prints, tilted, straightening when you point at them. */
+.upd__top { max-width: 980px; }
+.score { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px 22px; }
+.score li { display: grid; gap: 2px; align-content: start; padding-left: 12px; box-shadow: inset 3px 0 0 #ffd54a; }
+.score strong { font: 800 clamp(26px, 3vw, 36px)/1 var(--display); letter-spacing: -0.04em; }
+.score span { font: 500 13px var(--ui); color: var(--muted); max-width: 160px; }
+.wall { list-style: none; margin: 46px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 44px 32px; align-items: start; }
+.pin { position: relative; display: grid; padding: 10px 10px 16px; border-radius: 5px; background: #fbf8f2; color: #1d1b16; box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14); rotate: var(--r); transition: rotate 0.4s var(--spring), translate 0.3s var(--spring), box-shadow 0.3s; animation: tileIn 0.5s var(--spring) both; }
+.pin::before { content: ""; position: absolute; z-index: 2; top: -9px; left: 50%; width: 74px; height: 20px; translate: -50% 0; rotate: -3deg; background: rgba(255, 213, 74, 0.72); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08); pointer-events: none; }
+.pin:hover, .pin:focus-within { rotate: 0deg; translate: 0 -4px; box-shadow: 0 20px 34px rgba(0, 0, 0, 0.18); }
+.pin__pic { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; padding: 0; border: 0; border-radius: 3px; overflow: hidden; background: #e6e1d6; cursor: pointer; }
+.pin__pic:disabled { cursor: default; }
+.pin__pic img { width: 100%; height: 100%; object-fit: cover; animation: pinFade 0.35s ease both; }
+.pin__count { position: absolute; right: 8px; bottom: 8px; padding: 3px 8px; border-radius: 999px; background: rgba(20, 18, 14, 0.7); color: #f2eee6; font: 600 12px var(--ui); }
+.pin__poster { display: flex; align-items: flex-end; aspect-ratio: 4 / 3; padding: 16px; border-radius: 3px; background: #1d1b16; color: #f2eee6; font: 800 28px/0.98 var(--display); letter-spacing: -0.04em; }
+.pin__text { display: grid; gap: 4px; padding: 12px 4px 0; }
+.pin__text time { font: 600 12px var(--ui); color: #6b665c; }
+.pin__text strong { font: 700 18px/1.2 var(--display); letter-spacing: -0.02em; }
+.pin__text p { margin: 2px 0 4px; font-size: 14px; line-height: 1.5; color: #4a463e; }
+.pin__links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.pin__links a, .pin__del { font: 600 13px var(--ui); color: #1d1b16; text-decoration: underline; text-underline-offset: 3px; }
+.pin__del { padding: 0; border: 0; background: none; color: #b3261e; cursor: pointer; }
+.upd__more { margin: 48px 0 0; display: flex; justify-content: center; gap: 10px; }
+/* Owner only: the round + that opens the new-post form, kept above the dock. */
+.upd__add { position: absolute; right: 28px; bottom: 28px; z-index: 5; width: 56px; height: 56px; border: 0; border-radius: 50%; background: var(--ink); color: var(--paper); font: 400 32px/1 var(--display); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25); cursor: pointer; transition: translate 0.25s var(--spring); }
+.upd__add:hover, .upd__add:focus-visible { translate: 0 -3px; }
+.compose { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); padding: 0; border: 0; border-radius: 10px; background: #fbf8f2; color: #1d1b16; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35); }
+.compose::backdrop { background: rgba(20, 18, 14, 0.45); }
+.compose form, .owner { display: grid; gap: 14px; padding: 24px; }
+.compose h2 { margin: 0; font: 700 22px var(--display); letter-spacing: -0.02em; }
+.compose label, .owner label { display: grid; gap: 6px; font: 600 13px var(--ui); }
+.compose label small { font-weight: 500; color: #6b665c; }
+.compose input, .compose textarea, .owner input { width: 100%; padding: 10px 12px; border: 0; border-radius: 6px; background: #fff; color: #1d1b16; font: 400 15px var(--ui); box-shadow: inset 0 0 0 1px rgba(29, 27, 22, 0.18); resize: vertical; }
+.compose input:focus-visible, .compose textarea:focus-visible, .owner input:focus-visible { outline: 2px solid #1d1b16; outline-offset: 1px; }
+.compose__pics { display: flex; flex-wrap: wrap; gap: 10px; }
+.compose__thumb { position: relative; width: 92px; aspect-ratio: 4 / 3; border-radius: 4px; overflow: hidden; }
+.compose__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.compose__thumb button { position: absolute; top: 3px; right: 3px; width: 22px; height: 22px; border: 0; border-radius: 50%; background: rgba(20, 18, 14, 0.75); color: #fff; font-size: 14px; cursor: pointer; }
+.compose__add { display: grid; place-items: center; width: 92px; aspect-ratio: 4 / 3; border-radius: 4px; box-shadow: inset 0 0 0 1.5px rgba(29, 27, 22, 0.3); cursor: pointer; }
+.compose__add input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.compose__add:focus-within { outline: 2px solid #1d1b16; }
+.compose__err { margin: 0; color: #b3261e; font: 600 14px var(--ui); }
+.compose .row { justify-content: flex-end; }
+.owner { max-width: 380px; margin: 40px auto; padding: 0; }
+.owner > label { margin-bottom: -8px; }
+.owner__pw { position: relative; }
+.owner__pw input { padding-right: 64px; }
+.owner__pw button { position: absolute; right: 6px; top: 50%; translate: 0 -50%; padding: 5px 10px; border: 0; border-radius: 6px; background: rgba(29, 27, 22, 0.08); color: #1d1b16; font: 600 12px var(--ui); cursor: pointer; }
+.owner__pw button:focus-visible { outline: 2px solid #1d1b16; outline-offset: 1px; }
+
+/* Blog: a reading list, then a narrow reading column. */
+.blog { max-width: 760px; }
+.blog__list { margin: 36px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.blog__item { display: flex; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--line); }
+.blog__link { flex: 1; display: grid; gap: 8px; padding: 22px 0; color: inherit; text-decoration: none; }
+.blog__link strong { font: 700 clamp(20px, 2vw, 26px)/1.15 var(--display); letter-spacing: -0.03em; transition: color 0.2s; }
+.blog__link:hover strong, .blog__link:focus-visible strong { color: var(--accent); }
+.blog__meta { margin: 0; font: 600 13px var(--ui); color: var(--muted); }
+.blog__sum { color: var(--muted); line-height: 1.5; }
+.blog__tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.blog__tags span { padding: 3px 10px; border-radius: 999px; background: var(--soft); font: 600 12px var(--ui); }
+.blog__item .pin__del { margin-top: 26px; font: 600 13px var(--ui); }
+.blog__medium .h2 { margin-top: 56px; }
+.read { max-width: 680px; margin: 0 auto; }
+.read__back { display: inline-block; margin-bottom: 28px; font: 600 14px var(--ui); color: var(--muted); }
+.read__title { margin: 10px 0 16px; font: 800 clamp(34px, 4.4vw, 56px)/1 var(--display); letter-spacing: -0.05em; text-wrap: balance; }
+.read__cover { display: block; width: 100%; margin: 28px 0 8px; border-radius: 8px; }
+.read p, .read li { font-size: 18px; line-height: 1.7; }
+.read h2 { margin: 40px 0 6px; font: 700 24px/1.2 var(--display); letter-spacing: -0.03em; }
+.read ul { padding-left: 1.2em; }
+.read li + li { margin-top: 6px; }
+.read > .blog__tags { margin-top: 40px; }
+@keyframes pinFade { from { opacity: 0.2; } }
 
 /* work: prints scattered on the page, each one straightens when you point at it */
 .shelf { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 40px 34px; justify-items: start; }
@@ -624,6 +722,7 @@ a.now__item:hover, button.now__item:hover { translate: 0 -2px; }
   .asks { left: 12px; right: 12px; bottom: 80px; width: auto; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; border-radius: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
   .asks__hd { display: none; }
   .mo-field, .mo-follow { font-size: 16px; } /* under 16px iOS zooms the page on focus */
+  .mo-send { width: 30px; height: 30px; }
   .asks__q { width: auto; padding: 5px 10px; border-radius: 999px; background: rgba(24, 24, 27, 0.74); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); font-size: 12px; line-height: 1.2; white-space: nowrap; }
   .bip__say { left: 78%; bottom: 72%; max-width: min(230px, calc(100vw - 110px)); }
   .bip__say p { font-size: 13.5px; }
@@ -654,6 +753,22 @@ a.now__item:hover, button.now__item:hover { translate: 0 -2px; }
   .sheet { top: 40px; left: 6px; right: 6px; bottom: 86px; border-radius: 14px; }
   .sheet__title { left: 100px; right: 12px; text-align: right; }
   .about__top, .about__cols, .cs__two, .cs__pager { grid-template-columns: 1fr; }
+  .score { grid-template-columns: 1fr 1fr; }
+  .hl__row { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
+  .hl__card { padding: 5px 5px 8px; }
+  .hl__card strong { font-size: 12.5px; }
+  .hl__card small { font-size: 11px; }
+  .hl__card .ribbon, .pin .ribbon { font-size: 10.5px; padding: 3px 7px; left: 6px; top: 6px; }
+  .wall { grid-template-columns: 1fr 1fr; gap: 26px 12px; margin-top: 30px; }
+  .pin { padding: 6px 6px 10px; }
+  .pin::before { width: 46px; height: 14px; top: -6px; }
+  .pin__poster { padding: 10px; font-size: 17px; }
+  .pin__text { padding-top: 8px; gap: 3px; }
+  .pin__text time { font-size: 11px; }
+  .pin__text strong { font-size: 13.5px; }
+  .pin__text p { font-size: 12.5px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .pin__links a, .pin__del { font-size: 12px; }
+  .pin__count { font-size: 11px; padding: 2px 6px; }
   .about__photo { max-width: 240px; }
   .tl__logo { width: 48px; height: 48px; border-radius: 12px; }
   .tl__where { font-size: 24px; }

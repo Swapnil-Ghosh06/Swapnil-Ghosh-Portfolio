@@ -10,6 +10,7 @@
     "skipLibCheck": true,
     "strict": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true, // lets node --test load modules that import siblings by file name
     "esModuleInterop": true,
     "module": "esnext",
     "moduleResolution": "bundler",

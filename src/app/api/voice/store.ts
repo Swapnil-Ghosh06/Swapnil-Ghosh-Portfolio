@@ -11,7 +11,8 @@ export type Cloud = { name: string; key: string; secret: string };
 
 export function cloud(env: Record<string, string | undefined>): Cloud | null {
   const m = /^cloudinary:\/\/([^:]+):([^@]+)@([\w-]+)$/.exec(env.CLOUDINARY_URL?.trim() ?? "");
-  return m ? { key: m[1], secret: m[2], name: m[3] } : null;
+  // A template that still has its placeholder ("PASTE_SECRET_HERE", "<your_api_secret>") isn't a setting yet.
+  return m && !/PASTE|[<>]/.test(m[2]) ? { key: m[1], secret: m[2], name: m[3] } : null;
 }
 
 /** Cloudinary's upload signature: the signed fields sorted by name as a=1&b=2, the API secret appended, SHA-1. */

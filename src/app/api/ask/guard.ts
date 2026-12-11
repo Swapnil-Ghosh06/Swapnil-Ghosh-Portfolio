@@ -5,8 +5,8 @@ const MINUTE = 60_000;
 const DAY = 86_400_000;
 
 // shortcut: counts live in this server process only, so each serverless instance keeps its own and a cold start
-// resets them. The daily global cap still bounds spend per instance. Move to a shared store (Upstash, Vercel KV)
-// if traffic or abuse ever shows up in the logs.
+// resets them. The daily global cap still bounds spend per instance. Used directly only as the fallback for
+// createSharedLimiter (shared-limit.ts), which keeps the counts in Upstash Redis when it is configured.
 export function createLimiter(o: { perMinute: number; perDay: number; globalPerDay: number }, now = Date.now) {
   const minute = new Map<string, Count>();
   const day = new Map<string, Count>();

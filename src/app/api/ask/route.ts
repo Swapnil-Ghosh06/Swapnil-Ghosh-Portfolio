@@ -4,16 +4,18 @@ import { SKILLS } from "@/data/portfolio";
 import { readme } from "@/data/readmes";
 import { STATIONS } from "@/os/music";
 import { BLOCKED, OFFLINE, PROJECTS, QUICK, shortVersion, summaryLine } from "./lines";
-import { cleanActions, cleanHistory, cleanQuestion, createLimiter, geminiKeys, sameOrigin } from "./guard";
+import { cleanActions, cleanHistory, cleanQuestion, geminiKeys, sameOrigin } from "./guard";
+import { createSharedLimiter } from "./shared-limit";
 import { closest, mentioned } from "./match";
-import { createPool } from "./pool";
+import { createPool, quotaWait } from "./pool";
 import { embedQuery, search } from "./rag";
 import { knows, quick } from "./quick";
 import { answerSoFar, sseEvents } from "./stream";
 import { sign } from "../voice/tts";
+import { isOwner } from "../posts/owner";
 
 // Free-tier Gemini keys: the caps protect their daily quota, not money. Cached answers don't count.
-const limit = createLimiter({ perMinute: 6, perDay: 60, globalPerDay: 800 });
+const limit = createSharedLimiter("ask", { perMinute: 6, perDay: 60, globalPerDay: 800 });
 
 // Flash-Lite with low thinking (room to reason, still quick); 3.5 Flash took 19-27 s on the free tier, so it is only the
 // last try. Answers stream, so what the visitor waits for is the first words, not the whole reply.
@@ -71,9 +73,10 @@ type Live = { raw: string; text: string; blocked: boolean; more: () => Promise<b
 
 /**
  * Opens one streaming model call and reads until the first words of the answer arrive. Returns the live answer, or the
- * HTTP status that failed the call (0: timeout, network or no answer).
+ * HTTP status that failed the call (0: timeout, network or no answer) with how long Google said to wait.
  */
-async function open(model: string, key: string, body: string, signal: AbortSignal): Promise<Live | number> {
+type Fail = { status: number; wait: number };
+async function open(model: string, key: string, body: string, signal: AbortSignal): Promise<Live | Fail> {
   const ctl = new AbortController();
   const first = setTimeout(() => ctl.abort(), FIRST_MS);
   const all = setTimeout(() => ctl.abort(), STREAM_MS);
@@ -85,7 +88,11 @@ async function open(model: string, key: string, body: string, signal: AbortSigna
     signal: ctl.signal,
     cache: "no-store",
   }).catch(() => null);
-  if (!res?.ok || !res.body) return clearTimeout(first), clearTimeout(all), res?.status ?? 0;
+  if (!res?.ok || !res.body) {
+    clearTimeout(first);
+    clearTimeout(all);
+    return { status: res?.status ?? 0, wait: res?.status === 429 ? quotaWait(await res.json().catch(() => null)) : 0 };
+  }
   const reader = res.body.getReader();
   const dec = new TextDecoder();
   let buf = "";
@@ -116,10 +123,10 @@ async function open(model: string, key: string, body: string, signal: AbortSigna
   try {
     while (!live.text.trim() && !live.blocked && (await live.more()));
   } catch {
-    return clearTimeout(first), clearTimeout(all), 0;
+    return clearTimeout(first), clearTimeout(all), { status: 0, wait: 0 };
   }
   clearTimeout(first);
-  return live.text.trim() || live.blocked ? live : (live.stop(), 0);
+  return live.text.trim() || live.blocked ? live : (live.stop(), { status: 0, wait: 0 });
 }
 
 /**
@@ -152,12 +159,12 @@ function race(keys: string[], body: (model: string) => string): Promise<Live | n
       open(model, k, body(model), c.signal).then((r) => {
         calls.delete(c);
         if (done) {
-          if (typeof r !== "number") r.stop();
+          if (!("status" in r)) r.stop();
           return pool.drop(k);
         }
-        if (typeof r === "number") {
-          console.error(`ask: ${model} failed (${r || "timeout/no answer"}) after ${Date.now() - t0} ms`); // the kind of failure only
-          pool.fail(k, r);
+        if ("status" in r) {
+          console.error(`ask: ${model} failed (${r.status || "timeout/no answer"}) after ${Date.now() - t0} ms`); // the kind of failure only
+          pool.fail(k, r.status, r.wait);
           return launch();
         }
         pool.ok(k, Date.now() - t0);
@@ -271,7 +278,8 @@ export async function POST(req: Request) {
 
   // The platform sets these on Vercel; the first X-Forwarded-For entry is the client.
   const ip = (h.get("x-real-ip") ?? h.get("x-forwarded-for")?.split(",")[0] ?? "unknown").trim();
-  const slow = limit(ip);
+  // The signed-in owner is never slowed down on his own site.
+  const slow = isOwner(h.get("cookie"), process.env) ? 0 : await limit(ip);
   if (slow) return reply(429, "Whoa, my ears are ringing! Give me a minute, or email Swapnil directly.", { "Retry-After": String(slow) });
 
   // One embedding call: a paraphrase of a verified question gets its answer at once; otherwise the README passages that

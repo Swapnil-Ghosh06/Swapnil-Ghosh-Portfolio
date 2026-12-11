@@ -11,7 +11,8 @@ const csp = [
   // Spotify's official embed player (src/os/music.ts), framed on first play only. No Spotify script runs on the page.
   "frame-src 'self' https://open.spotify.com",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  // Photos for posts and blog covers the owner adds are stored on Cloudinary (src/app/api/posts/feed.ts).
+  "img-src 'self' data: blob: https://res.cloudinary.com",
   "font-src 'self'",
   // blob: lets three.js read the texture packed inside Bip's model (public/bip.glb); blob URLs only hold this page's own data.
   "connect-src 'self' blob:",

@@ -11,6 +11,8 @@ const dm = DM_Sans({ subsets: ["latin"], variable: "--font-body", display: "swap
 const mont = Montserrat({ subsets: ["latin"], variable: "--font-ui", display: "swap" });
 
 export const metadata: Metadata = {
+  // The live address for share cards and links; set SITE_URL (e.g. https://your-domain.com) when the domain is ready.
+  metadataBase: new URL(process.env.SITE_URL ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000")),
   title: {
     default: `${PROFILE.fullName}: AI/ML engineer in training`,
     template: `%s · ${PROFILE.fullName}`,
